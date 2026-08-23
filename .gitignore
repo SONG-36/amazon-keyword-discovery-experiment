@@ -1,9 +1,11 @@
 .venv/
 __pycache__/
 *.py[cod]
+
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+
 .env
 .DS_Store
 
@@ -16,11 +18,9 @@ data/outputs/*
 !data/raw/search/
 !data/raw/autocomplete/
 !data/raw/product/
-!data/raw/deep_reviews/
 !data/raw/search/.gitkeep
 !data/raw/autocomplete/.gitkeep
 !data/raw/product/.gitkeep
-!data/raw/deep_reviews/.gitkeep
 !data/interim/
 !data/interim/.gitkeep
 !data/outputs/
