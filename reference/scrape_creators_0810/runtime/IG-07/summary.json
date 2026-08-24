@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "IG-07",
+  "request_file": "bruno/Instagram/IG-07 Transcript.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 10947,
+  "response_size_bytes": 433,
+  "credits_charged": 1,
+  "credits_remaining": 23909,
+  "error": null,
+  "response_saved": true
+}

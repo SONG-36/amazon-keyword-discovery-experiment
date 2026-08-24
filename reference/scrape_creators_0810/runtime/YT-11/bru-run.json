@@ -1,0 +1,458 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "YouTube/YT-11 Comments.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v1/youtube/video/comments?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHrqUUjuBDOs",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23900,
+            "credits_charged": 1,
+            "comments": [
+              {
+                "id": "UgxfSMpgJ_YdLCWm8sZ4AaABAg",
+                "content": "Armor All AA255W at Amazon: https://geni.us/GX0Bkm\r\n\r\nOur Favorite Robot Vacuums \r\nBest Overall (Amazon): https://geni.us/Deeh\r\nBest Value (Amazon): https://geni.us/2IvPxmx\r\nBest Budget (Amazon): https://geni.us/DZQdd\r\n\r\nOur Favorite Cordless Vacuums \r\nBest Overall (Amazon): https://geni.us/9GxB6R2 \r\nBest Value (Amazon): https://geni.us/2wV473\r\nBest Budget (Amazon): https://geni.us/dVQP \r\n\r\nOur Favorite Hard Floor Vacuum Mop Combo \r\nBest Overall (Amazon): https://geni.us/f4bLtd6 \r\nBest Value (Amazon): https://geni.us/4g3Oqf \r\nBest Budget (Amazon): https://geni.us/HXJDDz \r\n\r\nOur Favorite Upright Vacuums (Corded) \r\nBest Overall (Amazon): https://geni.us/xABcu6\r\nBest Value (Amazon): https://geni.us/YTXk \r\nBest Budget (Amazon): https://geni.us/9KQyuZ\r\nBest Ultra Budget (Amazon): https://geni.us/PBfeS \r\n\r\nOur Favorite Carpet Cleaners \r\nBest Overall (Amazon): https://geni.us/68oKyg \r\nBest Value (Amazon): https://geni.us/kgct \r\nBest Budget (Amazon): https://geni.us/HFiolZO \r\n\r\nOur Favorite Air Purifiers \r\nBest Overall (Amazon): https://geni.us/4dBqc \r\nBest Value (Amazon): https://geni.us/RqyvVx \r\nBest Budget (Amazon): https://geni.us/DMMK5 \r\n\r\n#NOTsponsored #ProductReview #VacuumWars #cardetailing \r\n\r\nRead this review at the Vacuum Wars website: https://vacuumwars.com/best-car-vacuum/\r\n\r\nOur Top 20 Robot Vacuums at the Vacuum Wars website: https://vacuumwars.com/vacuum-wars-be...\r\n\r\nOur second YouTube channel -  Vacuum Wars Extra:    / @vacuumwarsextra4132  \r\n\r\nWeb: http://www.vacuumwars.com/",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.429Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@VacuumWars",
+                  "channelId": "UCvavJlMjlTd4wLwi9yKCtew",
+                  "isVerified": false,
+                  "isCreator": true,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_n0WKTeS707ACixUPLiUOcHjvMoDS6b6S2Zm5GIsplO0b0=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@VacuumWars"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "Ugy5YzQLfJCiG8gonAN4AaABAg",
+                "content": "Just noticed the shirt - Love it!!",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@lindsayl284",
+                  "channelId": "UC3NbOG2k09lBEsqJbWuhd-Q",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_lKgbB6oW1wLrtFOgK7v328Gf1vdlT_hhPsVZRHTYfxOA=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@lindsayl284"
+                },
+                "engagement": {
+                  "likes": 7,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd5NVl6UUxmSkNpRzhnb25BTjRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3k1WXpRTGZKQ2lHOGdvbkFONEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgwSSwl-xfcQe6VBETV4AaABAg",
+                "content": "Just ordered one and can't wait for it to get here! Thank you for your much needed and infinitely appreciated service!!!",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@Magpie.Pixie.",
+                  "channelId": "UCMWZ2uSv_g9ORuDHalKaq_Q",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/-KzESB4wjwqMazkvhi7TPq4KbZK98QupHh1qVDBIy17voGQY2yruaEHmkdyKZhU8ve3ROnagpgM=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@Magpie.Pixie."
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd3U1N3bC14ZmNRZTZWQkVUVjRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3dTU3dsLXhmY1FlNlZCRVRWNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgwiehC1m4xGKncldzt4AaABAg",
+                "content": "0:23 the og narrator seeeeeee guys hes not gone just not always here",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@Gameeclips65",
+                  "channelId": "UCjz-m2oaY4A9nHaf9YC4OOA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/iCPa6KTkzZ7PhcniFN7ehujQxgeB5CxfghjucgNgG1_Pa99z9-8Xh0968Sm6iUN4Zs5TYYB6eQ=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@Gameeclips65"
+                },
+                "engagement": {
+                  "likes": 5,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd3aWVoQzFtNHhHS25jbGR6dDRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3dpZWhDMW00eEdLbmNsZHp0NEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgyZ2ReLuNS-8uSnDqp4AaABAg",
+                "content": "I like that little brush. That is a good idea.",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@jingojango1900",
+                  "channelId": "UCII6y1CLnq6lArmgNUTl63g",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_mZTaHB_dUrjdxVPzWHPSBBiQ8yLcuryhd4EkW86K1c1ICS_z_qpEkyUfbcf4p_XGWlCw=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@jingojango1900"
+                },
+                "engagement": {
+                  "likes": 3,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd5WjJSZUx1TlMtOHVTbkRxcDRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3laMlJlTHVOUy04dVNuRHFwNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgxJEBf2_Mik1_cG58V4AaABAg",
+                "content": "Great again. Thank you.",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@AB-yi5hj",
+                  "channelId": "UCq0sB65hRNYU4kMTgqqscgA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_mB2rkzvvSopsw5Vrb9nng88hcAdIH4YxUj5hT0vhtXXA=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@AB-yi5hj"
+                },
+                "engagement": {
+                  "likes": 4,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd4SkVCZjJfTWlrMV9jRzU4VjRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3hKRUJmMl9NaWsxX2NHNThWNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgxI647vLHONnd8DimB4AaABAg",
+                "content": "Great video! Very helpful and useful information. I was looking for a cordless car vacuum and wondering what you thought about the Armor All 20v 2.5 gallon wet/dry vacuum (DAA202W)? From what I can see from the reviews is that is only comes with one 20v battery and the battery run time is not great (about 10 minutes or so). I also believe that the cordless one is a little less power than the corded one. Just curious what your take was and if you had a recommendation for a cordless vacuum for car cleaning. Thanks for your time and information!!",
+                "publishedTimeText": "2 weeks ago",
+                "publishedTime": "2026-07-28T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@fortnight2660",
+                  "channelId": "UCTbRVqWnC9zTg08o5bOhmOQ",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/dAuxP1XJDgmgZmci7HqSnxsutUZ6sUWo8qBynrmuFkQzfl1a-2r4tzM27YcDaHhd3ZEfxchwqQ=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@fortnight2660"
+                },
+                "engagement": {
+                  "likes": 0,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "UgxoI9g2c27mLCU53AJ4AaABAg",
+                "content": "Just bought the Armor All based on this review. You guys have never let me down before so I am looking forward to putting this through its paces.",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@GeraldLaz38",
+                  "channelId": "UCpBvLTeNdOA6xwASvWOLpKQ",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_kz-D4OW-7l_HXAXAk3fS5Q_gdZ5QM6DMDDzpwL-zgsEGg=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@GeraldLaz38"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd4b0k5ZzJjMjdtTENVNTNBSjRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3hvSTlnMmMyN21MQ1U1M0FKNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "Ugw8DfLUuC6o1QEcuE94AaABAg",
+                "content": "here we go again the third shop vacc review i love your vids and would be willing to watch an 1 h video",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@Gameeclips65",
+                  "channelId": "UCjz-m2oaY4A9nHaf9YC4OOA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/iCPa6KTkzZ7PhcniFN7ehujQxgeB5CxfghjucgNgG1_Pa99z9-8Xh0968Sm6iUN4Zs5TYYB6eQ=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@Gameeclips65"
+                },
+                "engagement": {
+                  "likes": 0,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "Ugzxk5xUFDa0GcMuzgd4AaABAg",
+                "content": "Hey I’d like to see what testing standards you use as I’d like to try and compare coin operated car wash vacuums in my area to find what performs best",
+                "publishedTimeText": "2 weeks ago",
+                "publishedTime": "2026-07-28T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@AdamsCarWashVids",
+                  "channelId": "UCV6m6Ur8f5zCry-SFK146ig",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/RHYQ57yyF0CcuZ9kYt4r8KPT-r87Go_jSyDvgoBi7kODIo1CH2v-Pd0LGYyqz1kcCz_XN_Qb=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@AdamsCarWashVids"
+                },
+                "engagement": {
+                  "likes": 2,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "Ugxj8Jc6ZEVwTfm2evl4AaABAg",
+                "content": "I bought this and it is amazing",
+                "publishedTimeText": "11 days ago",
+                "publishedTime": "2026-07-31T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@ghostbaleada",
+                  "channelId": "UCRhXRPyrBdFrwlzKSZSB1LA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/80MbfyShb9kxQ1BmsnM93SQImWmaJxiQSjUsEjo3HG2qGNaRxjB0PKA3Odm1hGegMhm0n_kaFO8=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@ghostbaleada"
+                },
+                "engagement": {
+                  "likes": 0,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "UgxbFO7r_T_l5Ljsj-14AaABAg",
+                "content": "0:08 the ricard upright standing  there for years loved that video",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@Gameeclips65",
+                  "channelId": "UCjz-m2oaY4A9nHaf9YC4OOA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/iCPa6KTkzZ7PhcniFN7ehujQxgeB5CxfghjucgNgG1_Pa99z9-8Xh0968Sm6iUN4Zs5TYYB6eQ=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@Gameeclips65"
+                },
+                "engagement": {
+                  "likes": 0,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "Ugyw49VYtlrggIzO-3V4AaABAg",
+                "content": "Would love to see a battery powered test on these smaller vacuums.",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@mikecon7634",
+                  "channelId": "UCppPwiYNp_3BOX_O3mTSbVQ",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_mZ_Ynt3GJ513Tuyh8mpmMyqOtrKx8nOhK6DmMCzoo=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@mikecon7634"
+                },
+                "engagement": {
+                  "likes": 16,
+                  "replies": 2
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd5dzQ5Vll0bHJnZ0l6Ty0zVjRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3l3NDlWWXRscmdnSXpPLTNWNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgyfbflFxNp-zrTrUEp4AaABAg",
+                "content": "nice video as always !\nwhen are you gonna review the mova Z70 robot? its supposed to be a monster, curious if its contender for the number 1 spot",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@vladiyano5936",
+                  "channelId": "UCCXQJ9royL_RlMhhBfb4eZg",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_mUBsNZYs8RmCKrqrHOvf7sIF7kGbfKlc5dAOQZ3Si4m5LXFzDbckXAIwBHucut41IXuQ=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@vladiyano5936"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd5ZmJmbEZ4TnAtenJUclVFcDRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3lmYmZsRnhOcC16clRyVUVwNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgxkyCUR0Aysx0yrCJZ4AaABAg",
+                "content": "Here in Canada you can get the 5.5hp vacmaster, rebranded as Maximum at Canadian tire for $79 on a good sale.",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@xyrothryu",
+                  "channelId": "UCyvW28eS0zkgEvFscNw_UOg",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_mvVL5nZNXNTtB6pqUb6kqtQbcRnQF1QLPACY3dfP7D6Q=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@xyrothryu"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "UgwbDqhfoACKW0mt4wt4AaABAg",
+                "content": "We only use our shop vac to clean the cars. good call.",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@michaeltatar8906",
+                  "channelId": "UC1C1ncYpXejno4qyR93dyXA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_nh3rTL8Gn7MTXbuV7pEsbH1vc9iTzcAcmfsbPcpLO_us0=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@michaeltatar8906"
+                },
+                "engagement": {
+                  "likes": 2,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd3YkRxaGZvQUNLVzBtdDR3dDRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3diRHFoZm9BQ0tXMG10NHd0NEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "Ugw-Phav3FpbKM1pwVt4AaABAg",
+                "content": "Where is the battery powered Ego?! I just bought one and I’m in love. As a mom of 7, my only complaint is I wish it had more accessories.",
+                "publishedTimeText": "4 days ago",
+                "publishedTime": "2026-08-07T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@calicomm1481",
+                  "channelId": "UCWb8QnmunrK-tIyLbesZ8Sw",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/CXknXI2CsPeKHJyiToUZn5daU55cwthIIYA0_I7WKiNBCr0M29dTwEazaDhhyYpRlFeahHJJ=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@calicomm1481"
+                },
+                "engagement": {
+                  "likes": 0,
+                  "replies": 0
+                }
+              },
+              {
+                "id": "UgzBMpkuzuKdgQNK7v14AaABAg",
+                "content": "I need to buy that shirt! Are you all planning to sell merch by any chance?",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@pshufb",
+                  "channelId": "UCRZXPAjuMkP-llwKe8TZgzA",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/zcEx3AYDyIO64MrE2h0xhnTVPfxH5Cx2DxgWKd4BekPUf3jzxBN7cUFWADBr8zg2PIy9ixDH=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@pshufb"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd6Qk1wa3V6dUtkZ1FOSzd2MTRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3pCTXBrdXp1S2RnUU5LN3YxNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgzzafK9l6U-M6NkG0Z4AaABAg",
+                "content": "She is really beautiful... Keep making more of these awsome videos",
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@ItzClapzz",
+                  "channelId": "UCcUpMSY3IGnEDrGjteAjP4w",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/KBMrcbmV9Wzuc9Wxvzr4jb1t5mTUv76svl_RWOJJmtMgZ6XT6_RRJTuESPAv28QSSwi7HpXLWw=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@ItzClapzz"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd6emFmSzlsNlUtTTZOa0cwWjRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3p6YWZLOWw2VS1NNk5rRzBaNEFhQUJBZw%3D%3D"
+              },
+              {
+                "id": "UgxYWenSEONacaY4php4AaABAg",
+                "content": "What a great video!  I've seen those dumb mini cordless vacuums that are so chic right now and I can't figure out why anyone would buy one!  They have NO suction!  I have a membership to a car wash so I keep up my clean car but I've always been curious as to the best car vacuum out there.  Thank you for testing, what was it?  500?  Just to come up with a solid vacuum review.  Grateful for your reviews.",
+                "publishedTimeText": "2 weeks ago",
+                "publishedTime": "2026-07-28T10:13:07.430Z",
+                "replyLevel": 0,
+                "author": {
+                  "name": "@paulalarsen7697",
+                  "channelId": "UCVEaaiOd3b2pJzgjLk0800g",
+                  "isVerified": false,
+                  "isCreator": false,
+                  "avatarUrl": "https://yt3.ggpht.com/ytc/AIdro_mgu3mHPk5bjIKwmT_ESSxF1knvXD7qR_HmuO5r7gbW5w=s88-c-k-c0x00ffffff-no-rj",
+                  "channelUrl": "https://youtube.com/@paulalarsen7697"
+                },
+                "engagement": {
+                  "likes": 1,
+                  "replies": 1
+                },
+                "repliesContinuationToken": "Eg0SC0hycVVVanVCRE9zGAYygwEaUBIaVWd4WVdlblNFT05hY2FZNHBocDRBYUFCQWciAggAKhhVQ3ZhdkpsTWpsVGQ0d0x3aTl5S0N0ZXcyC0hycVVVanVCRE9zQAFICoIBAggBQi9jb21tZW50LXJlcGxpZXMtaXRlbS1VZ3hZV2VuU0VPTmFjYVk0cGhwNEFhQUJBZw%3D%3D"
+              }
+            ],
+            "continuationToken": "Eg0SC0hycVVVanVCRE9zGAYy9gIKzAJnZXRfcmFua2VkX3N0cmVhbXMtLUNxY0JDSUFFRlJlMzBUZ2FuQUVLbHdFSTJGOFFnQVFZQnlLTUFUdWk2NkpCaHBrNWhiQ25WSzNsUkU4SWRMUzNPVnFRb1IwY09WVkpWRzJISkVlWUxKSU1WUHZvYjZHZ1YtS055cWh3TmxFYS1qbnpGRXRHeWtWTG5UZERKWmlKR2FRZnRfY2xhNkExamNDU1RpekNVdVp4TkRLTUNwODBoLVl3bk8ySlNKdVZvaE5CdUtreTYyOFZ4X2pfazNvb3JKQzQza3dPRzRYQkNhdUVqLUo0T2NDWjc2M2RjUnNVRUJRU0JRaTdJQmdBRWdVSXdDQVlBQklGQ0lnZ0dBQVNCUWlKSUJnQUVnY0loeUFRQVJnQUVnVUloaUFZQUJJSENJVWdFQlFZQVJJRkNLZ2dHQUJRQUZnQiIRIgtIcnFVVWp1QkRPczAAeAEoFEIQY29tbWVudHMtc2VjdGlvbg%3D%3D"
+          },
+          "url": "https://api.scrapecreators.com/v1/youtube/video/comments?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHrqUUjuBDOs",
+          "responseTime": 4756,
+          "duration": 4756,
+          "size": 16790
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 4.792155125,
+        "name": "YT-11 Comments",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/YouTube/YT-11 Comments",
+        "path": "YouTube/YT-11 Comments.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

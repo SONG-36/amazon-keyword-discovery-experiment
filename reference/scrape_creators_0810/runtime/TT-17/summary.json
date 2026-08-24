@@ -1,0 +1,18 @@
+{
+  "endpoint_id": "TT-17",
+  "endpoint_name": "Search by Keyword",
+  "attempt": 1,
+  "execution_mode": "legacy_pre_runner",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": null,
+  "response_size_bytes": 2548351,
+  "credits_charged": 1,
+  "credits_remaining": 24013,
+  "error": null,
+  "response_saved": true,
+  "request_file": "bruno/TikTok/TT-17 Search by Keyword.yml",
+  "raw_response_artifact": "research/runtime/responses_raw/TT-17/response.json",
+  "bru_run_artifact": null,
+  "provenance": "legacy runtime evidence predating automated runner; no bru-run artifact exists"
+}

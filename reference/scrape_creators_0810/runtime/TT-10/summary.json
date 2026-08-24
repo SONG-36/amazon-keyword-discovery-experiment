@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "TT-10",
+  "request_file": "bruno/TikTok/TT-10 Comments.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 4378,
+  "response_size_bytes": 78594,
+  "credits_charged": 1,
+  "credits_remaining": 23883,
+  "error": null,
+  "response_saved": true
+}

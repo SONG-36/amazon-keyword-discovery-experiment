@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "IG-09",
+  "request_file": "bruno/Instagram/IG-09 Popular Search.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 1529,
+  "response_size_bytes": 240,
+  "credits_charged": 1,
+  "credits_remaining": 23990,
+  "error": null,
+  "response_saved": true
+}

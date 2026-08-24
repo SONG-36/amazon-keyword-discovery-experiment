@@ -1,0 +1,66 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "TikTok/TT-07 Transcript.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v1/tiktok/video/transcript?url=https%3A%2F%2Fwww.tiktok.com%2F%40itutn_vacuum%2Fvideo%2F7662107246326861086&language=en",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23884,
+            "credits_charged": 1,
+            "id": "7662107246326861086",
+            "url": "https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086",
+            "transcript": "WEBVTT\n\n\n00:00:17.220 --> 00:00:19.480\nYou keep saying I'm a little pricey,\n\n00:00:19.740 --> 00:00:20.700\nbut I vacuum.\n\n00:00:20.701 --> 00:00:24.121\nThe hidden dust and crumbs in your seat gaps and cup holders.\n\n00:00:24.300 --> 00:00:26.600\nYou keep saying I'm a little pricey,\n\n00:00:26.900 --> 00:00:29.880\nbut I get into those seat cracks you can't even reach.\n\n00:00:30.220 --> 00:00:32.440\nYou keep saying I'm a little pricey.\n\n00:00:32.580 --> 00:00:35.240\nDoor pockets, center console corners,\n\n00:00:35.380 --> 00:00:38.440\nall that lint and random mess gone.\n\n00:00:38.460 --> 00:00:40.300\nAir vents, light fixtures,\n\n00:00:40.301 --> 00:00:43.821\nwall corners, tiny gaps around your collectibles, crumbs,\n\n00:00:43.822 --> 00:00:47.141\ndust residue, all handled in one go.\n\n00:00:47.142 --> 00:00:50.101\nTotal clean. And right now there's a deal.\n\n00:00:50.102 --> 00:00:50.941\nSo, no,\n\n00:00:50.942 --> 00:00:53.041\nit's really not expensive anymore.\n"
+          },
+          "url": "https://api.scrapecreators.com/v1/tiktok/video/transcript?url=https%3A%2F%2Fwww.tiktok.com%2F%40itutn_vacuum%2Fvideo%2F7662107246326861086&language=en",
+          "responseTime": 3413,
+          "duration": 3413,
+          "size": 1186
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 3.4571214169999998,
+        "name": "TT-07 Transcript",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/TikTok/TT-07 Transcript",
+        "path": "TikTok/TT-07 Transcript.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

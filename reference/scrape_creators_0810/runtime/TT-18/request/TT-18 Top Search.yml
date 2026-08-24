@@ -1,0 +1,31 @@
+info:
+  name: TT-18 Top Search
+  type: http
+  seq: 18
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/tiktok/search/top?query=car%20vacuum"
+  params:
+    - name: query
+      value: "car vacuum"
+      type: query
+    - name: publish_time
+      value:
+      type: query
+    - name: sort_by
+      value:
+      type: query
+    - name: region
+      value:
+      type: query
+    - name: cursor
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

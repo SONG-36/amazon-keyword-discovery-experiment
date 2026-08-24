@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "TT-18",
+  "request_file": "bruno/TikTok/TT-18 Top Search.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 19433,
+  "response_size_bytes": 1457566,
+  "credits_charged": 1,
+  "credits_remaining": 23993,
+  "error": null,
+  "response_saved": true
+}

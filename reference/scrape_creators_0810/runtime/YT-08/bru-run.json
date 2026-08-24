@@ -1,0 +1,66 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "YouTube/YT-08 Transcript.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v1/youtube/video/transcript?url=https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DvcU0l68cBhw&language=en",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23922,
+            "credits_charged": 1,
+            "type": "video",
+            "url": "https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DvcU0l68cBhw",
+            "notFound": true
+          },
+          "url": "https://api.scrapecreators.com/v1/youtube/video/transcript?url=https%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DvcU0l68cBhw&language=en",
+          "responseTime": 1638,
+          "duration": 1638,
+          "size": 157
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 1.6750213330000001,
+        "name": "YT-08 Transcript",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/YouTube/YT-08 Transcript",
+        "path": "YouTube/YT-08 Transcript.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

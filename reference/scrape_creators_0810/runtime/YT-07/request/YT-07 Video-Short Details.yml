@@ -1,0 +1,25 @@
+info:
+  name: YT-07 Video/Short Details
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/youtube/video?url=https://www.youtube.com/watch?v=HrqUUjuBDOs&language=en"
+  params:
+    - name: url
+      value: "https://www.youtube.com/watch?v=HrqUUjuBDOs"
+      type: query
+    - name: language
+      value: "en"
+      type: query
+    - name: cache_max_age
+      value: ""
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

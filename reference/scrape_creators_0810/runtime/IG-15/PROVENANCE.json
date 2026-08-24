@@ -1,0 +1,26 @@
+{
+  "endpoint_id": "IG-15",
+  "endpoint_name": "Comments",
+  "platform": "Instagram",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/IG-15/attempt-003/summary.json",
+  "source_raw_path": "research/runtime/results/IG-15/attempt-003/bru-run.json",
+  "source_request_path": "bruno/Instagram/IG-15 Comments.yml",
+  "source_attempt_or_root": "attempt-003",
+  "migration_recommendation": "COPY_WITH_REDACTION",
+  "redaction_applied": true,
+  "redacted_value_count": 15,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": false,
+  "source_sha256": {
+    "summary.json": "e82be76c2d9423c8eeb40e467bf4782a1aa4caef6b26be373a8966067b1d24b4",
+    "bru-run.json": "76a96b38988a1aa977436491a37e1a4ff94dadfb6bfc0b7d13651d3f59c91465",
+    "request/IG-15 Comments.yml": "7ab3d9c7c1cfd7c708d8deb79310ffd3144ef68548ab0f22593f1e255de58e35"
+  },
+  "target_sha256": {
+    "summary.json": "e82be76c2d9423c8eeb40e467bf4782a1aa4caef6b26be373a8966067b1d24b4",
+    "bru-run.json": "de8555c7106a849be49b7774b17b20dd13ba6f169cf4bbd14c3221bd44d46774",
+    "request/IG-15 Comments.yml": "7ab3d9c7c1cfd7c708d8deb79310ffd3144ef68548ab0f22593f1e255de58e35"
+  }
+}

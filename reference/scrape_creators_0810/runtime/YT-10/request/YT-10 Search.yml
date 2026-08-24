@@ -1,0 +1,40 @@
+info:
+  name: YT-10 Search
+  type: http
+  seq: 10
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/youtube/search?query=MrBeast"
+  params:
+    - name: query
+      value: "MrBeast"
+      type: query
+    - name: uploadDate
+      value:
+      type: query
+    - name: sortBy
+      value:
+      type: query
+    - name: type
+      value:
+      type: query
+    - name: duration
+      value:
+      type: query
+    - name: region
+      value:
+      type: query
+    - name: continuationToken
+      value:
+      type: query
+    - name: includeExtras
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

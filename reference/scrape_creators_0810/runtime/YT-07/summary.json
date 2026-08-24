@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "YT-07",
+  "request_file": "bruno/YouTube/YT-07 Video-Short Details.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 2408,
+  "response_size_bytes": 14845,
+  "credits_charged": 1,
+  "credits_remaining": 23902,
+  "error": null,
+  "response_saved": true
+}

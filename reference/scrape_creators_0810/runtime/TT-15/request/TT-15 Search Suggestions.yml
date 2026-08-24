@@ -1,0 +1,22 @@
+info:
+  name: TT-15 Search Suggestions
+  type: http
+  seq: 16
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/tiktok/search/suggestions?query=car%20vacuum"
+  params:
+    - name: query
+      value: "car vacuum"
+      type: query
+    - name: region
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

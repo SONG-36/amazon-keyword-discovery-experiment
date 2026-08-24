@@ -1,0 +1,22 @@
+info:
+  name: IG-09 Popular Search
+  type: http
+  seq: 38
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/instagram/search/popular?query=car%20vacuum"
+  params:
+    - name: query
+      value: "car vacuum"
+      type: query
+    - name: cursor
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

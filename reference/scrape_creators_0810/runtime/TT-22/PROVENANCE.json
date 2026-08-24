@@ -1,0 +1,24 @@
+{
+  "endpoint_id": "TT-22",
+  "endpoint_name": "Trending Feed",
+  "platform": "TikTok",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/TT-22/attempt-001/summary.json",
+  "source_raw_path": "research/runtime/responses_raw/TT-22/response.json",
+  "source_request_path": null,
+  "source_attempt_or_root": "attempt-001",
+  "migration_recommendation": "COPY_WITH_REDACTION",
+  "redaction_applied": true,
+  "redacted_value_count": 270,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": true,
+  "source_sha256": {
+    "summary.json": "17dd0f7c1bea3c1826e57d473dc2bc230dbbecfc9f5d00788d3afe7d3900aade",
+    "response.json": "aba0b48a8035b7503c260f9ff53a98ec58d925886b8a7a82ff2b3f3d1285a87f"
+  },
+  "target_sha256": {
+    "summary.json": "17dd0f7c1bea3c1826e57d473dc2bc230dbbecfc9f5d00788d3afe7d3900aade",
+    "response.json": "82b4c1c3b6dac257136e8740171c800f42a20a5b845f6b099e3ebddeecbe1b9d"
+  }
+}

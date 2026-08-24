@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "IG-12",
+  "request_file": "bruno/Instagram/IG-12 Search Reels.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 4752,
+  "response_size_bytes": 61809,
+  "credits_charged": 1,
+  "credits_remaining": 23987,
+  "error": null,
+  "response_saved": true
+}

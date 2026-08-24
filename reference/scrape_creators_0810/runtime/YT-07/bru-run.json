@@ -1,0 +1,440 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "YouTube/YT-07 Video-Short Details.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v1/youtube/video?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHrqUUjuBDOs&language=en",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23902,
+            "credits_charged": 1,
+            "type": "video",
+            "id": "HrqUUjuBDOs",
+            "title": "Best Car Vacuum 2026 - Just Buy THIS ONE",
+            "description": "Armor All AA255W at Amazon: https://geni.us/GX0Bkm\n\nOur Favorite Robot Vacuums \nBest Overall (Amazon): https://geni.us/Deeh\nBest Value (Amazon): https://geni.us/2IvPxmx\nBest Budget (Amazon): https://geni.us/DZQdd\n\nOur Favorite Cordless Vacuums \nBest Overall (Amazon): https://geni.us/9GxB6R2 \nBest Value (Amazon): https://geni.us/2wV473\nBest Budget (Amazon): https://geni.us/dVQP \n\nOur Favorite Hard Floor Vacuum Mop Combo \nBest Overall (Amazon): https://geni.us/f4bLtd6 \nBest Value (Amazon): https://geni.us/4g3Oqf \nBest Budget (Amazon): https://geni.us/HXJDDz \n\nOur Favorite Upright Vacuums (Corded) \nBest Overall (Amazon): https://geni.us/xABcu6\nBest Value (Amazon): https://geni.us/YTXk \nBest Budget (Amazon): https://geni.us/9KQyuZ\nBest Ultra Budget (Amazon): https://geni.us/PBfeS \n\nOur Favorite Carpet Cleaners \nBest Overall (Amazon): https://geni.us/68oKyg \nBest Value (Amazon): https://geni.us/kgct \nBest Budget (Amazon): https://geni.us/HFiolZO \n\nOur Favorite Air Purifiers \nBest Overall (Amazon): https://geni.us/4dBqc \nBest Value (Amazon): https://geni.us/RqyvVx \nBest Budget (Amazon): https://geni.us/DMMK5 \n\n#NOTsponsored #ProductReview #VacuumWars #cardetailing \n\nRead this review at the Vacuum Wars website: https://vacuumwars.com/best-car-vacuum/\n\nOur Top 20 Robot Vacuums at the Vacuum Wars website: https://vacuumwars.com/vacuum-wars-be...\n\nOur second YouTube channel -  Vacuum Wars Extra:    / @vacuumwarsextra4132  \n\nWeb: http://www.vacuumwars.com/\n\nFacebook:   / vacuumwars  \n\nTwitter:   / vacuumwars  \n\nInstagram:   / vacuumwars  \n\nPinterest:   / vacuumwars  \n\n00:00 Best Vacuum for Car Cleaning\n01:01 What Matters Most in a Car Vacuum\n01:38 Why Most Mini Car Vacuums Lack Power\n02:12 Car Vacuum Suction Compared\n03:11 Why Cordless Stick Vacuums Are Not Ideal\n03:26 Finding the Right Size and Portability\n04:26 Attachments and Tools\n05:30 Our #1 Car Vacuum Pick\n\nThis is an unsponsored review. In keeping with our core mission of creating unbiased content, Vacuum Wars no longer accepts complimentary products or participates in partnerships or collaborations with manufacturers.\n\nWe participate in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn fees by linking to Amazon.com and affiliated sites. The links are \"Genius Links.\" In the case of Amazon, Genius links direct you to the Amazon store for your country. For example, if you are from Canada, the Genius links will direct you to the Amazon.ca listing instead of the Amazon.com listing.",
+            "descriptionLinks": [
+              "https://geni.us/GX0Bkm",
+              "https://geni.us/Deeh",
+              "https://geni.us/2IvPxmx",
+              "https://geni.us/DZQdd",
+              "https://geni.us/9GxB6R2",
+              "https://geni.us/2wV473",
+              "https://geni.us/dVQP",
+              "https://geni.us/f4bLtd6",
+              "https://geni.us/4g3Oqf",
+              "https://geni.us/HXJDDz",
+              "https://geni.us/xABcu6",
+              "https://geni.us/YTXk",
+              "https://geni.us/9KQyuZ",
+              "https://geni.us/PBfeS",
+              "https://geni.us/68oKyg",
+              "https://geni.us/kgct",
+              "https://geni.us/HFiolZO",
+              "https://geni.us/4dBqc",
+              "https://geni.us/RqyvVx",
+              "https://geni.us/DMMK5",
+              "https://www.youtube.com/hashtag/notsponsored",
+              "https://www.youtube.com/hashtag/productreview",
+              "https://www.youtube.com/hashtag/vacuumwars",
+              "https://www.youtube.com/hashtag/cardetailing",
+              "https://vacuumwars.com/best-car-vacuum/",
+              "https://vacuumwars.com/vacuum-wars-best-robot-vacuums/",
+              "https://www.youtube.com/channel/UCdLsWCUILEU1fDBwlhz-Kfw",
+              "http://www.vacuumwars.com/",
+              "https://www.facebook.com/vacuumwars",
+              "https://twitter.com/vacuumwars",
+              "https://www.instagram.com/vacuumwars",
+              "https://www.pinterest.com/vacuumwars/",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=61s",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=98s",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=132s",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=191s",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=206s",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=266s",
+              "https://www.youtube.com/watch?v=HrqUUjuBDOs&t=330s"
+            ],
+            "commentCountText": "73",
+            "commentCountInt": 73,
+            "likeCountText": "311",
+            "likeCountInt": 311,
+            "viewCountText": "8,216",
+            "viewCountInt": 8216,
+            "publishDateText": "Jul 17, 2026",
+            "collaborators": [],
+            "channel": {
+              "id": "UCvavJlMjlTd4wLwi9yKCtew",
+              "url": "https://www.youtube.com/@VacuumWars",
+              "handle": "VacuumWars",
+              "title": "Vacuum Wars"
+            },
+            "chapters": [
+              {
+                "title": "Best Vacuum for Car Cleaning",
+                "timeDescription": "0:00",
+                "startSeconds": 0
+              },
+              {
+                "title": "What Matters Most in a Car Vacuum",
+                "timeDescription": "1:01",
+                "startSeconds": 61
+              },
+              {
+                "title": "Why Most Mini Car Vacuums Lack Power",
+                "timeDescription": "1:38",
+                "startSeconds": 98
+              },
+              {
+                "title": "Car Vacuum Suction Compared",
+                "timeDescription": "2:12",
+                "startSeconds": 132
+              },
+              {
+                "title": "Why Cordless Stick Vacuums Are Not Ideal",
+                "timeDescription": "3:11",
+                "startSeconds": 191
+              },
+              {
+                "title": "Finding the Right Size and Portability",
+                "timeDescription": "3:26",
+                "startSeconds": 206
+              },
+              {
+                "title": "Attachments and Tools",
+                "timeDescription": "4:26",
+                "startSeconds": 266
+              },
+              {
+                "title": "Our #1 Car Vacuum Pick",
+                "timeDescription": "5:30",
+                "startSeconds": 330
+              }
+            ],
+            "watchNextVideos": [
+              {
+                "id": "KU1pbAOQR5c",
+                "title": "Ultimate Car Vacuum Tier List 2026",
+                "thumbnail": "https://i.ytimg.com/vi/KU1pbAOQR5c/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLAdAzwhj4qbPgq3l1-ZqqCOnivpTg",
+                "channel": {
+                  "title": "Vacuum Nerds",
+                  "url": "https://www.youtube.com/@vacuumnerds",
+                  "handle": "vacuumnerds",
+                  "id": "UCXr7DUq4hhhh-R_NDifRemg"
+                },
+                "publishedTimeText": "1 month ago",
+                "publishedTime": "2026-07-11T10:12:56.197Z",
+                "publishDateText": "1 month ago",
+                "publishDate": "2026-07-11T10:12:56.197Z",
+                "viewCountText": "9.8K views",
+                "viewCountInt": 9800,
+                "lengthText": "13:32",
+                "lengthInSeconds": 812,
+                "videoUrl": "https://www.youtube.com/watch?v=KU1pbAOQR5c"
+              },
+              {
+                "id": "4PZuPLvh-7k",
+                "title": "This Shop Vac Destroyed the Competition!",
+                "thumbnail": "https://i.ytimg.com/vi/4PZuPLvh-7k/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLD-I97CPJqumc9StpKjVwq5Av6G_Q",
+                "channel": {
+                  "title": "Project Farm",
+                  "url": "https://www.youtube.com/@ProjectFarm",
+                  "handle": "ProjectFarm",
+                  "id": "UC2rzsm1Qi6N1X-wuOg_p0Ng"
+                },
+                "publishedTimeText": "4 weeks ago",
+                "publishedTime": "2026-07-14T10:12:56.197Z",
+                "publishDateText": "4 weeks ago",
+                "publishDate": "2026-07-14T10:12:56.197Z",
+                "viewCountText": "715K views",
+                "viewCountInt": 715000,
+                "lengthText": "18:34",
+                "lengthInSeconds": 1114,
+                "videoUrl": "https://www.youtube.com/watch?v=4PZuPLvh-7k"
+              },
+              {
+                "id": "ttdTQanJELM",
+                "title": "Best Wet Dry Shop Vacs 2026 | Top 5 Best Shop Vacs 2026",
+                "thumbnail": "https://i.ytimg.com/vi/ttdTQanJELM/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLBrZ7_usZfJNl8_6_PXU_606M79Kw",
+                "channel": {
+                  "title": "Review Express",
+                  "url": "https://www.youtube.com/@reviewexpress9121",
+                  "handle": "reviewexpress9121",
+                  "id": "UC3wsO-LF4tqNJ9HMYjdGZPg"
+                },
+                "publishedTimeText": "9 days ago",
+                "publishedTime": "2026-08-02T10:12:56.197Z",
+                "publishDateText": "9 days ago",
+                "publishDate": "2026-08-02T10:12:56.197Z",
+                "viewCountText": "45 views",
+                "viewCountInt": 45,
+                "lengthText": "5:51",
+                "lengthInSeconds": 351,
+                "videoUrl": "https://www.youtube.com/watch?v=ttdTQanJELM"
+              },
+              {
+                "id": "ls7BwoRhM9Q",
+                "title": "9 Things Plumbers Don't Want You to Know About Hydrogen Peroxide (#4 Saves $300)",
+                "thumbnail": "https://i.ytimg.com/vi/ls7BwoRhM9Q/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLC_1p4xc5jSRMQdv7ESMpyfpJSLuQ",
+                "channel": {
+                  "title": "TheCheapFix",
+                  "url": "https://www.youtube.com/@TheCheapFix",
+                  "handle": "TheCheapFix",
+                  "id": "UC7xrSTuKm8YPd2l6WPgMt-g"
+                },
+                "publishedTimeText": "2 months ago",
+                "publishedTime": "2026-06-11T10:12:56.197Z",
+                "publishDateText": "2 months ago",
+                "publishDate": "2026-06-11T10:12:56.197Z",
+                "viewCountText": "1.6M views",
+                "viewCountInt": 1600000,
+                "lengthText": "13:18",
+                "lengthInSeconds": 798,
+                "videoUrl": "https://www.youtube.com/watch?v=ls7BwoRhM9Q"
+              },
+              {
+                "id": "w5LFKckNORw",
+                "title": "12 Brand New Cars Nobody Wants in 2026 - ROTTING ON LOTS",
+                "thumbnail": "https://i.ytimg.com/vi/w5LFKckNORw/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLAXjsBnBXeU5fLMw1jZji_SVCreOg",
+                "channel": {
+                  "title": "the SUV geek",
+                  "url": "https://www.youtube.com/@theSUVgeek",
+                  "handle": "theSUVgeek",
+                  "id": "UCm31-CCMicTBp0VEhoheBAA"
+                },
+                "publishedTimeText": "3 months ago",
+                "publishedTime": "2026-05-11T10:12:56.197Z",
+                "publishDateText": "3 months ago",
+                "publishDate": "2026-05-11T10:12:56.197Z",
+                "viewCountText": "4.4M views",
+                "viewCountInt": 4400000,
+                "lengthText": "14:45",
+                "lengthInSeconds": 885,
+                "videoUrl": "https://www.youtube.com/watch?v=w5LFKckNORw"
+              },
+              {
+                "id": "PMugNO2nasM",
+                "title": "My Golden Retriever Heals a Terrified Rescue Kitten in Just 3 Meetings!",
+                "thumbnail": "https://i.ytimg.com/vi/PMugNO2nasM/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLCpjssNZdH0ZTdqW_e40GTiQto2aw",
+                "channel": {
+                  "title": "Cat Dog Diary",
+                  "url": "https://www.youtube.com/@CatDogDiary-6868",
+                  "handle": "CatDogDiary-6868",
+                  "id": "UCmzO97ypyUKqA1pGEAzmmGA"
+                },
+                "publishedTimeText": "2 months ago",
+                "publishedTime": "2026-06-11T10:12:56.197Z",
+                "publishDateText": "2 months ago",
+                "publishDate": "2026-06-11T10:12:56.197Z",
+                "viewCountText": "11M views",
+                "viewCountInt": 11000000,
+                "lengthText": "6:04",
+                "lengthInSeconds": 364,
+                "videoUrl": "https://www.youtube.com/watch?v=PMugNO2nasM"
+              },
+              {
+                "id": "SpGrHPv3CDM",
+                "title": "Entitled Brat Thought It Was a Joke… Judge SHATTERED Her Ego",
+                "thumbnail": "https://i.ytimg.com/vi/SpGrHPv3CDM/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLBJ_hqDYq7owyV14PJSKui0S2RQaA",
+                "channel": {
+                  "title": "Legal files and Docket Court",
+                  "url": "https://www.youtube.comundefined"
+                },
+                "publishedTimeText": "6 days ago",
+                "publishedTime": "2026-08-05T10:12:56.197Z",
+                "publishDateText": "6 days ago",
+                "publishDate": "2026-08-05T10:12:56.197Z",
+                "viewCountText": "1.2M views",
+                "viewCountInt": 1200000,
+                "lengthText": "13:32",
+                "lengthInSeconds": 812,
+                "videoUrl": "https://www.youtube.com/watch?v=SpGrHPv3CDM"
+              },
+              {
+                "id": "bUkvDe0x47A",
+                "title": "We Bought Temu's Craziest Product!!!",
+                "thumbnail": "https://i.ytimg.com/vi/bUkvDe0x47A/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLA4w7eEuc3SW_-DZwuXAki-ra2xsA",
+                "channel": {
+                  "title": "goonzquad",
+                  "url": "https://www.youtube.com/@goonzquad",
+                  "handle": "goonzquad",
+                  "id": "UCwO_xoYm2vjhu4kZSxFO5mA"
+                },
+                "publishedTimeText": "1 month ago",
+                "publishedTime": "2026-07-11T10:12:56.197Z",
+                "publishDateText": "1 month ago",
+                "publishDate": "2026-07-11T10:12:56.197Z",
+                "viewCountText": "6.3M views",
+                "viewCountInt": 6300000,
+                "lengthText": "24:08",
+                "lengthInSeconds": 1448,
+                "videoUrl": "https://www.youtube.com/watch?v=bUkvDe0x47A"
+              },
+              {
+                "id": "-HyN-GPu1uY",
+                "title": "🚨 If Cops Say \"I Smell Alcohol\" — Say THIS Immediately (It's a Trap)",
+                "thumbnail": "https://i.ytimg.com/vi/-HyN-GPu1uY/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLBKjnYymO8zfL-d5N3W9K9VmAfsRw",
+                "channel": {
+                  "title": "James Whitmore",
+                  "url": "https://www.youtube.com/@JamesWhitmoreYT",
+                  "handle": "JamesWhitmoreYT",
+                  "id": "UCZmxacOPIW6PsPax-dJ0s5w"
+                },
+                "publishedTimeText": "9 days ago",
+                "publishedTime": "2026-08-02T10:12:56.197Z",
+                "publishDateText": "9 days ago",
+                "publishDate": "2026-08-02T10:12:56.197Z",
+                "viewCountText": "1.3M views",
+                "viewCountInt": 1300000,
+                "lengthText": "14:22",
+                "lengthInSeconds": 862,
+                "videoUrl": "https://www.youtube.com/watch?v=-HyN-GPu1uY"
+              },
+              {
+                "id": "nRVAd1TNO_U",
+                "title": "Top 5 Best Car Vacuum Cleaners 2026 | Powerful, Portable & Budget-Friendly Picks",
+                "thumbnail": "https://i.ytimg.com/vi/nRVAd1TNO_U/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLCQ7y-fa2j3M4rsVS_cqBWYkN5Pow",
+                "channel": {
+                  "title": "Trusted Gadget Picks",
+                  "url": "https://www.youtube.com/@TrustedGadgetPicks",
+                  "handle": "TrustedGadgetPicks",
+                  "id": "UCAIllXI5bNQ1aK-ejoSuzug"
+                },
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:12:56.197Z",
+                "publishDateText": "3 weeks ago",
+                "publishDate": "2026-07-21T10:12:56.197Z",
+                "viewCountText": "273 views",
+                "viewCountInt": 273,
+                "lengthText": "5:48",
+                "lengthInSeconds": 348,
+                "videoUrl": "https://www.youtube.com/watch?v=nRVAd1TNO_U"
+              },
+              {
+                "id": "7Td2vuQiWWg",
+                "title": "BEST Handheld Blower For Car Detailing | Greenworks | Ryobi | Kobalt | Hyper Tough",
+                "thumbnail": "https://i.ytimg.com/vi/7Td2vuQiWWg/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLAI9pxNyNBy_yE4q-Zt8TmSYq69Cg",
+                "channel": {
+                  "title": "Cars With Keav",
+                  "url": "https://www.youtube.com/@CarsWithKeav",
+                  "handle": "CarsWithKeav",
+                  "id": "UCZSzKRw3_nHiAOlby8-8pUA"
+                },
+                "publishedTimeText": "3 weeks ago",
+                "publishedTime": "2026-07-21T10:12:56.197Z",
+                "publishDateText": "3 weeks ago",
+                "publishDate": "2026-07-21T10:12:56.197Z",
+                "viewCountText": "12K views",
+                "viewCountInt": 12000,
+                "lengthText": "28:32",
+                "lengthInSeconds": 1712,
+                "videoUrl": "https://www.youtube.com/watch?v=7Td2vuQiWWg"
+              },
+              {
+                "id": "7-NCOGnZjKE",
+                "title": "Man Spent Two Years Building HUGE Wooden House for his Family | Start to Finish by @bjornbrenton",
+                "thumbnail": "https://i.ytimg.com/vi/7-NCOGnZjKE/hqdefault.jpg?sqp=-oaymwEqCKgBEF5IWvKriqkDHQgBFQAAiEIYAdgBAeIBCggYEAIYBjgBQAG4AvcY&rs=AOn4CLD3T-luNk7ih1prrVafb5TET9rhnA",
+                "channel": {
+                  "title": "World Build",
+                  "url": "https://www.youtube.com/@WorldBuild668",
+                  "handle": "WorldBuild668",
+                  "id": "UCQYetX_9k4Sl-r-HOLVvKnA"
+                },
+                "publishedTimeText": "1 month ago",
+                "publishedTime": "2026-07-11T10:12:56.197Z",
+                "publishDateText": "1 month ago",
+                "publishDate": "2026-07-11T10:12:56.197Z",
+                "viewCountText": "3.7M views",
+                "viewCountInt": 3700000,
+                "lengthText": "43:37",
+                "lengthInSeconds": 2617,
+                "videoUrl": "https://www.youtube.com/watch?v=7-NCOGnZjKE"
+              }
+            ],
+            "thumbnail": "https://img.youtube.com/vi/HrqUUjuBDOs/maxresdefault.jpg",
+            "publishDate": "2026-07-17T13:00:34-07:00",
+            "keywords": [
+              "vacuum wars",
+              "vacuum cleaner",
+              "product review",
+              "unsponsored review",
+              "best robot vacuum",
+              "robot vacuum and mop"
+            ],
+            "genre": "Howto & Style",
+            "durationMs": 414000,
+            "durationFormatted": "00:06:54",
+            "captionTracks": [
+              {
+                "baseUrl": "<REDACTED_SIGNED_MEDIA_URL>",
+                "name": {
+                  "simpleText": "English (auto-generated)"
+                },
+                "vssId": "a.en",
+                "languageCode": "en",
+                "kind": "asr",
+                "isTranslatable": true,
+                "trackName": ""
+              }
+            ],
+            "downloadOptions": {
+              "expiresInSeconds": "21540",
+              "hlsManifestUrl": null,
+              "dashManifestUrl": null,
+              "formats": [],
+              "note": "These are YouTube's muxed audio+video formats when exposed. Links can expire, and some videos may only expose signature-ciphered URLs."
+            },
+            "most_replayed": null,
+            "isPaidPromotion": false
+          },
+          "url": "https://api.scrapecreators.com/v1/youtube/video?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DHrqUUjuBDOs&language=en",
+          "responseTime": 2408,
+          "duration": 2408,
+          "size": 14845
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 2.440742375,
+        "name": "YT-07 Video/Short Details",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/YouTube/YT-07 Video-Short Details",
+        "path": "YouTube/YT-07 Video-Short Details.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

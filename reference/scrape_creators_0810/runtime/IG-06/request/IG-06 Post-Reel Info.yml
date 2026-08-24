@@ -1,0 +1,31 @@
+info:
+  name: IG-06 Post/Reel Info
+  type: http
+  seq: 35
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/instagram/post?url=https://www.instagram.com/reel/DbJgopiPrpo/&region=US"
+  params:
+    - name: url
+      value: "https://www.instagram.com/reel/DbJgopiPrpo/"
+      type: query
+    - name: region
+      value: "US"
+      type: query
+    - name: trim
+      value: false
+      type: query
+    - name: download_media
+      value:
+      type: query
+    - name: cache_max_age
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

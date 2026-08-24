@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "TT-07",
+  "request_file": "bruno/TikTok/TT-07 Transcript.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 3413,
+  "response_size_bytes": 1186,
+  "credits_charged": 1,
+  "credits_remaining": 23884,
+  "error": null,
+  "response_saved": true
+}

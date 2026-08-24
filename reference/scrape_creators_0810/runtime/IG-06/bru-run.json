@@ -1,0 +1,1082 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "Instagram/IG-06 Post-Reel Info.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v1/instagram/post?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDbJgopiPrpo%2F&region=US",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23910,
+            "credits_charged": 1,
+            "data": {
+              "xdt_shortcode_media": {
+                "__typename": "XDTGraphVideo",
+                "__isXDTGraphMediaInterface": "XDTGraphVideo",
+                "id": "3947830079232326248",
+                "shortcode": "DbJgopiPrpo",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "dimensions": {
+                  "height": 1920,
+                  "width": 1080
+                },
+                "gating_info": null,
+                "fact_check_overall_rating": null,
+                "fact_check_information": null,
+                "sensitivity_friction_info": null,
+                "sharing_friction_info": {
+                  "should_have_sharing_friction": false,
+                  "bloks_app_url": null
+                },
+                "media_overlay_info": null,
+                "media_preview": "ABgqmjuoJsKvXspGD+H/ANY06SMjouPrkfzrGgtwzE7sqO4HOfofYdfetJCyodkmWJBGSRhfYHqT/Ko5Eu4h4DnoFP4g/wBaKfbSysxWYHGODRRyoZTs7by03yZy5BVc44Hc9+fT05qKR1nkaPAG3GMdBg8++P8ACtQbJQHdiN2ecqOhx3I/T1qqllCpyGbJ94v0+aqQ3bb8SJrpYiEXOB15/IfX+9+VFR3dtFFGWViSMYBKc5Psc5HeinYRSwsh2uegwD1/z9KYibASep6ew9fxpUHJpJutMQsdpJOC0YBwPUZ/Lr9P50VHExWQFSQc9uKKQz//2Q==",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "display_resources": [
+                  {
+                    "src": "<REDACTED_SIGNED_CDN_URL>",
+                    "config_width": 640,
+                    "config_height": 1137
+                  },
+                  {
+                    "src": "<REDACTED_SIGNED_CDN_URL>",
+                    "config_width": 750,
+                    "config_height": 1333
+                  },
+                  {
+                    "src": "<REDACTED_SIGNED_CDN_URL>",
+                    "config_width": 1080,
+                    "config_height": 1920
+                  }
+                ],
+                "accessibility_caption": null,
+                "dash_info": {
+                  "is_dash_eligible": true,
+                  "video_dash_manifest": "<REDACTED_SIGNED_CDN_URL>",
+                  "number_of_qualities": 9
+                },
+                "has_audio": true,
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_view_count": 7790,
+                "video_play_count": 104778,
+                "encoding_status": null,
+                "is_published": true,
+                "product_type": "clips",
+                "title": "",
+                "video_duration": 14.333,
+                "clips_music_attribution_info": {
+                  "artist_name": "The Fame Gang",
+                  "song_name": "Soulful Strut (Instrumental)",
+                  "uses_original_audio": false,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "430493994091859"
+                },
+                "is_video": true,
+                "tracking_token": "eyJ2ZXJzaW9uIjo1LCJwYXlsb2FkIjp7ImlzX2FuYWx5dGljc190cmFja2VkIjp0cnVlLCJ1dWlkIjoiNjRmZTk3MjI3YjNhNDM3OTgwMzZiMWU1YmY1N2UxNTkzOTQ3ODMwMDc5MjMyMzI2MjQ4In0sInNpZ25hdHVyZSI6IiJ9",
+                "upcoming_event": null,
+                "edge_media_to_tagged_user": {
+                  "edges": []
+                },
+                "owner": {
+                  "id": "4118548898",
+                  "username": "cleanthatup",
+                  "has_onboarded_to_text_post_app": true,
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "blocked_by_viewer": false,
+                  "restricted_by_viewer": null,
+                  "followed_by_viewer": false,
+                  "full_name": "Brandon Pleshek",
+                  "has_blocked_viewer": false,
+                  "is_embeds_disabled": false,
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "requested_by_viewer": false,
+                  "pass_tiering_recommendation": true,
+                  "edge_owner_to_timeline_media": {
+                    "count": 1201
+                  },
+                  "edge_followed_by": {
+                    "count": 1520438
+                  }
+                },
+                "edge_media_to_caption": {
+                  "edges": [
+                    {
+                      "node": {
+                        "created_at": "1784838284",
+                        "text": "Steal this car cleaning tip!",
+                        "id": "18128868949652573"
+                      }
+                    }
+                  ]
+                },
+                "can_see_insights_as_brand": false,
+                "caption_is_edited": false,
+                "has_ranked_comments": false,
+                "like_and_view_counts_disabled": false,
+                "edge_media_to_parent_comment": {
+                  "count": 51,
+                  "page_info": {
+                    "has_next_page": true,
+                    "end_cursor": "{\"server_cursor\": \"QVFETDh2MDFHeGtPbV9VU2dybHQ3bkxMUGZPcHZQeEF3UHhINjdkN09OVlFqRzVucjA3b0QtWnFqaU9VSDdFclVOZVl2Y1ZFaXRBQVJiMHZtTF84NWNYQw==\", \"is_server_cursor_inverse\": true}"
+                  },
+                  "edges": [
+                    {
+                      "node": {
+                        "id": "18362842762240670",
+                        "text": "Swifer --> Best tip ever 😍",
+                        "created_at": 1786427676,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "256522806",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "ciriletto"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "18350355082221717",
+                        "text": "Nice. I thought I was the only one that keeps a swiffer in the car. I used to use a paint brush to dust between the vents and crevices but found the swiffer results were visibly better.",
+                        "created_at": 1786200945,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "246794",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "ninoroy"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "18096609251375678",
+                        "text": "Towels",
+                        "created_at": 1785677192,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "2991968377",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "tracie_colozzi"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "18130885606724517",
+                        "text": "Simple but great idea",
+                        "created_at": 1785199598,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "2888486523",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "cstiglerbrown"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 1
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "17950932030236832",
+                        "text": "I do this too!!! 🔥 awesome tips",
+                        "created_at": 1785182565,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "5461763821",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "maigancleans"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "18143765440551981",
+                        "text": "Love this!!!",
+                        "created_at": 1785165631,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "10731254",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "ptognoli"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "18101790238916957",
+                        "text": "Towels",
+                        "created_at": 1785164478,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "1255085702",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "jaynegrace4"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "17951283501016412",
+                        "text": "I always have a couple micro fiber cloths in the car for that reason. And as a kid; my dad always had a small corn wisk broom in the car too, to brush off seats or floor matts. I learned that from him.",
+                        "created_at": 1785065952,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "261859613",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "jeremy_benning"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "17988182109001520",
+                        "text": "Towels",
+                        "created_at": 1785028344,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "5521924636",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "mme_maude"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false,
+                        "edge_threaded_comments": {
+                          "count": 0,
+                          "page_info": {
+                            "has_next_page": false,
+                            "end_cursor": null
+                          },
+                          "edges": []
+                        }
+                      }
+                    }
+                  ]
+                },
+                "edge_media_to_hoisted_comment": {
+                  "edges": []
+                },
+                "edge_media_preview_comment": {
+                  "count": 51,
+                  "edges": [
+                    {
+                      "node": {
+                        "id": "18350355082221717",
+                        "text": "Nice. I thought I was the only one that keeps a swiffer in the car. I used to use a paint brush to dust between the vents and crevices but found the swiffer results were visibly better.",
+                        "created_at": 1786200945,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "246794",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "ninoroy"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "18362842762240670",
+                        "text": "Swifer --> Best tip ever 😍",
+                        "created_at": 1786427676,
+                        "did_report_as_spam": false,
+                        "owner": {
+                          "id": "256522806",
+                          "is_verified": false,
+                          "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                          "username": "ciriletto"
+                        },
+                        "viewer_has_liked": false,
+                        "edge_liked_by": {
+                          "count": 0
+                        },
+                        "is_restricted_pending": false
+                      }
+                    }
+                  ]
+                },
+                "comments_disabled": false,
+                "commenting_disabled_for_viewer": false,
+                "taken_at_timestamp": 1784838284,
+                "edge_media_preview_like": {
+                  "count": 1673,
+                  "edges": []
+                },
+                "edge_media_to_sponsor_user": {
+                  "edges": []
+                },
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "nft_asset_info": null,
+                "viewer_has_liked": false,
+                "viewer_has_saved": false,
+                "viewer_has_saved_to_collection": false,
+                "viewer_in_photo_of_you": false,
+                "viewer_can_reshare": true,
+                "is_ad": false,
+                "edge_web_media_to_related_media": {
+                  "edges": []
+                },
+                "coauthor_producers": [],
+                "pinned_for_users": [],
+                "edge_related_profiles": {
+                  "edges": [
+                    {
+                      "node": {
+                        "id": "38953066225",
+                        "full_name": "Vanesa Amaro",
+                        "is_private": false,
+                        "is_verified": true,
+                        "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                        "username": "vanesa_amaro_",
+                        "edge_followed_by": {
+                          "count": 2225620
+                        },
+                        "edge_owner_to_timeline_media": {
+                          "count": 2021,
+                          "edges": [
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3576147189938184555",
+                                "shortcode": "DGhBuwIxuFr",
+                                "edge_media_preview_like": {
+                                  "count": 15281
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 2839
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "38953066225",
+                                  "username": "vanesa_amaro_"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3960966175082723754",
+                                "shortcode": "Db4LcAJJLmq",
+                                "edge_media_preview_like": {
+                                  "count": 1932
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 18
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "38953066225",
+                                  "username": "vanesa_amaro_"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3960287717596717974",
+                                "shortcode": "Db1xLJXseOW",
+                                "edge_media_preview_like": {
+                                  "count": 4639
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 126
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "38953066225",
+                                  "username": "vanesa_amaro_"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "45368099189",
+                        "full_name": "Not the Worst Cleaner - Brogan",
+                        "is_private": false,
+                        "is_verified": true,
+                        "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                        "username": "nottheworstcleaner_",
+                        "edge_followed_by": {
+                          "count": 2238863
+                        },
+                        "edge_owner_to_timeline_media": {
+                          "count": 655,
+                          "edges": [
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3960193129087601248",
+                                "shortcode": "Db1bqs9NYpg",
+                                "edge_media_preview_like": {
+                                  "count": 21818
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 196
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "45368099189",
+                                  "username": "nottheworstcleaner_"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3956537664349866487",
+                                "shortcode": "DbocgsIBwn3",
+                                "edge_media_preview_like": {
+                                  "count": 8092
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 140
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "340387363",
+                                  "username": "scrubdaddy"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3955700935114943344",
+                                "shortcode": "DbleQrTNOtw",
+                                "edge_media_preview_like": {
+                                  "count": 127860
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 747
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "45368099189",
+                                  "username": "nottheworstcleaner_"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "31693608544",
+                        "full_name": "Edge Cleaning Service",
+                        "is_private": false,
+                        "is_verified": false,
+                        "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                        "username": "edgecleaningwa",
+                        "edge_followed_by": {
+                          "count": 1293198
+                        },
+                        "edge_owner_to_timeline_media": {
+                          "count": 592,
+                          "edges": [
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3961005016277283873",
+                                "shortcode": "Db4URN0v3Qh",
+                                "edge_media_preview_like": {
+                                  "count": 1168
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 233
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "31693608544",
+                                  "username": "edgecleaningwa"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3960156609971995986",
+                                "shortcode": "Db1TXR4S8VS",
+                                "edge_media_preview_like": {
+                                  "count": 30131
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 286
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "31693608544",
+                                  "username": "edgecleaningwa"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3959616473135436699",
+                                "shortcode": "DbzYjQQBdOb",
+                                "edge_media_preview_like": {
+                                  "count": 705
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 119
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "31693608544",
+                                  "username": "edgecleaningwa"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "2021741236",
+                        "full_name": "Mason Smith",
+                        "is_private": false,
+                        "is_verified": true,
+                        "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                        "username": "dadsocial",
+                        "edge_followed_by": {
+                          "count": 6186520
+                        },
+                        "edge_owner_to_timeline_media": {
+                          "count": 931,
+                          "edges": [
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3960860565987349865",
+                                "shortcode": "Db3zbMAh1Vp",
+                                "edge_media_preview_like": {
+                                  "count": 11237
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 139
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "2021741236",
+                                  "username": "dadsocial"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3959967684836499248",
+                                "shortcode": "Db0oaDotJ8w",
+                                "edge_media_preview_like": {
+                                  "count": 165777
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 665
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "2021741236",
+                                  "username": "dadsocial"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3958817326576346480",
+                                "shortcode": "Dbwi2JBPqVw",
+                                "edge_media_preview_like": {
+                                  "count": 434021
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 1503
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "2021741236",
+                                  "username": "dadsocial"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "36502727124",
+                        "full_name": "Home Organizing & Cleaning Pro",
+                        "is_private": false,
+                        "is_verified": false,
+                        "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                        "username": "tidycademypro",
+                        "edge_followed_by": {
+                          "count": 227066
+                        },
+                        "edge_owner_to_timeline_media": {
+                          "count": 324,
+                          "edges": [
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3389854193932562812",
+                                "shortcode": "C8LLm3dt_F8",
+                                "edge_media_preview_like": {
+                                  "count": 1358
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 17
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "36502727124",
+                                  "username": "tidycademypro"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3179444090612914426",
+                                "shortcode": "Cwfp44UMpj6",
+                                "edge_media_preview_like": {
+                                  "count": 8642
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 100
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "36502727124",
+                                  "username": "tidycademypro"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3389055646677938486",
+                                "shortcode": "C8IWCeYRTE2",
+                                "edge_media_preview_like": {
+                                  "count": 2499
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 32
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "36502727124",
+                                  "username": "tidycademypro"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "node": {
+                        "id": "39144344233",
+                        "full_name": "Lisa Sosa",
+                        "is_private": false,
+                        "is_verified": true,
+                        "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                        "username": "cleanhappyco",
+                        "edge_followed_by": {
+                          "count": 753216
+                        },
+                        "edge_owner_to_timeline_media": {
+                          "count": 755,
+                          "edges": [
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3960700946532640348",
+                                "shortcode": "Db3PIazoaZc",
+                                "edge_media_preview_like": {
+                                  "count": 386
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 6
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "39144344233",
+                                  "username": "cleanhappyco"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3950504166855769406",
+                                "shortcode": "DbTApvtI30-",
+                                "edge_media_preview_like": {
+                                  "count": 4047
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 35
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "39144344233",
+                                  "username": "cleanhappyco"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            },
+                            {
+                              "node": {
+                                "__typename": "XDTGraphVideo",
+                                "id": "3948453081374744155",
+                                "shortcode": "DbLuShfo15b",
+                                "edge_media_preview_like": {
+                                  "count": 892
+                                },
+                                "edge_media_preview_comment": {
+                                  "count": 8
+                                },
+                                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                                "owner": {
+                                  "id": "39144344233",
+                                  "username": "cleanhappyco"
+                                },
+                                "gating_info": null,
+                                "sharing_friction_info": {
+                                  "should_have_sharing_friction": false,
+                                  "bloks_app_url": null
+                                },
+                                "media_overlay_info": null,
+                                "is_video": true,
+                                "accessibility_caption": null
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            "extensions": {
+              "is_final": true,
+              "server_metadata": {
+                "request_start_time_ms": 1786443104718,
+                "time_at_flush_ms": 1786443105313
+              }
+            },
+            "status": "ok"
+          },
+          "url": "https://api.scrapecreators.com/v1/instagram/post?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDbJgopiPrpo%2F&region=US",
+          "responseTime": 1834,
+          "duration": 1834,
+          "size": 56535
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 1.869018292,
+        "name": "IG-06 Post/Reel Info",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/Instagram/IG-06 Post-Reel Info",
+        "path": "Instagram/IG-06 Post-Reel Info.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

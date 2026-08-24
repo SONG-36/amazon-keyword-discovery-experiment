@@ -1,0 +1,88 @@
+# IG-12 Sanitization Report
+
+- Endpoint ID: IG-12
+- Source evidence path: `research/runtime/results/IG-12/bru-run.json`
+- Target evidence file: `bru-run.json`
+- Number of replacements: 73
+- Replacement placeholder: `<REDACTED_SIGNED_CDN_URL>`
+- Reason: signed/tokenized Instagram CDN URL; full URL values replaced in target copy only.
+- Source evidence modified: NO
+- Changed non-URL field count: 0
+
+## Replaced JSON Paths
+
+- `$[0].results[0].response.data.reels[0].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].comments[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].comments[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].comments[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].comments[3].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].comments[4].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[0].comments[5].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[3].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[4].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[5].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[6].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[7].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[8].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[1].comments[9].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].comments[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].comments[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].comments[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].comments[3].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[2].comments[4].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[3].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[3].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[3].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[3].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[4].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[4].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[4].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[4].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[5].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[5].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[5].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[5].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].comments[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].comments[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[6].comments[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].comments[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].comments[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[7].comments[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[8].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[8].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[8].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[8].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].thumbnail_src` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].display_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].video_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].comments[0].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].comments[1].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].comments[2].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].comments[3].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].comments[4].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+- `$[0].results[0].response.data.reels[9].comments[5].owner.profile_pic_url` → `<REDACTED_SIGNED_CDN_URL>`
+
+No original URL, query string, signature, or token value is recorded in this report.

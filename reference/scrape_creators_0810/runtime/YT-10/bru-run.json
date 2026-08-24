@@ -1,0 +1,1127 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "YouTube/YT-10 Search.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v1/youtube/search?query=MrBeast",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23871,
+            "credits_charged": 1,
+            "videos": [
+              {
+                "type": "video",
+                "id": "Af6i6ChAVTw",
+                "url": "https://www.youtube.com/watch?v=Af6i6ChAVTw",
+                "title": "Last To Leave Mansion, Keeps It",
+                "thumbnail": "https://i.ytimg.com/vi/Af6i6ChAVTw/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAvuQ9DLHH4XXsRrkcAyhat0d2foA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "58,746,542 views",
+                "viewCountInt": 58746542,
+                "publishedTimeText": "3 days ago",
+                "publishedTime": "2026-08-09T01:15:25.772Z",
+                "lengthText": "57:51",
+                "lengthSeconds": 3471,
+                "badges": [
+                  "New",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "lVylRtlPOIE",
+                "url": "https://www.youtube.com/watch?v=lVylRtlPOIE",
+                "title": "I Granted 100 Kids Their Biggest Wish!",
+                "thumbnail": "https://i.ytimg.com/vi/lVylRtlPOIE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD6JEtacUPYEkQL-f5Mz8oqTAuaxg",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "50,570,902 views",
+                "viewCountInt": 50570902,
+                "publishedTimeText": "2 weeks ago",
+                "publishedTime": "2026-07-29T01:15:25.772Z",
+                "lengthText": "14:35",
+                "lengthSeconds": 875,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "iYlODtkyw_I",
+                "url": "https://www.youtube.com/watch?v=iYlODtkyw_I",
+                "title": "Survive 30 Days Chained To A Stranger, Win $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/iYlODtkyw_I/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBU1QVhLMtEuuBca1wgQmYkFItayg",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "86,234,620 views",
+                "viewCountInt": 86234620,
+                "publishedTimeText": "1 month ago",
+                "publishedTime": "2026-07-12T01:15:25.772Z",
+                "lengthText": "35:05",
+                "lengthSeconds": 2105,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "__fmDj0ZJ1Q",
+                "url": "https://www.youtube.com/watch?v=__fmDj0ZJ1Q",
+                "title": "50 YouTube Legends Fight For $1,000,000",
+                "thumbnail": "https://i.ytimg.com/vi/__fmDj0ZJ1Q/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDwmVtsk4QNW96aN67LcFklKzHxCA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "78,852,184 views",
+                "viewCountInt": 78852184,
+                "publishedTimeText": "1 month ago",
+                "publishedTime": "2026-07-12T01:15:25.772Z",
+                "lengthText": "32:08",
+                "lengthSeconds": 1928,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "GpQSUjNsNm0",
+                "url": "https://www.youtube.com/watch?v=GpQSUjNsNm0",
+                "title": "7 Days Stranded in The Arctic",
+                "thumbnail": "https://i.ytimg.com/vi/GpQSUjNsNm0/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAaEf4jhSQyQFkcpVmzkLDZwNfYcw",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "110,998,805 views",
+                "viewCountInt": 110998805,
+                "publishedTimeText": "2 months ago",
+                "publishedTime": "2026-06-12T01:15:25.772Z",
+                "lengthText": "32:15",
+                "lengthSeconds": 1935,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "AaMdXZMvT3w",
+                "url": "https://www.youtube.com/watch?v=AaMdXZMvT3w",
+                "title": "Survive 30 Days On An Island With Your Ex, Win $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/AaMdXZMvT3w/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCH6OarkzywofjR6PfF9_fd5WdxDQ",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "98,981,902 views",
+                "viewCountInt": 98981902,
+                "publishedTimeText": "2 months ago",
+                "publishedTime": "2026-06-12T01:15:25.772Z",
+                "lengthText": "39:09",
+                "lengthSeconds": 2349,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "6Zy5VLcEbZc",
+                "url": "https://www.youtube.com/watch?v=6Zy5VLcEbZc",
+                "title": "I Stranded 100 People In The Wilderness For $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/6Zy5VLcEbZc/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAV0yc5cmwIGZjhGjy5dAWqXyzo2A",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "149,726,773 views",
+                "viewCountInt": 149726773,
+                "publishedTimeText": "3 months ago",
+                "publishedTime": "2026-05-12T01:15:25.772Z",
+                "lengthText": "37:00",
+                "lengthSeconds": 2220,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "zRtGL0-5rg4",
+                "url": "https://www.youtube.com/watch?v=zRtGL0-5rg4",
+                "title": "Last To Leave Grocery Store, Wins $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/zRtGL0-5rg4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC3levAcG7v3OIlBiBQpDgNeumcoA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "179,877,675 views",
+                "viewCountInt": 179877675,
+                "publishedTimeText": "3 months ago",
+                "publishedTime": "2026-05-12T01:15:25.772Z",
+                "lengthText": "42:57",
+                "lengthSeconds": 2577,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "DXVHmGoCTco",
+                "url": "https://www.youtube.com/watch?v=DXVHmGoCTco",
+                "title": "50 Streamers Fight for $1,000,000",
+                "thumbnail": "https://i.ytimg.com/vi/DXVHmGoCTco/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCreHE_oNdRRmPJlC658fl09ks6PA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "119,253,155 views",
+                "viewCountInt": 119253155,
+                "publishedTimeText": "4 months ago",
+                "publishedTime": "2026-04-12T01:15:25.772Z",
+                "lengthText": "49:31",
+                "lengthSeconds": 2971,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "zajUgQLviwk",
+                "url": "https://www.youtube.com/watch?v=zajUgQLviwk",
+                "title": "Last to Leave Their Circle Wins $500,000",
+                "thumbnail": "https://i.ytimg.com/vi/zajUgQLviwk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBiMYHJVmF-wjp7e_BNuc1MJKlA5g",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "219,323,667 views",
+                "viewCountInt": 219323667,
+                "publishedTimeText": "1 year ago",
+                "publishedTime": "2025-08-12T01:15:25.773Z",
+                "lengthText": "38:38",
+                "lengthSeconds": 2318,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "PWirijQkH4M",
+                "url": "https://www.youtube.com/watch?v=PWirijQkH4M",
+                "title": "World’s Deadliest Obstacle Course!",
+                "thumbnail": "https://i.ytimg.com/vi/PWirijQkH4M/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDnlItYFGsB9P54S3ohsrUFn7YbOw",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "443,534,744 views",
+                "viewCountInt": 443534744,
+                "publishedTimeText": "2 years ago",
+                "publishedTime": "2024-08-12T01:15:25.773Z",
+                "lengthText": "28:25",
+                "lengthSeconds": 1705,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "l-nMKJ5J3Uc",
+                "url": "https://www.youtube.com/watch?v=l-nMKJ5J3Uc",
+                "title": "Ages 1 - 100 Decide Who Wins $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/l-nMKJ5J3Uc/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC1zB7d7709L_yoKZkmf8GWlcNt_Q",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "332,875,218 views",
+                "viewCountInt": 332875218,
+                "publishedTimeText": "2 years ago",
+                "publishedTime": "2024-08-12T01:15:25.773Z",
+                "lengthText": "40:02",
+                "lengthSeconds": 2402,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "__fmDj0ZJ1Q",
+                "url": "https://www.youtube.com/watch?v=__fmDj0ZJ1Q",
+                "title": "50 YouTube Legends Fight For $1,000,000",
+                "thumbnail": "https://i.ytimg.com/vi/__fmDj0ZJ1Q/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDwmVtsk4QNW96aN67LcFklKzHxCA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "78,852,184 views",
+                "viewCountInt": 78852184,
+                "publishedTimeText": "1 month ago",
+                "publishedTime": "2026-07-12T01:15:25.773Z",
+                "lengthText": "32:08",
+                "lengthSeconds": 1928,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "vBpQ1SlfVtU",
+                "url": "https://www.youtube.com/watch?v=vBpQ1SlfVtU",
+                "title": "World’s Largest Dominoes Vs Store",
+                "thumbnail": "https://i.ytimg.com/vi/vBpQ1SlfVtU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDunckCKAUQGuge6stoGe7O5shKSA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "286,068,916 views",
+                "viewCountInt": 286068916,
+                "publishedTimeText": "2 years ago",
+                "publishedTime": "2024-08-12T01:15:25.773Z",
+                "lengthText": "14:59",
+                "lengthSeconds": 899,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "48h57PspBec",
+                "url": "https://www.youtube.com/watch?v=48h57PspBec",
+                "title": "$1 vs $1,000,000,000 Yacht!",
+                "thumbnail": "https://i.ytimg.com/vi/48h57PspBec/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCWL20Qebj1t2PudANMZV_wz7u7rA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "564,830,840 views",
+                "viewCountInt": 564830840,
+                "publishedTimeText": "3 years ago",
+                "publishedTime": "2023-08-12T01:15:25.773Z",
+                "lengthText": "14:47",
+                "lengthSeconds": 887,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "6Zy5VLcEbZc",
+                "url": "https://www.youtube.com/watch?v=6Zy5VLcEbZc",
+                "title": "I Stranded 100 People In The Wilderness For $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/6Zy5VLcEbZc/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAV0yc5cmwIGZjhGjy5dAWqXyzo2A",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "149,726,773 views",
+                "viewCountInt": 149726773,
+                "publishedTimeText": "3 months ago",
+                "publishedTime": "2026-05-12T01:15:25.773Z",
+                "lengthText": "37:00",
+                "lengthSeconds": 2220,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "KOEfDvr4DcQ",
+                "url": "https://www.youtube.com/watch?v=KOEfDvr4DcQ",
+                "title": "Face Your Biggest Fear To Win $800,000",
+                "thumbnail": "https://i.ytimg.com/vi/KOEfDvr4DcQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDrlhxJH455KRQ4WGlbbs3ziya-lw",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "403,357,720 views",
+                "viewCountInt": 403357720,
+                "publishedTimeText": "2 years ago",
+                "publishedTime": "2024-08-12T01:15:25.773Z",
+                "lengthText": "22:03",
+                "lengthSeconds": 1323,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "Xj0Jtjg3lHQ",
+                "url": "https://www.youtube.com/watch?v=Xj0Jtjg3lHQ",
+                "title": "$1 vs $500,000 Experiences!",
+                "thumbnail": "https://i.ytimg.com/vi/Xj0Jtjg3lHQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCH6n3egjhFHvFl76lehoO7OhYZUw",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "292,681,044 views",
+                "viewCountInt": 292681044,
+                "publishedTimeText": "1 year ago",
+                "publishedTime": "2025-08-12T01:15:25.773Z",
+                "lengthText": "17:40",
+                "lengthSeconds": 1060,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "7dYTw-jAYkY",
+                "url": "https://www.youtube.com/watch?v=7dYTw-jAYkY",
+                "title": "I Spent 7 Days Buried Alive",
+                "thumbnail": "https://i.ytimg.com/vi/7dYTw-jAYkY/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCmpFiEbv_Z6uUqGNWMB9YYr8uiKA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "320,321,072 views",
+                "viewCountInt": 320321072,
+                "publishedTimeText": "2 years ago",
+                "publishedTime": "2024-08-12T01:15:25.773Z",
+                "lengthText": "18:34",
+                "lengthSeconds": 1114,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "pzBi1nwDn8U",
+                "url": "https://www.youtube.com/watch?v=pzBi1nwDn8U",
+                "title": "Survive 100 Days Trapped In A Private Jet, Keep It",
+                "thumbnail": "https://i.ytimg.com/vi/pzBi1nwDn8U/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDdbCOtAb1Xje5nXDoxgzJXr7qJQQ",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "178,703,736 views",
+                "viewCountInt": 178703736,
+                "publishedTimeText": "1 year ago",
+                "publishedTime": "2025-08-12T01:15:25.773Z",
+                "lengthText": "33:03",
+                "lengthSeconds": 1983,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "pAnGwRiQ4-4",
+                "url": "https://www.youtube.com/watch?v=pAnGwRiQ4-4",
+                "title": "$1 vs $1,000,000,000 Futuristic Tech!",
+                "thumbnail": "https://i.ytimg.com/vi/pAnGwRiQ4-4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC9QsHsf7dmAZ2-clk-CppoH-DhTA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "167,790,215 views",
+                "viewCountInt": 167790215,
+                "publishedTimeText": "6 months ago",
+                "publishedTime": "2026-02-12T01:15:25.773Z",
+                "lengthText": "23:04",
+                "lengthSeconds": 1384,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "zRtGL0-5rg4",
+                "url": "https://www.youtube.com/watch?v=zRtGL0-5rg4",
+                "title": "Last To Leave Grocery Store, Wins $250,000",
+                "thumbnail": "https://i.ytimg.com/vi/zRtGL0-5rg4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC3levAcG7v3OIlBiBQpDgNeumcoA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "179,877,675 views",
+                "viewCountInt": 179877675,
+                "publishedTimeText": "3 months ago",
+                "publishedTime": "2026-05-12T01:15:25.773Z",
+                "lengthText": "42:57",
+                "lengthSeconds": 2577,
+                "badges": [
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "zo7i8VTpfNM",
+                "url": "https://www.youtube.com/watch?v=zo7i8VTpfNM",
+                "title": "How Much Would You Risk For $500,000?",
+                "thumbnail": "https://i.ytimg.com/vi/zo7i8VTpfNM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAsFoZMZCL6jecEDERPpE3eeK-XMg",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "148,523,646 views",
+                "viewCountInt": 148523646,
+                "publishedTimeText": "10 months ago",
+                "publishedTime": "2025-10-12T01:15:25.773Z",
+                "lengthText": "25:26",
+                "lengthSeconds": 1526,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "DXVHmGoCTco",
+                "url": "https://www.youtube.com/watch?v=DXVHmGoCTco",
+                "title": "50 Streamers Fight for $1,000,000",
+                "thumbnail": "https://i.ytimg.com/vi/DXVHmGoCTco/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCreHE_oNdRRmPJlC658fl09ks6PA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "119,253,155 views",
+                "viewCountInt": 119253155,
+                "publishedTimeText": "4 months ago",
+                "publishedTime": "2026-04-12T01:15:25.773Z",
+                "lengthText": "49:31",
+                "lengthSeconds": 2971,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              },
+              {
+                "type": "video",
+                "id": "Ah_uuTwGOYU",
+                "url": "https://www.youtube.com/watch?v=Ah_uuTwGOYU",
+                "title": "World's Strongest Man Vs Robot",
+                "thumbnail": "https://i.ytimg.com/vi/Ah_uuTwGOYU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLD4WVMXiFJoa3vOlH4AK7QsMlEmRA",
+                "channel": {
+                  "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                  "title": "MrBeast",
+                  "handle": "MrBeast",
+                  "thumbnail": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "136,426,212 views",
+                "viewCountInt": 136426212,
+                "publishedTimeText": "8 months ago",
+                "publishedTime": "2025-12-12T01:15:25.773Z",
+                "lengthText": "18:24",
+                "lengthSeconds": 1104,
+                "badges": [
+                  "4K",
+                  "CC"
+                ]
+              }
+            ],
+            "channels": [
+              {
+                "type": "channel",
+                "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
+                "channelName": "MrBeast",
+                "handle": "MrBeast",
+                "description": "SUBSCRIBE FOR A COOKIE! New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time!",
+                "thumbnail": "http://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s176-c-k-c0x00ffffff-no-rj-mo",
+                "subscriberCountText": "512M",
+                "subscriberCountInt": 512000000,
+                "badges": [
+                  "Verified"
+                ]
+              },
+              {
+                "type": "channel",
+                "id": "UCIPPMRA040LQr5QPyJEbmXA",
+                "channelName": "MrBeast Gaming",
+                "handle": "MrBeastGaming",
+                "description": "New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time! MrBeast Gaming - SUBSCRIBE OR ELSE.",
+                "thumbnail": "http://yt3.googleusercontent.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s176-c-k-c0x00ffffff-no-rj-mo",
+                "subscriberCountText": "59M",
+                "subscriberCountInt": 59000000,
+                "badges": [
+                  "Verified"
+                ]
+              },
+              {
+                "type": "channel",
+                "id": "UC4-79UOlP48-QNGgCko5p2g",
+                "channelName": "MrBeast 2",
+                "handle": "MrBeast2",
+                "description": "my second channel for other videos and shorts :) subscribe.",
+                "thumbnail": "http://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s176-c-k-c0x00ffffff-no-rj-mo",
+                "subscriberCountText": "60.7M",
+                "subscriberCountInt": 60700000,
+                "badges": [
+                  "Verified"
+                ]
+              }
+            ],
+            "playlists": [],
+            "shorts": [
+              {
+                "type": "short",
+                "id": "LiH-P4rSkLI",
+                "url": "https://www.youtube.com/watch?v=LiH-P4rSkLI",
+                "title": "Can You Pass This Classroom Quiz?",
+                "viewCountText": "7.9M",
+                "viewCountInt": 7900000
+              },
+              {
+                "type": "short",
+                "id": "f7y2XikE7sY",
+                "url": "https://www.youtube.com/watch?v=f7y2XikE7sY",
+                "title": "Paying For Food With My Car",
+                "viewCountText": "29M",
+                "viewCountInt": 29000000
+              },
+              {
+                "type": "short",
+                "id": "Df5Y-2ndQyU",
+                "url": "https://www.youtube.com/watch?v=Df5Y-2ndQyU",
+                "title": "Read My Book, You Could Win $1,000,000",
+                "viewCountText": "18M",
+                "viewCountInt": 18000000
+              },
+              {
+                "type": "short",
+                "id": "egvLKQe6I4I",
+                "url": "https://www.youtube.com/watch?v=egvLKQe6I4I",
+                "title": "Don't Pop the Balloon",
+                "viewCountText": "113M",
+                "viewCountInt": 113000000
+              },
+              {
+                "type": "short",
+                "id": "LgbyEFILLJI",
+                "url": "https://www.youtube.com/watch?v=LgbyEFILLJI",
+                "title": "$1 vs $10,000 Cake",
+                "viewCountText": "107M",
+                "viewCountInt": 107000000
+              },
+              {
+                "type": "short",
+                "id": "YA_kX8hu1gg",
+                "url": "https://www.youtube.com/watch?v=YA_kX8hu1gg",
+                "title": "This Plane Takes Off in 12 Seconds",
+                "viewCountText": "35M",
+                "viewCountInt": 35000000
+              },
+              {
+                "type": "short",
+                "id": "XCGVurja73c",
+                "url": "https://www.youtube.com/watch?v=XCGVurja73c",
+                "title": "I Raced The Fastest Man On Earth",
+                "viewCountText": "112M",
+                "viewCountInt": 112000000
+              },
+              {
+                "type": "short",
+                "id": "r9aWeGqp43s",
+                "url": "https://www.youtube.com/watch?v=r9aWeGqp43s",
+                "title": "We Made Make-A-Wish Kids’ Dreams Come True",
+                "viewCountText": "17M",
+                "viewCountInt": 17000000
+              },
+              {
+                "type": "short",
+                "id": "xDuuM3ERr5Q",
+                "url": "https://www.youtube.com/watch?v=xDuuM3ERr5Q",
+                "title": "Guess The Youtuber = Win $1,000",
+                "viewCountText": "173M",
+                "viewCountInt": 173000000
+              },
+              {
+                "type": "short",
+                "id": "xCl2gndzFqE",
+                "url": "https://www.youtube.com/watch?v=xCl2gndzFqE",
+                "title": "POV: You Time Traveled Back to 2016",
+                "viewCountText": "15M",
+                "viewCountInt": 15000000
+              },
+              {
+                "type": "short",
+                "id": "y1UVAtHALaA",
+                "url": "https://www.youtube.com/watch?v=y1UVAtHALaA",
+                "title": "I Surprised a Random Subscriber With $10,000",
+                "viewCountText": "286M",
+                "viewCountInt": 286000000
+              },
+              {
+                "type": "short",
+                "id": "hYahU_Cqwp8",
+                "url": "https://www.youtube.com/watch?v=hYahU_Cqwp8",
+                "title": "YouTube CEO Has A Surprise For Me",
+                "viewCountText": "500M",
+                "viewCountInt": 500000000
+              },
+              {
+                "type": "short",
+                "id": "SllXaJiQjBA",
+                "url": "https://www.youtube.com/watch?v=SllXaJiQjBA",
+                "title": "Every Youtube Play Button",
+                "viewCountText": "392M",
+                "viewCountInt": 392000000
+              },
+              {
+                "type": "short",
+                "id": "dqpCvSU-ECE",
+                "url": "https://www.youtube.com/watch?v=dqpCvSU-ECE",
+                "title": "Can He Make This Shot?",
+                "viewCountText": "411M",
+                "viewCountInt": 411000000
+              },
+              {
+                "type": "short",
+                "id": "QAkEMtJpq3c",
+                "url": "https://www.youtube.com/watch?v=QAkEMtJpq3c",
+                "title": "Hit The Button, Win $1,000",
+                "viewCountText": "653M",
+                "viewCountInt": 653000000
+              },
+              {
+                "type": "short",
+                "id": "hCuqh2NU2Yg",
+                "url": "https://www.youtube.com/watch?v=hCuqh2NU2Yg",
+                "title": "World's Fastest Date",
+                "viewCountText": "450M",
+                "viewCountInt": 450000000
+              },
+              {
+                "type": "short",
+                "id": "B9LizOAAoLg",
+                "url": "https://www.youtube.com/watch?v=B9LizOAAoLg",
+                "title": "I’m Granting Wishes For My Subscribers",
+                "viewCountText": "699M",
+                "viewCountInt": 699000000
+              },
+              {
+                "type": "short",
+                "id": "rqsRdfdN4uI",
+                "url": "https://www.youtube.com/watch?v=rqsRdfdN4uI",
+                "title": "Guess The Animal",
+                "viewCountText": "774M",
+                "viewCountInt": 774000000
+              },
+              {
+                "type": "short",
+                "id": "feu5PQvoCiA",
+                "url": "https://www.youtube.com/watch?v=feu5PQvoCiA",
+                "title": "Asking My Fiancée on a Date",
+                "viewCountText": "18M",
+                "viewCountInt": 18000000
+              },
+              {
+                "type": "short",
+                "id": "EdT5Z16Y5WE",
+                "url": "https://www.youtube.com/watch?v=EdT5Z16Y5WE",
+                "title": "Would Your Dog Pick $10,000 or Steak?",
+                "viewCountText": "85M",
+                "viewCountInt": 85000000
+              },
+              {
+                "type": "short",
+                "id": "ScjQAcbA9e4",
+                "url": "https://www.youtube.com/watch?v=ScjQAcbA9e4",
+                "title": "Important Announcement From The Grocery Store",
+                "viewCountText": "21M",
+                "viewCountInt": 21000000
+              },
+              {
+                "type": "short",
+                "id": "hRBpDdWbUpI",
+                "url": "https://www.youtube.com/watch?v=hRBpDdWbUpI",
+                "title": "Can My Fiancée Lift Me?",
+                "viewCountText": "22M",
+                "viewCountInt": 22000000
+              },
+              {
+                "type": "short",
+                "id": "pzxtGL9kzPs",
+                "url": "https://www.youtube.com/watch?v=pzxtGL9kzPs",
+                "title": "Try Not To Get Slimed",
+                "viewCountText": "157M",
+                "viewCountInt": 157000000
+              },
+              {
+                "type": "short",
+                "id": "yy-Nt0dRhNI",
+                "url": "https://www.youtube.com/watch?v=yy-Nt0dRhNI",
+                "title": "Winner Picks Our Honeymoon",
+                "viewCountText": "171M",
+                "viewCountInt": 171000000
+              },
+              {
+                "type": "short",
+                "id": "mFWpUx3FiyU",
+                "url": "https://www.youtube.com/watch?v=mFWpUx3FiyU",
+                "title": "Guess The Animal",
+                "viewCountText": "227M",
+                "viewCountInt": 227000000
+              },
+              {
+                "type": "short",
+                "id": "6W_841xoprg",
+                "url": "https://www.youtube.com/watch?v=6W_841xoprg",
+                "title": "Can a Window Stop a Wrecking Ball?",
+                "viewCountText": "112M",
+                "viewCountInt": 112000000
+              },
+              {
+                "type": "short",
+                "id": "VIJLIo5yT1I",
+                "url": "https://www.youtube.com/watch?v=VIJLIo5yT1I",
+                "title": "Don’t Eat The Spicy Yoshi Egg",
+                "viewCountText": "166M",
+                "viewCountInt": 166000000
+              },
+              {
+                "type": "short",
+                "id": "uNu6XEPTy5g",
+                "url": "https://www.youtube.com/watch?v=uNu6XEPTy5g",
+                "title": "$1 or Mystery Vial?",
+                "viewCountText": "59M",
+                "viewCountInt": 59000000
+              },
+              {
+                "type": "short",
+                "id": "_JUlWtSCNbs",
+                "url": "https://www.youtube.com/watch?v=_JUlWtSCNbs",
+                "title": "Who's The Strongest Streamer?",
+                "viewCountText": "870M",
+                "viewCountInt": 870000000
+              },
+              {
+                "type": "short",
+                "id": "AKC50SZQFN8",
+                "url": "https://www.youtube.com/watch?v=AKC50SZQFN8",
+                "title": "Spreading Rumors About Streamers",
+                "viewCountText": "18M",
+                "viewCountInt": 18000000
+              },
+              {
+                "type": "short",
+                "id": "897gvApD6V4",
+                "url": "https://www.youtube.com/watch?v=897gvApD6V4",
+                "title": "Will a Zebra Subscribe to me?",
+                "viewCountText": "773M",
+                "viewCountInt": 773000000
+              },
+              {
+                "type": "short",
+                "id": "Z9NxQdQ8Rpg",
+                "url": "https://www.youtube.com/watch?v=Z9NxQdQ8Rpg",
+                "title": "Bring Me A Glass Of Water = Win $10,000",
+                "viewCountText": "49M",
+                "viewCountInt": 49000000
+              },
+              {
+                "type": "short",
+                "id": "jCE1Ol3PYDs",
+                "url": "https://www.youtube.com/watch?v=jCE1Ol3PYDs",
+                "title": "I Hid $1,000,000 In This Vault",
+                "viewCountText": "138M",
+                "viewCountInt": 138000000
+              },
+              {
+                "type": "short",
+                "id": "IqL-ZunFfpk",
+                "url": "https://www.youtube.com/watch?v=IqL-ZunFfpk",
+                "title": "Pop The Balloons, Win $10,000",
+                "viewCountText": "121M",
+                "viewCountInt": 121000000
+              },
+              {
+                "type": "short",
+                "id": "purAsH7pXTQ",
+                "url": "https://www.youtube.com/watch?v=purAsH7pXTQ",
+                "title": "5 Strangers Split $100,000",
+                "viewCountText": "100M",
+                "viewCountInt": 100000000
+              },
+              {
+                "type": "short",
+                "id": "IEuDUhGIJ5c",
+                "url": "https://www.youtube.com/watch?v=IEuDUhGIJ5c",
+                "title": "My Chocolate Factory Blew Up",
+                "viewCountText": "20M",
+                "viewCountInt": 20000000
+              },
+              {
+                "type": "short",
+                "id": "IcuJ3vO_t3k",
+                "url": "https://www.youtube.com/watch?v=IcuJ3vO_t3k",
+                "title": "Would You Steal Money From A Stranger?",
+                "viewCountText": "98M",
+                "viewCountInt": 98000000
+              },
+              {
+                "type": "short",
+                "id": "c9VS_cgInT4",
+                "url": "https://www.youtube.com/watch?v=c9VS_cgInT4",
+                "title": "Subscribe, I’ll Double Your Bank Account",
+                "viewCountText": "364M",
+                "viewCountInt": 364000000
+              },
+              {
+                "type": "short",
+                "id": "KaUuPNYHFNg",
+                "url": "https://www.youtube.com/watch?v=KaUuPNYHFNg",
+                "title": "I Built a School in Mexico",
+                "viewCountText": "29M",
+                "viewCountInt": 29000000
+              },
+              {
+                "type": "short",
+                "id": "hjkbqeWQAM8",
+                "url": "https://www.youtube.com/watch?v=hjkbqeWQAM8",
+                "title": "Every Step You Take, Win $1,000",
+                "viewCountText": "150M",
+                "viewCountInt": 150000000
+              },
+              {
+                "type": "short",
+                "id": "686PL7rt654",
+                "url": "https://www.youtube.com/watch?v=686PL7rt654",
+                "title": "World’s Fastest Dinner Date",
+                "viewCountText": "397M",
+                "viewCountInt": 397000000
+              },
+              {
+                "type": "short",
+                "id": "XhuisK0bTSA",
+                "url": "https://www.youtube.com/watch?v=XhuisK0bTSA",
+                "title": "Pass The Phone To…",
+                "viewCountText": "291M",
+                "viewCountInt": 291000000
+              },
+              {
+                "type": "short",
+                "id": "Kt2HvqRruHQ",
+                "url": "https://www.youtube.com/watch?v=Kt2HvqRruHQ",
+                "title": "Find The Real MrBeast, Win $10,000",
+                "viewCountText": "439M",
+                "viewCountInt": 439000000
+              },
+              {
+                "type": "short",
+                "id": "S_CUEOBZ0P4",
+                "url": "https://www.youtube.com/watch?v=S_CUEOBZ0P4",
+                "title": "The Rock Vs MrBeast For $100,000",
+                "viewCountText": "733M",
+                "viewCountInt": 733000000
+              },
+              {
+                "type": "short",
+                "id": "gGcaGdHlt60",
+                "url": "https://www.youtube.com/watch?v=gGcaGdHlt60",
+                "title": "If You Spill, You Lose!",
+                "viewCountText": "560M",
+                "viewCountInt": 560000000
+              },
+              {
+                "type": "short",
+                "id": "AjwAdtlRKf8",
+                "url": "https://www.youtube.com/watch?v=AjwAdtlRKf8",
+                "title": "Buy Feastables, Win $10,000",
+                "viewCountText": "483M",
+                "viewCountInt": 483000000
+              },
+              {
+                "type": "short",
+                "id": "nbzQdlWrcnk",
+                "url": "https://www.youtube.com/watch?v=nbzQdlWrcnk",
+                "title": "Running With Bigger And Bigger Lunchlys",
+                "viewCountText": "398M",
+                "viewCountInt": 398000000
+              },
+              {
+                "type": "short",
+                "id": "8bTQMDM4qvY",
+                "url": "https://www.youtube.com/watch?v=8bTQMDM4qvY",
+                "title": "Spot The Fake Animal For $10,000",
+                "viewCountText": "737M",
+                "viewCountInt": 737000000
+              },
+              {
+                "type": "short",
+                "id": "N0pwLtonPdg",
+                "url": "https://www.youtube.com/watch?v=N0pwLtonPdg",
+                "title": "Slippery vs Sticky Stairs",
+                "viewCountText": "940M",
+                "viewCountInt": 940000000
+              },
+              {
+                "type": "short",
+                "id": "L5ihmu87xTE",
+                "url": "https://www.youtube.com/watch?v=L5ihmu87xTE",
+                "title": "Find This Stranger, Win $10,000",
+                "viewCountText": "846M",
+                "viewCountInt": 846000000
+              },
+              {
+                "type": "short",
+                "id": "vDrSCXFMAKk",
+                "url": "https://www.youtube.com/watch?v=vDrSCXFMAKk",
+                "title": "Spot The Difference, Win $10,000",
+                "viewCountText": "292M",
+                "viewCountInt": 292000000
+              },
+              {
+                "type": "short",
+                "id": "k194wHZHjB0",
+                "url": "https://www.youtube.com/watch?v=k194wHZHjB0",
+                "title": "Most Expensive Hand Model Holds Feastables",
+                "viewCountText": "813M",
+                "viewCountInt": 813000000
+              },
+              {
+                "type": "short",
+                "id": "rWBOITBjitE",
+                "url": "https://www.youtube.com/watch?v=rWBOITBjitE",
+                "title": "Could You Walk Up A Skyscraper?",
+                "viewCountText": "518M",
+                "viewCountInt": 518000000
+              },
+              {
+                "type": "short",
+                "id": "FD-0KG-h2-c",
+                "url": "https://www.youtube.com/watch?v=FD-0KG-h2-c",
+                "title": "Gordon Ramsay Tries Most Expensive Chocolate Bar!",
+                "viewCountText": "886M",
+                "viewCountInt": 886000000
+              },
+              {
+                "type": "short",
+                "id": "_sS_q4sEbRg",
+                "url": "https://www.youtube.com/watch?v=_sS_q4sEbRg",
+                "title": "We sent MrBeast 100 cameras...",
+                "thumbnail": "https://i.ytimg.com/vi/_sS_q4sEbRg/hq720.jpg?sqp=-oaymwFBCNAFEJQDSFryq4qpAzMIARUAAIhCGADYAQHiAQoIGBACGAY4AUAB8AEB-AG2CIACgA-KAgwIABABGGUgUihQMA8=&rs=AOn4CLCjY8bXgTEYq1Cp4rlRfDHcJDesoQ",
+                "channel": {
+                  "id": "UC3qWcF49rv8VMZO7Vg6kj5w",
+                  "title": "Insta360",
+                  "handle": "insta360",
+                  "thumbnail": "https://yt3.ggpht.com/xlPClNUiyU6BVFzZTer3PDVmN61Pel9sUyDKEIL6QORlwRs8-o26NY5xixn169YEqm3VD_9d1A=s68-c-k-c0x00ffffff-no-rj"
+                },
+                "viewCountText": "34,807 views",
+                "viewCountInt": 34807,
+                "publishedTimeText": "2 days ago",
+                "publishedTime": "2026-08-10T01:15:25.773Z",
+                "lengthText": "1:00",
+                "lengthSeconds": 60,
+                "badges": [
+                  "New",
+                  "4K"
+                ]
+              }
+            ],
+            "shelves": [],
+            "lives": [],
+            "continuationToken": "EtcDEgdNckJlYXN0GsgDU0JTQ0FSaFZRMWcyVDFFelJHdGpjMkpaVGtVMlNEaDFVVkYxVmtHQ0FRdDZZV3BWWjFGTWRtbDNhNElCR0ZWRFNWQlFUVkpCTURRd1RGRnlOVkZRZVVwRlltMVlRWUlCQzFCWGFYSnBhbEZyU0RSTmdnRUxiQzF1VFV0S05Vb3pWV09DQVF0ZlgyWnRSR293V2tveFVZSUJDM1pDY0ZFeFUyeG1WblJWZ2dFTFgzTlRYM0UwYzBWaVVtZUNBUmhWUXpRdE56bFZUMnhRTkRndFVVNUhaME5yYnpWd01tZUNBUXMwT0dnMU4xQnpjRUpsWTRJQkN6WmFlVFZXVEdORllscGpnZ0VMUzA5RlprUjJjalJFWTFHQ0FRdFlhakJLZEdwbk0yeElVWUlCQ3pka1dWUjNMV3BCV1d0WmdnRUxjSHBDYVRGdWQwUnVPRldDQVF0d1FXNUhkMUpwVVRRdE5JSUJDM3BTZEVkTU1DMDFjbWMwZ2dFTGVtODNhVGhXVkhCbVRrMkNBUXRFV0ZaSWJVZHZRMVJqYjRJQkMwRm9YM1YxVkhkSFQxbFZzZ0VHQ2dRSUdCQUM2Z0VFQ0FJUUZBJTNEJTNEoAIEGIHg6BgiC3NlYXJjaC1mZWVk"
+          },
+          "url": "https://api.scrapecreators.com/v1/youtube/search?query=MrBeast",
+          "responseTime": 2323,
+          "duration": 2323,
+          "size": 30288
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 2.350484333,
+        "name": "YT-10 Search",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/YouTube/YT-10 Search",
+        "path": "YouTube/YT-10 Search.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

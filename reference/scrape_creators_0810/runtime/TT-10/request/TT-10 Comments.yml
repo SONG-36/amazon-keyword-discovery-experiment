@@ -1,0 +1,25 @@
+info:
+  name: TT-10 Comments
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/tiktok/video/comments?url=https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086&trim=false"
+  params:
+    - name: url
+      value: "https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086"
+      type: query
+    - name: cursor
+      value:
+      type: query
+    - name: trim
+      value: "false"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

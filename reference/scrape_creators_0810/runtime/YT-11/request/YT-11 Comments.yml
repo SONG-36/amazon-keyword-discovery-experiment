@@ -1,0 +1,25 @@
+info:
+  name: YT-11 Comments
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/youtube/video/comments?url=https://www.youtube.com/watch?v=HrqUUjuBDOs"
+  params:
+    - name: url
+      value: "https://www.youtube.com/watch?v=HrqUUjuBDOs"
+      type: query
+    - name: continuationToken
+      value: ""
+      type: query
+    - name: order
+      value: ""
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

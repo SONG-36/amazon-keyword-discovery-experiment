@@ -1,0 +1,291 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "Instagram/IG-15 Comments.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v2/instagram/post/comments?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDbJgopiPrpo%2F",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23908,
+            "credits_charged": 1,
+            "comments": [
+              {
+                "id": "18362842762240670",
+                "text": "Swifer --> Best tip ever 😍",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-08-11T05:54:36.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "ciriletto",
+                  "id": "256522806",
+                  "is_unpublished": false,
+                  "pk": "256522806",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18350355082221717",
+                "text": "Nice. I thought I was the only one that keeps a swiffer in the car. I used to use a paint brush to dust between the vents and crevices but found the swiffer results were visibly better.",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-08-08T14:55:45.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "ninoroy",
+                  "id": "246794",
+                  "is_unpublished": false,
+                  "pk": "246794",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18096609251375678",
+                "text": "Towels",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-08-02T13:26:32.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "tracie_colozzi",
+                  "id": "2991968377",
+                  "is_unpublished": false,
+                  "pk": "2991968377",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18130885606724517",
+                "text": "Simple but great idea",
+                "comment_like_count": 1,
+                "child_comment_count": 0,
+                "created_at": "2026-07-28T00:46:38.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "cstiglerbrown",
+                  "id": "2888486523",
+                  "is_unpublished": false,
+                  "pk": "2888486523",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "17950932030236832",
+                "text": "I do this too!!! 🔥 awesome tips",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-27T20:02:45.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "maigancleans",
+                  "id": "5461763821",
+                  "is_unpublished": false,
+                  "pk": "5461763821",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18143765440551981",
+                "text": "Love this!!!",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-27T15:20:31.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "ptognoli",
+                  "id": "10731254",
+                  "is_unpublished": false,
+                  "pk": "10731254",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18101790238916957",
+                "text": "Towels",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-27T15:01:18.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "jaynegrace4",
+                  "id": "1255085702",
+                  "is_unpublished": false,
+                  "pk": "1255085702",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "17951283501016412",
+                "text": "I always have a couple micro fiber cloths in the car for that reason. And as a kid; my dad always had a small corn wisk broom in the car too, to brush off seats or floor matts. I learned that from him.",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-26T11:39:12.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "jeremy_benning",
+                  "id": "261859613",
+                  "is_unpublished": false,
+                  "pk": "261859613",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "17988182109001520",
+                "text": "Towels",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-26T01:12:24.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "mme_maude",
+                  "id": "5521924636",
+                  "is_unpublished": false,
+                  "pk": "5521924636",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "17915280369221969",
+                "text": "Towels",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-25T20:58:06.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "patriciabilbrey",
+                  "id": "213813488",
+                  "is_unpublished": false,
+                  "pk": "213813488",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18125967322737020",
+                "text": "Towels",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-25T15:08:47.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "simplesal",
+                  "id": "40366858",
+                  "is_unpublished": false,
+                  "pk": "40366858",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18110657686963472",
+                "text": "I keep a swiffer in my car but I have a terrible habit of driving with my windows down and I live in the south… so I’m fighting a losing battle, lol",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-25T07:49:42.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "gwyndolion",
+                  "id": "228573066",
+                  "is_unpublished": false,
+                  "pk": "228573066",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18335825389267152",
+                "text": "Towels",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-24T21:00:08.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "traceysloan123",
+                  "id": "1526529428",
+                  "is_unpublished": false,
+                  "pk": "1526529428",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "18071237411444647",
+                "text": "Why didn’t I think of this on my own?  Thank you!",
+                "comment_like_count": 0,
+                "child_comment_count": null,
+                "created_at": "2026-07-24T17:45:05.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "michelle.d.pre",
+                  "id": "8455619345",
+                  "is_unpublished": false,
+                  "pk": "8455619345",
+                  "is_verified": false
+                }
+              },
+              {
+                "id": "17951708013079715",
+                "text": "@larissa.holt",
+                "comment_like_count": 1,
+                "child_comment_count": 0,
+                "created_at": "2026-07-24T16:20:20.000Z",
+                "user": {
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "username": "connie._.holt",
+                  "id": "3613384634",
+                  "is_unpublished": false,
+                  "pk": "3613384634",
+                  "is_verified": false
+                }
+              }
+            ],
+            "cursor": "AQHSHhzlqIY78UDi3cLX6ZhDFImTwTeAcdDylSyzYRitm3l7jTMGEBzOxkYY9d46ykvmfK1Owe26tPIsdmEcdPFvFg"
+          },
+          "url": "https://api.scrapecreators.com/v2/instagram/post/comments?url=https%3A%2F%2Fwww.instagram.com%2Freel%2FDbJgopiPrpo%2F",
+          "responseTime": 3607,
+          "duration": 3607,
+          "size": 11929
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 3.644733917,
+        "name": "IG-15 Comments",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/Instagram/IG-15 Comments",
+        "path": "Instagram/IG-15 Comments.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

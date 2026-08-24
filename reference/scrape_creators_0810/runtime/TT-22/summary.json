@@ -1,0 +1,18 @@
+{
+  "endpoint_id": "TT-22",
+  "endpoint_name": "CONFIRMED",
+  "attempt": 1,
+  "execution_mode": "legacy_pre_runner",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": null,
+  "response_size_bytes": 234551,
+  "credits_charged": 1,
+  "credits_remaining": 24000,
+  "error": null,
+  "response_saved": true,
+  "request_file": null,
+  "raw_response_artifact": "research/runtime/responses_raw/TT-22/response.json",
+  "bru_run_artifact": null,
+  "provenance": "legacy runtime evidence predating automated runner; no bru-run artifact is used as Git-side calibration evidence"
+}

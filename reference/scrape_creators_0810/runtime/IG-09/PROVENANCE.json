@@ -1,0 +1,26 @@
+{
+  "endpoint_id": "IG-09",
+  "endpoint_name": "Popular Search",
+  "platform": "Instagram",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/IG-09/summary.json",
+  "source_raw_path": "research/runtime/results/IG-09/bru-run.json",
+  "source_request_path": "bruno/Instagram/IG-09 Popular Search.yml",
+  "source_attempt_or_root": "root",
+  "migration_recommendation": "READY_TO_COPY",
+  "redaction_applied": false,
+  "redacted_value_count": 0,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": false,
+  "source_sha256": {
+    "summary.json": "1b77d12842d0869fef0006209b0716eda6e0ceb2ddd2748bc1a0daeee7406923",
+    "bru-run.json": "9f5016619cbb0d3f781e5d497152fe4ceaad871efc0e045532a6f0cc70c1aea1",
+    "request/IG-09 Popular Search.yml": "59e8e5eb1b3e1064ebc095dcc8d7ea891689c55b9204575a54dc9d0fe91b4d24"
+  },
+  "target_sha256": {
+    "summary.json": "1b77d12842d0869fef0006209b0716eda6e0ceb2ddd2748bc1a0daeee7406923",
+    "bru-run.json": "9f5016619cbb0d3f781e5d497152fe4ceaad871efc0e045532a6f0cc70c1aea1",
+    "request/IG-09 Popular Search.yml": "59e8e5eb1b3e1064ebc095dcc8d7ea891689c55b9204575a54dc9d0fe91b4d24"
+  }
+}

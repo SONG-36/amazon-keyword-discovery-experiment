@@ -1,0 +1,24 @@
+{
+  "endpoint_id": "YT-14",
+  "endpoint_name": "Trending Shorts",
+  "platform": "YouTube",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/YT-14/attempt-001/summary.json",
+  "source_raw_path": "research/runtime/responses_raw/YT-14/response.json",
+  "source_request_path": null,
+  "source_attempt_or_root": "attempt-001",
+  "migration_recommendation": "READY_TO_COPY",
+  "redaction_applied": false,
+  "redacted_value_count": 0,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": true,
+  "source_sha256": {
+    "summary.json": "8d962501d3e1fb947123349648a9ea6c8cceed4f290a15bf1c4f130b4082de87",
+    "response.json": "d2100a2e438fd3238c36743c84de82376768b9dd9c4eb413a4823b93973164a2"
+  },
+  "target_sha256": {
+    "summary.json": "8d962501d3e1fb947123349648a9ea6c8cceed4f290a15bf1c4f130b4082de87",
+    "response.json": "d2100a2e438fd3238c36743c84de82376768b9dd9c4eb413a4823b93973164a2"
+  }
+}

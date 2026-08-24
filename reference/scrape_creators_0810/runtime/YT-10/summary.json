@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "YT-10",
+  "request_file": "bruno/YouTube/YT-10 Search.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 2323,
+  "response_size_bytes": 30288,
+  "credits_charged": 1,
+  "credits_remaining": 23871,
+  "error": null,
+  "response_saved": true
+}

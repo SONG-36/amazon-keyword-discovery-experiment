@@ -1,0 +1,26 @@
+{
+  "endpoint_id": "TT-07",
+  "endpoint_name": "Transcript",
+  "platform": "TikTok",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/TT-07/attempt-001/summary.json",
+  "source_raw_path": "research/runtime/results/TT-07/attempt-001/bru-run.json",
+  "source_request_path": "bruno/TikTok/TT-07 Transcript.yml",
+  "source_attempt_or_root": "attempt-001",
+  "migration_recommendation": "READY_TO_COPY",
+  "redaction_applied": false,
+  "redacted_value_count": 0,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": false,
+  "source_sha256": {
+    "summary.json": "96c2842638b03f46ad84cde7e6c6d9c670da4710ff664a1855409dd6b9fdf565",
+    "bru-run.json": "03026d38ca62c0721ac8a90f03a22a3e8ea1614d3625a2527a6067a86b2318f3",
+    "request/TT-07 Transcript.yml": "ec8374076896a429bc08e4d7d5e306062280dd32c02d5de156d17a8fb52ca69e"
+  },
+  "target_sha256": {
+    "summary.json": "96c2842638b03f46ad84cde7e6c6d9c670da4710ff664a1855409dd6b9fdf565",
+    "bru-run.json": "03026d38ca62c0721ac8a90f03a22a3e8ea1614d3625a2527a6067a86b2318f3",
+    "request/TT-07 Transcript.yml": "ec8374076896a429bc08e4d7d5e306062280dd32c02d5de156d17a8fb52ca69e"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "endpoint_id": "YT-11",
+  "endpoint_name": "Comments",
+  "platform": "YouTube",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/YT-11/attempt-003/summary.json",
+  "source_raw_path": "research/runtime/results/YT-11/attempt-003/bru-run.json",
+  "source_request_path": "bruno/YouTube/YT-11 Comments.yml",
+  "source_attempt_or_root": "attempt-003",
+  "migration_recommendation": "READY_TO_COPY",
+  "redaction_applied": false,
+  "redacted_value_count": 0,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": false,
+  "source_sha256": {
+    "summary.json": "cb8949750273d62e067268b4f39961ff8b7ade2d41e0d57f75cabc1b9d5031a2",
+    "bru-run.json": "29cfe2be080a7e941c116f2183ee13a36703fe8d4839894e1977a0d0424be83b",
+    "request/YT-11 Comments.yml": "190a8f096cab19e07a6d0fe8d8817e88e66690ff1f43c3f82f663d49a09e79bb"
+  },
+  "target_sha256": {
+    "summary.json": "cb8949750273d62e067268b4f39961ff8b7ade2d41e0d57f75cabc1b9d5031a2",
+    "bru-run.json": "29cfe2be080a7e941c116f2183ee13a36703fe8d4839894e1977a0d0424be83b",
+    "request/YT-11 Comments.yml": "190a8f096cab19e07a6d0fe8d8817e88e66690ff1f43c3f82f663d49a09e79bb"
+  }
+}

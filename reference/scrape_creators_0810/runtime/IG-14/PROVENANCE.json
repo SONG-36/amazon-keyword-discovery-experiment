@@ -1,0 +1,24 @@
+{
+  "endpoint_id": "IG-14",
+  "endpoint_name": "Trending Reels",
+  "platform": "Instagram",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/IG-14/attempt-001/summary.json",
+  "source_raw_path": "research/runtime/responses_raw/IG-14/response.json",
+  "source_request_path": null,
+  "source_attempt_or_root": "attempt-001",
+  "migration_recommendation": "COPY_WITH_REDACTION",
+  "redaction_applied": true,
+  "redacted_value_count": 585,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": true,
+  "source_sha256": {
+    "summary.json": "0900333bcec5f9f6913e361ec4e141d88728538b1a7ba228e7efbd8fe36524a5",
+    "response.json": "922727e04977a7e0763cc22174aa9073ed6b73b68c0d044a8e15ca62e8cd350e"
+  },
+  "target_sha256": {
+    "summary.json": "0900333bcec5f9f6913e361ec4e141d88728538b1a7ba228e7efbd8fe36524a5",
+    "response.json": "fd9c77bfca4bd97d45e60cbf90029b9390904b675855a6d890bdb5be6bce3da3"
+  }
+}

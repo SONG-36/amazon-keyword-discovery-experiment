@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "YT-08",
+  "request_file": "bruno/YouTube/YT-08 Transcript.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 1638,
+  "response_size_bytes": 157,
+  "credits_charged": 1,
+  "credits_remaining": 23922,
+  "error": null,
+  "response_saved": true
+}

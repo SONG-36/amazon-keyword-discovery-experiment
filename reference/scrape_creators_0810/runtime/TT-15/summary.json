@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "TT-15",
+  "request_file": "bruno/TikTok/TT-15 Search Suggestions.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 1312,
+  "response_size_bytes": 893,
+  "credits_charged": 1,
+  "credits_remaining": 23995,
+  "error": null,
+  "response_saved": true
+}

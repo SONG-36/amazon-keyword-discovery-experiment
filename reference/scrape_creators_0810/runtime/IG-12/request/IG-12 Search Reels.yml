@@ -1,0 +1,25 @@
+info:
+  name: IG-12 Search Reels
+  type: http
+  seq: 41
+
+http:
+  method: GET
+  url: "{{base_url}}/v2/instagram/reels/search?query=car%20vacuum"
+  params:
+    - name: query
+      value: "car vacuum"
+      type: query
+    - name: date_posted
+      value:
+      type: query
+    - name: page
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

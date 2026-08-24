@@ -1,0 +1,26 @@
+{
+  "endpoint_id": "TT-17",
+  "endpoint_name": "Search by Keyword",
+  "platform": "TikTok",
+  "source_project": "/Volumes/projects/andy/0810/scrape-creators-provider-lab",
+  "source_commit": "1b1c35f22f5e3da743171e84e9d2a429409e30f7",
+  "source_summary_path": "research/runtime/results/TT-17/attempt-001/summary.json",
+  "source_raw_path": "research/runtime/responses_raw/TT-17/response.json",
+  "source_request_path": "bruno/TikTok/TT-17 Search by Keyword.yml",
+  "source_attempt_or_root": "attempt-001",
+  "migration_recommendation": "COPY_WITH_REDACTION",
+  "redaction_applied": true,
+  "redacted_value_count": 1875,
+  "changed_non_url_field_count": 0,
+  "provenance_note_required": false,
+  "source_sha256": {
+    "summary.json": "52d4577dbdde71fc77a2e2af26fdfc9858e116e02f455a663bced741af657d4c",
+    "response.json": "e9a920d897ec91f79fab1ea4473480b713ddd5232c737ef8f5129186488e9600",
+    "request/TT-17 Search by Keyword.yml": "7bac6b93631e9ca68484e8388e3e270994f54d19c982bc83a1e54b5e2fc00f00"
+  },
+  "target_sha256": {
+    "summary.json": "52d4577dbdde71fc77a2e2af26fdfc9858e116e02f455a663bced741af657d4c",
+    "response.json": "51c32c0b8a9ffd49e140a8786d5e142a1853bd7f35e5271a8d95328897201563",
+    "request/TT-17 Search by Keyword.yml": "7bac6b93631e9ca68484e8388e3e270994f54d19c982bc83a1e54b5e2fc00f00"
+  }
+}

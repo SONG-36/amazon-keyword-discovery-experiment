@@ -1,0 +1,1605 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "TikTok/TT-06 Video Info.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v2/tiktok/video?url=https%3A%2F%2Fwww.tiktok.com%2F%40itutn_vacuum%2Fvideo%2F7662107246326861086&region=US&trim=false",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23885,
+            "credits_charged": 1,
+            "aweme_detail": {
+              "ad_aweme_source": 1,
+              "added_sound_music_info": {
+                "album": "",
+                "allow_offline_music_to_detail_page": false,
+                "artists": [],
+                "audition_duration": 53,
+                "author": "itutn_vacuum",
+                "author_deleted": false,
+                "author_position": null,
+                "avatar_medium": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_thumb": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "binded_challenge_id": 0,
+                "can_be_stitched": true,
+                "can_not_reuse": false,
+                "collect_stat": 0,
+                "commercial_right_type": 2,
+                "cover_large": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "cover_medium": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "cover_thumb": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "create_time": 1783973394,
+                "dmv_auto_show": false,
+                "duration": 53,
+                "duration_high_precision": {
+                  "audition_duration_precision": 53.29,
+                  "duration_precision": 53.29,
+                  "shoot_duration_precision": 53.29,
+                  "video_duration_precision": 53.29
+                },
+                "external_song_info": [],
+                "extra": "{\"aed_music_dur\":10,\"amplitude_peak\":0,\"beats\":{},\"can_read\":true,\"can_reuse\":true,\"erase_type\":0,\"erase_uid\":0,\"extract_item_id\":7662107246326861086,\"from_user_id\":7578362029024789518,\"full_song_beat_info\":{},\"full_song_beats\":{},\"has_edited\":0,\"is_batch_take_down_music\":false,\"is_ugc_mapping\":false,\"is_used\":1,\"loudness_lufs\":0,\"music_vid\":\"v15942gf0000d9akc37og65qeqjcta6g\",\"owner_id\":7396729058169734187,\"resource_status\":0,\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0}",
+                "has_commerce_right": true,
+                "has_commerce_right_strict": true,
+                "has_human_voice": true,
+                "id": 7662107271543639000,
+                "id_str": "7662107271543638814",
+                "is_audio_url_with_cookie": false,
+                "is_author_artist": false,
+                "is_commerce_music": true,
+                "is_commerce_music_strict": true,
+                "is_matched_metadata": false,
+                "is_original": false,
+                "is_original_sound": true,
+                "is_pgc": false,
+                "is_play_music": false,
+                "is_shooting_allow": true,
+                "log_extra": "{\"meta_song_matched_type\":\"not_found\",\"ttm_matched_type\":\"\",\"ttm_track_id\":\"\",\"matched_meta_song_id\":\"\",\"vid\":\"\",\"owner_id\":\"\"}",
+                "lyric_short_position": null,
+                "meme_song_info": {},
+                "mid": "7662107271543638814",
+                "multi_bit_rate_play_info": null,
+                "music_group_use_count": 0,
+                "music_ugid_use_count": 0,
+                "mute_share": false,
+                "offline_desc": "",
+                "owner_handle": "itutn_vacuum",
+                "owner_id": "7396729058169734187",
+                "owner_nickname": "itutn_vacuum",
+                "play_url": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "https://v16m.tiktokcdn-us.com/5eaeb54e6dc89bd453fbab7ce61c5c06/6a850304/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oEPhDIlJD6NAsZVBlARMRiVdbBVqOaqCNGlAi/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=125&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=audio_mpeg&rc=OmdmNDlkZDVmZjM8OGU2aEBpamRmdHQ5cjZuPDMzaTU8NEA0MzYzXy5eNTExNjMvNGAtYSMzcWdiMmQ0YF5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e000c8000&shp=d05b14bd&shcp=-",
+                  "url_key": "0ec37b2569904c4c82aa1ab6619c6d77",
+                  "url_list": [
+                    "https://v16m.tiktokcdn-us.com/5eaeb54e6dc89bd453fbab7ce61c5c06/6a850304/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oEPhDIlJD6NAsZVBlARMRiVdbBVqOaqCNGlAi/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=125&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=audio_mpeg&rc=OmdmNDlkZDVmZjM8OGU2aEBpamRmdHQ5cjZuPDMzaTU8NEA0MzYzXy5eNTExNjMvNGAtYSMzcWdiMmQ0YF5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e000c8000&shp=d05b14bd&shcp=-",
+                    "https://v19.tiktokcdn-us.com/5e4bd1c73f65b99a7d86bd81230457ee/6a850304/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oEPhDIlJD6NAsZVBlARMRiVdbBVqOaqCNGlAi/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=125&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=audio_mpeg&rc=OmdmNDlkZDVmZjM8OGU2aEBpamRmdHQ5cjZuPDMzaTU8NEA0MzYzXy5eNTExNjMvNGAtYSMzcWdiMmQ0YF5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e000c8000&shp=d05b14bd&shcp=-",
+                    "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?video_id=v15942gf0000d9akc37og65qeqjcta6g&line=0&is_play_url=1&source=AWEME_DETAIL&file_id=0ec37b2569904c4c82aa1ab6619c6d77&item_id=7662107271543638814&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjY1YmI3YTdkOGZhMTQ1ZGViMTM0MWEyODJmMmJkOGM4&shp=d05b14bd&shcp=-"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "position": null,
+                "prevent_download": false,
+                "preview_end_time": 0,
+                "preview_start_time": 0,
+                "recommend_status": 100,
+                "search_highlight": null,
+                "sec_uid": "MS4wLjABAAAA9mymggrpcM8IE3sdCWBZjAfYo1CHYNERr1ZNi_gBotZWw3i6Kz9z7Nf7lCO_0yu4",
+                "shoot_duration": 53,
+                "source_platform": 72,
+                "status": 1,
+                "tag_list": null,
+                "tag_list_v2": null,
+                "title": "original sound - itutn_vacuum",
+                "tt_to_dsp_song_infos": [],
+                "uncert_artists": null,
+                "user_count": 0,
+                "video_duration": 53
+              },
+              "ai_remix_info": {
+                "has_entrance": false
+              },
+              "aigc_info": {
+                "aigc_label_type": 0,
+                "created_by_ai": false
+              },
+              "anchors": [
+                {
+                  "actions": [],
+                  "anchor_strong": null,
+                  "component_key": "anchor_complex_shop",
+                  "extra": [
+                    {
+                      "keyword": "Itutn car vacuum/blower Y8-plu",
+                      "id": "1730401974943322395",
+                      "type": 33,
+                      "icon": {
+                        "uri": "tiktok-obj/6805474799129724943shopify.png",
+                        "url_list": [
+                          "https://p16-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast5",
+                          "https://p19-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast5",
+                          "https://p16-common.tiktokcdn-us.com/tiktok-obj/6805474799129724943shopify.png~tplv-tiktokx-origin.jpeg?dr=9580&t=4d5b0474&ps=933b5bde&shp=57d7afb6&shcp=d05b14bd&idc=useast5"
+                        ],
+                        "width": 720,
+                        "height": 720,
+                        "url_prefix": null
+                      },
+                      "extra": "{\"product_id\":1730401974943322395,\"title\":\"Itutn car vacuum/blower Y8-plus, 5-in-1 Mini Vacuum Cleaner Cordless \\u0026 Air Duster ,18000Pa Powerful Suction, Handheld Portable Vacuum For Car, Home, PC, Keyboard, Desk, Pet Hair Cleaning Car Detailing Accessories Car Detailing Tools Car Vacuum Kit Car Cle\",\"cover\":\"tos-useast5-i-omjb5zjo8w-tx/af65e77753e14fbfa9c8046cb085da68\",\"img\":[\"tos-useast5-i-omjb5zjo8w-tx/af65e77753e14fbfa9c8046cb085da68\",\"tos-useast5-i-omjb5zjo8w-tx/607a494f810d4d7eae24ddd8d3f88b21\",\"tos-useast5-i-omjb5zjo8w-tx/6ba88f8c568f47a2b55d8c8a8de79ff1\",\"tos-useast5-i-omjb5zjo8w-tx/15c1c63dbd6e4e77839ebd2e7bbfcc1a\",\"tos-useast5-i-omjb5zjo8w-tx/c39cee5a252640af8cf7c028a9ecc964\",\"tos-useast5-i-omjb5zjo8w-tx/5483d6e334fd465cbd412d006347ba83\",\"tos-useast5-i-omjb5zjo8w-tx/3a637bbf6995441691aee7497d3448f1\",\"tos-useast5-i-omjb5zjo8w-tx/162e3601b31c48e1bb8f9d3e68e60f25\"],\"market_price\":0,\"currency\":\"USD\",\"detail_url\":\"https://oec-api.tiktokv.com/view/fe_tiktok_ecommerce_upgrade/index.html?enter_from=video\\u0026hide_nav_bar=1\\u0026view_background_color_auto_dark=1\\u0026should_full_screen=1\",\"product_status\":90,\"addition_id\":0,\"elastic_title\":\"Itutn car vacuum/blower Y8-plu\",\"elastic_img\":null,\"in_shop\":false,\"platform\":5,\"extra\":{\"ad_label_name\":\"#sponsored\",\"ad_label_position\":\"1\",\"mix_product_type\":\"1\"},\"cover_url\":\"https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af65e77753e14fbfa9c8046cb085da68~tplv-fhlh96nyum-resize-jpeg:800:800.jpeg?dr=12186\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=615b9c44\\u0026shcp=57d7afb6\\u0026idc=useast5\\u0026from=1633393732\",\"img_url\":[\"https://p16-oec-general-useast5.ttcdn-us.com/tos-useast5-i-omjb5zjo8w-tx/af65e77753e14fbfa9c8046cb085da68~tplv-fhlh96nyum-resize-jpeg:800:800.jpeg?dr=12186\\u0026t=555f072d\\u0026ps=933b5bde\\u0026shp=615b9c44\\u0026shcp=57d7afb6\\u0026idc=useast5\\u0026from=1633393732\"],\"elastic_img_url\":null,\"final_url\":\"\",\"source\":\"TikTok Shop\",\"short_url\":\"\",\"seller_id\":7496040398044432667,\"need_preload\":false,\"load_method_type\":2,\"skus\":[{\"sku_id\":1732125985256411419,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732297271530656027,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732405057469845787,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"},{\"sku_id\":1732405057469911323,\"outer_sku_id\":\"\",\"outer_product_id\":\"\"}],\"is_platform_product\":false,\"categories\":[{\"category_id\":605196,\"category_name\":\"Automotive \\u0026 Motorcycle\",\"level\":1,\"is_leaf\":false,\"parent_id\":0,\"name_key\":\"magellan_605196\"},{\"category_id\":940808,\"category_name\":\"Car Washing \\u0026 Maintenance\",\"level\":2,\"is_leaf\":false,\"parent_id\":605196,\"name_key\":\"magellan_940808\"},{\"category_id\":944904,\"category_name\":\"Interior Care\",\"level\":3,\"is_leaf\":true,\"parent_id\":940808,\"name_key\":\"magellan_944904\"}],\"anchor_prefix_info\":{\"anchor_prefix_text\":\"Shop\",\"anchor_prefix_type\":0,\"anchor_prefix_da_info\":\"{\\\"prefix_ec_anchor_info\\\":\\\"Shop\\\"}\"},\"price\":0,\"currency_format\":{\"currency_symbol\":\"$\",\"decimal_place\":2,\"decimal_symbol\":\".\",\"separator\":\",\",\"separator_index\":[3,6,9,12,15,18]},\"schema\":\"aweme://ec/pdp?biz_type=0\\u0026fullScreen=true\\u0026orderRequestParams=%7B%7D\\u0026requestParams=%7B%22product_id%22%3A%5B%221730401974943322395%22%5D%2C%22traffic_signature%22%3A%22%7B%5C%22scene%5C%22%3A%5C%22Default.video_pack%5C%22%7D%22%7D\\u0026visitReportParams=%7B%22chain_key%22%3A%22%7B%5C%22cck%5C%22%3A%5C%22mmWHzfl1L04WyNDqMQRQKrXLt5Y%2FfmI5gKpvmumj7jaCBO%2Bef8eSdn%2FBLKVFhgUQOe6nMzX%2Bd4TCDXeoWy3IWpfW9RonrZ%2B6wY8Ocw%3D%3D%5C%22%2C%5C%22mck%5C%22%3A%5C%22%2BkQsferY9Gr%2F8vAr9EmWNoZ%2FozquoNjIPeu47rJ9pnyRofq2k%2FxsjSBWzolnG%2FSdPR1OxYuaIcxKgV%2BsAa7hLRMzW6Wo%2BWnIJvw8zg%3D%3D%5C%22%2C%5C%22v%5C%22%3A1%7D%22%2C%22material_id%22%3A%221730401974943322395%22%2C%22material_type%22%3A1%2C%22seller_id%22%3A%227496040398044432667%22%7D\",\"gyl_schema\":\"aweme://lynxview?use_spark=1\\u0026enable_lynx_builder_opt=1\\u0026opt_title=0\\u0026hide_loading=1\\u0026screen_orientation=auto\\u0026url=https%3A%2F%2Flf16-gecko-source.tiktokcdn.com%2Fobj%2Fbyte-gurd-source-sg%2Ftiktok%2Ffe%2Flive%2Ftiktok_ecom_rec_pages%2Fvideo_anchor_more_ymal%2Ftemplate.js\\u0026enter_from=homepage_hot\\u0026previous_page=video\\u0026traffic_source=2\\u0026traffic_source_list=%5B2%5D\\u0026context_video_id=7662107246326861086\\u0026author_id=7494282940225455133\\u0026context_product_info_list=%5B%7B%22chain_key%22%3A%22%7B%5C%22cck%5C%22%3A%5C%22mmWHzfl1L04WyNDqMQRQKrXLt5Y%2FfmI5gKpvmumj7jaCBO%2Bef8eSdn%2FBLKVFhgUQOe6nMzX%2Bd4TCDXeoWy3IWpfW9RonrZ%2B6wY8Ocw%3D%3D%5C%22%2C%5C%22mck%5C%22%3A%5C%22%2BkQsferY9Gr%2F8vAr9EmWNoZ%2FozquoNjIPeu47rJ9pnyRofq2k%2FxsjSBWzolnG%2FSdPR1OxYuaIcxKgV%2BsAa7hLRMzW6Wo%2BWnIJvw8zg%3D%3D%5C%22%2C%5C%22v%5C%22%3A1%7D%22%2C%22id%22%3A%221730401974943322395%22%2C%22seller_id%22%3A%227496040398044432667%22%7D%5D\",\"source_from\":3,\"biz_type\":0,\"seo_url\":\"\",\"bcm_standard_track\":{\"track_param\":{\"bcm_multiverse_id\":\"202608120110510528084020020000002a88f6995f4b3b4f\"},\"chain_param\":{\"bcm_multiverse_id\":\"202608120110510528084020020000002a88f6995f4b3b4f\"}},\"client_payload_map\":\"{\\\"bcm_multiverse_id\\\":\\\"202608120110510528084020020000002a88f6995f4b3b4f\\\"}\"}",
+                      "actions": null,
+                      "component_key": "anchor_shop",
+                      "anchor_strong": null
+                    }
+                  ],
+                  "icon": {
+                    "height": 720,
+                    "uri": "tiktok-obj/Product3x.png",
+                    "url_list": [
+                      "https://p16-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.image?biz_tag=anchor.complex_shop&dr=9580&idc=useast5&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474",
+                      "https://p19-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.image?biz_tag=anchor.complex_shop&dr=9580&idc=useast5&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474",
+                      "https://p16-common.tiktokcdn-us.com/tiktok-obj/Product3x.png~tplv-tiktokx-origin.jpeg?biz_tag=anchor.complex_shop&dr=9580&idc=useast5&ps=933b5bde&shcp=34ff8df6&shp=d05b14bd&t=4d5b0474"
+                    ],
+                    "url_prefix": null,
+                    "width": 720
+                  },
+                  "thumbnail": {
+                    "height": 720,
+                    "uri": "",
+                    "url_list": [],
+                    "url_prefix": null,
+                    "width": 720
+                  },
+                  "type": 35
+                }
+              ],
+              "anchors_extras": "{\"product_cnt\":1,\"is_ec_video\":1,\"seller_ids\":[7496040398044432667],\"ec_anchor_info\":{\"anchor_tag\":\"Shop\",\"da_anchor_tag\":\"Shop\",\"ads_anchor_tag\":\"Shop\",\"da_ads_anchor_tag\":\"Shop\",\"add_is_ad\":false,\"prefix_style\":0,\"da_info\":\"{\\\"anchor_show_type\\\":\\\"video_cart_tag\\\",\\\"is_single_sku\\\":\\\"0\\\"}\"},\"bind_status_details\":\"0\",\"anchor_prefix\":{\"prefix_type\":0},\"anchor_icon\":{\"icon_type\":99,\"icon_urls\":[\"https://sf16.tiktokcdn-us.com/obj/eden-va2/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\",\"https://sf16.tiktokcdn-us.com/obj/eden-sg/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\",\"https://sf16-va.tiktokcdn-us.com/obj/eden-sg/ylcylz_vlkpc_ayvoz_jln/ljhwZthlaukjlkulzlp/anchor_icon/orange_shopping_cart_icon.png\"]},\"anchor_layout_priority\":{\"prefix\":1,\"suffix\":0}}",
+              "animated_image_info": {
+                "effect": 0,
+                "type": 0
+              },
+              "author": {
+                "accept_private_policy": false,
+                "account_labels": null,
+                "account_region": "",
+                "ad_cover_url": null,
+                "advance_feature_item_order": null,
+                "advanced_feature_info": null,
+                "apple_account": 0,
+                "authority_status": 0,
+                "avatar_168x168": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_300x300": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_larger": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_medium": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_meta_info_list": [
+                  {
+                    "avatar_category": 1,
+                    "avatar_meta_info": {
+                      "avatar_source": 1
+                    }
+                  },
+                  {
+                    "avatar_category": 7,
+                    "avatar_meta_info": {
+                      "avatar_choice": 0
+                    }
+                  },
+                  {
+                    "avatar_category": 6,
+                    "avatar_meta_info": {}
+                  }
+                ],
+                "avatar_thumb": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                "aweme_count": 0,
+                "bind_phone": "",
+                "bold_fields": null,
+                "can_message_follow_status_list": [
+                  0,
+                  1,
+                  2,
+                  4
+                ],
+                "can_set_geofencing": null,
+                "cha_list": null,
+                "comment_filter_status": 0,
+                "comment_setting": 0,
+                "commerce_user_level": 0,
+                "cover_url": [],
+                "create_time": 0,
+                "custom_verify": "",
+                "cv_level": "",
+                "download_prompt_ts": 0,
+                "download_setting": 3,
+                "duet_setting": 0,
+                "enabled_filter_all_comments": false,
+                "enterprise_verify_reason": "",
+                "events": null,
+                "fake_data_info": {},
+                "favoriting_count": 0,
+                "fb_expire_time": 0,
+                "follow_status": 0,
+                "follower_count": 3194,
+                "follower_status": 0,
+                "followers_detail": null,
+                "following_count": 33,
+                "friends_status": 0,
+                "geofencing": null,
+                "google_account": "",
+                "has_email": false,
+                "has_facebook_token": false,
+                "has_insights": false,
+                "has_orders": false,
+                "has_twitter_token": false,
+                "has_youtube_token": false,
+                "hide_search": false,
+                "homepage_bottom_toast": null,
+                "ins_id": "",
+                "is_ad_fake": false,
+                "is_block": false,
+                "is_discipline_member": false,
+                "is_mute": 0,
+                "is_mute_lives": 0,
+                "is_mute_non_story_post": 0,
+                "is_mute_story": 0,
+                "is_phone_binded": false,
+                "is_star": false,
+                "item_list": null,
+                "language": "en",
+                "live_agreement": 0,
+                "live_commerce": false,
+                "live_verify": 0,
+                "mention_status": 1,
+                "mutual_relation_avatars": null,
+                "need_points": null,
+                "need_recommend": 0,
+                "nickname": "itutn_vacuum",
+                "platform_sync_info": null,
+                "prevent_download": false,
+                "react_setting": 0,
+                "region": "US",
+                "relative_users": null,
+                "reply_with_video_flag": 4,
+                "room_id": 0,
+                "search_highlight": null,
+                "sec_uid": "MS4wLjABAAAA9mymggrpcM8IE3sdCWBZjAfYo1CHYNERr1ZNi_gBotZWw3i6Kz9z7Nf7lCO_0yu4",
+                "secret": 0,
+                "share_info": {
+                  "now_invitation_card_image_urls": null,
+                  "share_desc": "",
+                  "share_desc_info": "",
+                  "share_qrcode_url": {
+                    "height": 720,
+                    "uri": "",
+                    "url_list": [],
+                    "url_prefix": null,
+                    "width": 720
+                  },
+                  "share_title": "",
+                  "share_title_myself": "",
+                  "share_title_other": "",
+                  "share_url": ""
+                },
+                "share_qrcode_uri": "",
+                "shield_comment_notice": 0,
+                "shield_digg_notice": 0,
+                "shield_edit_field_info": null,
+                "shield_follow_notice": 0,
+                "short_id": "0",
+                "show_image_bubble": false,
+                "signature": "M8 Vacuum Cleaner | Shop here: vt.tiktok.com/ZTMKGEfFD",
+                "special_account": {
+                  "special_account_list": null
+                },
+                "special_lock": 1,
+                "status": 1,
+                "stitch_setting": 0,
+                "story_status": 0,
+                "total_favorited": 0,
+                "tw_expire_time": 0,
+                "twitter_id": "",
+                "twitter_name": "",
+                "type_label": null,
+                "uid": "7396729058169734187",
+                "unique_id": "itutn_vacuum",
+                "unique_id_modify_time": 1786497050,
+                "user_canceled": false,
+                "user_mode": 1,
+                "user_now_pack_info": {},
+                "user_period": 0,
+                "user_profile_guide": null,
+                "user_rate": 1,
+                "user_spark_info": {},
+                "user_tags": null,
+                "verification_type": 0,
+                "verify_info": "",
+                "video_icon": {
+                  "height": 720,
+                  "uri": "",
+                  "url_list": [],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "white_cover_url": null,
+                "with_commerce_entry": false,
+                "with_shop_entry": false,
+                "youtube_channel_id": "",
+                "youtube_channel_title": "",
+                "youtube_expire_time": 0
+              },
+              "author_user_id": 7396729058169734000,
+              "aweme_acl": {
+                "download_general": {
+                  "code": 1,
+                  "extra": "101",
+                  "mute": false,
+                  "show_type": 0,
+                  "transcode": 1
+                },
+                "download_mask_panel": {
+                  "code": 1,
+                  "extra": "101",
+                  "mute": false,
+                  "show_type": 0,
+                  "transcode": 1
+                },
+                "platform_list": null,
+                "press_action_list": null,
+                "share_action_list": null,
+                "share_general": {
+                  "code": 1,
+                  "extra": "101",
+                  "mute": false,
+                  "show_type": 1,
+                  "toast_msg": "This action isn’t allowed for this post",
+                  "transcode": 1
+                },
+                "share_list_status": 0
+              },
+              "aweme_id": "7662107246326861086",
+              "aweme_type": 0,
+              "banners": [
+                {
+                  "key": {
+                    "component_key": "bottom_banner_search_rs"
+                  }
+                }
+              ],
+              "behind_the_song_music_ids": null,
+              "behind_the_song_video_music_ids": null,
+              "bodydance_score": 0,
+              "bottom_products": null,
+              "branded_content_accounts": null,
+              "c2pa_info": {
+                "aigc_src": "",
+                "c2pa_extra_data": "{\"aigc_percentage_type\":0}",
+                "dedup_err": "49, 0",
+                "dedup_src": "",
+                "is_capcut": false,
+                "is_tiktok": false,
+                "total_audio": 0,
+                "total_err": 0,
+                "total_img": 0,
+                "total_src": 0,
+                "total_vid": 0,
+                "upload_dur": 0
+              },
+              "cc_template_info": {
+                "author_name": "",
+                "clip_count": 0,
+                "desc": "",
+                "duration_milliseconds": 0,
+                "related_music_id": "",
+                "template_id": ""
+              },
+              "cha_list": [
+                {
+                  "author": {
+                    "account_labels": null,
+                    "ad_cover_url": null,
+                    "advance_feature_item_order": null,
+                    "advanced_feature_info": null,
+                    "bold_fields": null,
+                    "can_message_follow_status_list": null,
+                    "can_set_geofencing": null,
+                    "cha_list": null,
+                    "cover_url": null,
+                    "events": null,
+                    "followers_detail": null,
+                    "geofencing": null,
+                    "homepage_bottom_toast": null,
+                    "item_list": null,
+                    "mutual_relation_avatars": null,
+                    "need_points": null,
+                    "platform_sync_info": null,
+                    "relative_users": null,
+                    "search_highlight": null,
+                    "shield_edit_field_info": null,
+                    "type_label": null,
+                    "user_profile_guide": null,
+                    "user_tags": null,
+                    "white_cover_url": null
+                  },
+                  "banner_list": null,
+                  "cha_attrs": null,
+                  "cha_name": "carvacuum",
+                  "cid": "1667981592215558",
+                  "collect_stat": 0,
+                  "connect_music": [],
+                  "desc": "",
+                  "extra_attr": {
+                    "is_live": false
+                  },
+                  "hashtag_profile": "",
+                  "is_challenge": 0,
+                  "is_commerce": false,
+                  "is_pgcshow": false,
+                  "schema": "aweme://aweme/challenge/detail?cid=1667981592215558",
+                  "search_highlight": null,
+                  "share_info": {
+                    "bool_persist": 0,
+                    "now_invitation_card_image_urls": null,
+                    "share_desc": "Check out #carvacuum on TikTok!",
+                    "share_desc_info": "Check out #carvacuum on TikTok!",
+                    "share_quote": "",
+                    "share_signature_desc": "",
+                    "share_signature_url": "",
+                    "share_title": "It is a becoming a big trend on TikTok now! Click here: carvacuum",
+                    "share_title_myself": "",
+                    "share_title_other": "",
+                    "share_url": "https://www.tiktok.com/tag/carvacuum?_r=1&name=carvacuum&u_code=f0ig1hjk9m12g8&_d=f0j37fg9djmckk&share_challenge_id=1667981592215558&sharer_language=en&source=h5_m"
+                  },
+                  "show_items": null,
+                  "sub_type": 0,
+                  "type": 1,
+                  "use_count": 0,
+                  "user_count": 0,
+                  "view_count": 0
+                }
+              ],
+              "challenge_position": null,
+              "cmt_swt": false,
+              "collect_stat": 0,
+              "comment_at_tako_info": {
+                "show_tako_account": 0
+              },
+              "comment_config": {
+                "comment_panel_show_tab_config": {
+                  "comment_tab_info_config": [
+                    {
+                      "priority": 100,
+                      "tab_id": 2,
+                      "tab_name": "like_list"
+                    },
+                    {
+                      "priority": 101,
+                      "tab_id": 3,
+                      "tab_name": "view_list"
+                    },
+                    {
+                      "priority": -100,
+                      "tab_id": 4,
+                      "tab_name": "story2viewer_list"
+                    },
+                    {
+                      "priority": 102,
+                      "tab_id": 5,
+                      "tab_name": "video_auth_page"
+                    }
+                  ],
+                  "max_tab_count": 3
+                },
+                "comment_top_bar_component": [
+                  {
+                    "action": {
+                      "click_hot_area_type": 1,
+                      "schema_type": 2
+                    },
+                    "biz_id": "35",
+                    "biz_type": 7,
+                    "extra": "",
+                    "icon": {
+                      "is_local": true,
+                      "local_type": 0
+                    },
+                    "name": "ecom_cart",
+                    "template_type": 1,
+                    "title": {
+                      "content": "Itutn car vacuum/blower Y8-plu"
+                    },
+                    "tracer_info": ""
+                  },
+                  {
+                    "action": {
+                      "click_hot_area_type": 2,
+                      "schema": "//search"
+                    },
+                    "biz_id": "4415444049903642309",
+                    "biz_type": 10,
+                    "desc_prefix": {
+                      "content": "Search:"
+                    },
+                    "desc_suffix": {
+                      "content": "vacuum cleaner for car"
+                    },
+                    "extra": "",
+                    "name": "search_keywords",
+                    "tail_icon": {
+                      "is_local": true,
+                      "local_type": 1
+                    },
+                    "template_type": 2,
+                    "tracer_info": ""
+                  }
+                ],
+                "emoji_recommend_list": null,
+                "has_visual_comment": true,
+                "long_press_recommend_list": null,
+                "preload": {
+                  "preds": "{\"item_post_comment\":0.000012783775225830306}"
+                },
+                "quick_comment": {
+                  "enabled": false,
+                  "rec_level": 0
+                },
+                "quick_comment_emoji_recommend_list": null,
+                "social_quick_comment": {
+                  "enabled": false,
+                  "rec_metrics": {
+                    "non_social_enabled": "false",
+                    "p_comment": "0",
+                    "p_skip": "0",
+                    "p_stay_time": "0"
+                  }
+                },
+                "zero_comment_button_config": {
+                  "background_url": {
+                    "url_list": [
+                      "https://sf16-muse-va.ibytedtos.com/obj/search-static-maliva/maliva/gn6gf8xt1757574524464"
+                    ],
+                    "url_prefix": null
+                  },
+                  "background_url_for_black": {
+                    "url_list": [
+                      "https://sf16-muse-va.ibytedtos.com/obj/search-static-maliva/maliva/x9tcc9941757574581693"
+                    ],
+                    "url_prefix": null
+                  },
+                  "image_type": 1,
+                  "zero_comment_button_enable": true,
+                  "zero_comment_button_main_text": "Start the conversation",
+                  "zero_comment_button_text": "Comment"
+                }
+              },
+              "comment_topbar_info": null,
+              "commerce_config_data": null,
+              "commerce_info": {
+                "ad_source": 1,
+                "adv_promotable": false,
+                "auction_ad_invited": false,
+                "branded_content_type": 0,
+                "is_diversion_ad": 0,
+                "organic_log_extra": "{\"req_id\":\"20260812011050A97EF4F32EA2C004F899\"}",
+                "with_comment_filter_words": false
+              },
+              "content_desc": "",
+              "content_desc_extra": [],
+              "content_level": 0,
+              "content_model": {
+                "custom_biz": {
+                  "aweme_trace": "20260812011050A97EF4F32EA2C004F899",
+                  "high_quality_boost_info": {
+                    "description": "",
+                    "is_high_quality_post": false,
+                    "link": ""
+                  },
+                  "high_quality_boost_info_v2": {}
+                },
+                "standard_biz": {
+                  "ai_comment_photo": {
+                    "enable_comment": true
+                  },
+                  "creator_analytics": {
+                    "creator_analytics_entrance_status": 1
+                  },
+                  "e_commerce": {
+                    "ttec_content_tag": {
+                      "recommendation_tag_consumer_str": "",
+                      "recommendation_tag_creator_str": ""
+                    }
+                  },
+                  "local_alliance_info": {
+                    "alliance_item_label_text": "",
+                    "alliance_item_label_type": 0
+                  },
+                  "penalty_context": {
+                    "arb_content_safety_status": 102,
+                    "ec_global_verdict": 1,
+                    "reviewed": 1,
+                    "status": 102,
+                    "tns_status": 102,
+                    "video_status": 10
+                  },
+                  "tts_voice_info": {
+                    "tts_voice_attr": "[]",
+                    "tts_voice_reuse_params": []
+                  },
+                  "vc_filter_info": {
+                    "vc_filter_attr": "[]"
+                  }
+                }
+              },
+              "content_original_type": 1,
+              "content_size_type": 1,
+              "content_type": "video",
+              "cover_labels": null,
+              "create_time": 1783973385,
+              "creation_info": {
+                "creation_used_functions": [
+                  "select_music"
+                ]
+              },
+              "creator_ai_comment": {
+                "eligible_video": false,
+                "has_ai_topic": false,
+                "not_eligible_reason": 213
+              },
+              "desc": "This mini vacuum turns messy cars into clean rides in minutes#CarVacuum #QuickClean #CarCare ",
+              "desc_language": "en",
+              "disable_search_trending_bar": false,
+              "distance": "",
+              "distribute_type": 1,
+              "ecosystem_perception_enhancement": null,
+              "follow_up_publish_from_id": -1,
+              "geofencing": null,
+              "geofencing_regions": null,
+              "green_screen_materials": null,
+              "group_id": "7662107246326861086",
+              "group_id_list": {
+                "GroupdIdList0": null,
+                "GroupdIdList1": [
+                  7662107246326861000
+                ]
+              },
+              "has_danmaku": false,
+              "has_promote_entry": 1,
+              "has_vs_entry": false,
+              "have_dashboard": false,
+              "hybrid_label": null,
+              "image_infos": null,
+              "interact_permission": {
+                "allow_adding_as_post": {
+                  "status": 0
+                },
+                "allow_adding_to_story": 0,
+                "allow_create_sticker": {
+                  "status": 2
+                },
+                "allow_story_switch_to_post": {
+                  "status": 1
+                },
+                "duet": 0,
+                "duet_privacy_setting": 0,
+                "stitch": 0,
+                "stitch_privacy_setting": 0,
+                "upvote": 0
+              },
+              "interaction_stickers": null,
+              "is_ads": false,
+              "is_description_translatable": true,
+              "is_hash_tag": 1,
+              "is_nff_or_nr": false,
+              "is_on_this_day": 0,
+              "is_paid_content": false,
+              "is_pgcshow": false,
+              "is_preview": 0,
+              "is_relieve": false,
+              "is_text_sticker_translatable": false,
+              "is_title_translatable": false,
+              "is_top": 0,
+              "is_vr": false,
+              "item_allow_ai_remix": 2,
+              "item_comment_settings": 0,
+              "item_duet": 0,
+              "item_react": 0,
+              "item_stitch": 0,
+              "label_top": {
+                "height": 720,
+                "uri": "tiktok-obj/1598708589477025.PNG",
+                "url_list": [
+                  "https://p16-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast5",
+                  "https://p19-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.image?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast5",
+                  "https://p16-common.tiktokcdn-us.com/tiktok-obj/1598708589477025.PNG~tplv-tiktokx-origin.jpeg?dr=9580&t=4d5b0474&ps=933b5bde&shp=d05b14bd&shcp=34ff8df6&idc=useast5"
+                ],
+                "url_prefix": null,
+                "width": 720
+              },
+              "label_top_text": null,
+              "long_video": null,
+              "main_arch_common": "",
+              "mask_infos": [],
+              "meme_reg_info": {},
+              "misc_info": "{}",
+              "muf_comment_info_v2": null,
+              "music": {
+                "album": "",
+                "allow_offline_music_to_detail_page": false,
+                "artists": [],
+                "audition_duration": 53,
+                "author": "itutn_vacuum",
+                "author_deleted": false,
+                "author_position": null,
+                "avatar_medium": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "avatar_thumb": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "binded_challenge_id": 0,
+                "can_be_stitched": true,
+                "can_not_reuse": false,
+                "collect_stat": 0,
+                "commercial_right_type": 2,
+                "cover_large": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "cover_medium": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "cover_thumb": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-avt-0068-tx2/287aae2c8cbe8deee7f196bcdda643dc",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "create_time": 1783973394,
+                "dmv_auto_show": false,
+                "duration": 53,
+                "duration_high_precision": {
+                  "audition_duration_precision": 53.29,
+                  "duration_precision": 53.29,
+                  "shoot_duration_precision": 53.29,
+                  "video_duration_precision": 53.29
+                },
+                "external_song_info": [],
+                "extra": "{\"aed_music_dur\":10,\"amplitude_peak\":0,\"beats\":{},\"can_read\":true,\"can_reuse\":true,\"erase_type\":0,\"erase_uid\":0,\"extract_item_id\":7662107246326861086,\"from_user_id\":7578362029024789518,\"full_song_beat_info\":{},\"full_song_beats\":{},\"has_edited\":0,\"is_batch_take_down_music\":false,\"is_ugc_mapping\":false,\"is_used\":1,\"loudness_lufs\":0,\"music_vid\":\"v15942gf0000d9akc37og65qeqjcta6g\",\"owner_id\":7396729058169734187,\"resource_status\":0,\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0}",
+                "has_commerce_right": true,
+                "has_commerce_right_strict": true,
+                "has_human_voice": true,
+                "id": 7662107271543639000,
+                "id_str": "7662107271543638814",
+                "is_audio_url_with_cookie": false,
+                "is_author_artist": false,
+                "is_commerce_music": true,
+                "is_commerce_music_strict": true,
+                "is_matched_metadata": false,
+                "is_original": false,
+                "is_original_sound": true,
+                "is_pgc": false,
+                "is_play_music": false,
+                "is_shooting_allow": true,
+                "log_extra": "{\"meta_song_matched_type\":\"not_found\",\"ttm_matched_type\":\"\",\"ttm_track_id\":\"\",\"matched_meta_song_id\":\"\",\"vid\":\"\",\"owner_id\":\"\"}",
+                "lyric_short_position": null,
+                "meme_song_info": {},
+                "mid": "7662107271543638814",
+                "multi_bit_rate_play_info": null,
+                "music_group_use_count": 0,
+                "music_ugid_use_count": 0,
+                "mute_share": false,
+                "mute_type": 0,
+                "offline_desc": "",
+                "owner_handle": "itutn_vacuum",
+                "owner_id": "7396729058169734187",
+                "owner_nickname": "itutn_vacuum",
+                "play_url": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "https://v16m.tiktokcdn-us.com/5eaeb54e6dc89bd453fbab7ce61c5c06/6a850304/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oEPhDIlJD6NAsZVBlARMRiVdbBVqOaqCNGlAi/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=125&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=audio_mpeg&rc=OmdmNDlkZDVmZjM8OGU2aEBpamRmdHQ5cjZuPDMzaTU8NEA0MzYzXy5eNTExNjMvNGAtYSMzcWdiMmQ0YF5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e000c8000&shp=d05b14bd&shcp=-",
+                  "url_key": "0ec37b2569904c4c82aa1ab6619c6d77",
+                  "url_list": [
+                    "https://v16m.tiktokcdn-us.com/5eaeb54e6dc89bd453fbab7ce61c5c06/6a850304/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oEPhDIlJD6NAsZVBlARMRiVdbBVqOaqCNGlAi/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=125&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=audio_mpeg&rc=OmdmNDlkZDVmZjM8OGU2aEBpamRmdHQ5cjZuPDMzaTU8NEA0MzYzXy5eNTExNjMvNGAtYSMzcWdiMmQ0YF5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e000c8000&shp=d05b14bd&shcp=-",
+                    "https://v19.tiktokcdn-us.com/5e4bd1c73f65b99a7d86bd81230457ee/6a850304/video/tos/useast8/tos-useast8-v-27dcd7-tx2/oEPhDIlJD6NAsZVBlARMRiVdbBVqOaqCNGlAi/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=125&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=audio_mpeg&rc=OmdmNDlkZDVmZjM8OGU2aEBpamRmdHQ5cjZuPDMzaTU8NEA0MzYzXy5eNTExNjMvNGAtYSMzcWdiMmQ0YF5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e000c8000&shp=d05b14bd&shcp=-",
+                    "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?video_id=v15942gf0000d9akc37og65qeqjcta6g&line=0&is_play_url=1&source=AWEME_DETAIL&file_id=0ec37b2569904c4c82aa1ab6619c6d77&item_id=7662107271543638814&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjY1YmI3YTdkOGZhMTQ1ZGViMTM0MWEyODJmMmJkOGM4&shp=d05b14bd&shcp=-"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "position": null,
+                "prevent_download": false,
+                "preview_end_time": 0,
+                "preview_start_time": 0,
+                "recommend_status": 100,
+                "search_highlight": null,
+                "sec_uid": "MS4wLjABAAAA9mymggrpcM8IE3sdCWBZjAfYo1CHYNERr1ZNi_gBotZWw3i6Kz9z7Nf7lCO_0yu4",
+                "shoot_duration": 53,
+                "source_platform": 72,
+                "status": 1,
+                "tag_list": null,
+                "tag_list_v2": null,
+                "title": "original sound - itutn_vacuum",
+                "tt_to_dsp_song_infos": [],
+                "uncert_artists": null,
+                "user_count": 0,
+                "video_duration": 53
+              },
+              "music_begin_time_in_ms": 0,
+              "music_end_time_in_ms": 53200,
+              "music_selected_from": "original",
+              "music_title_style": 1,
+              "music_volume": "0.000000",
+              "need_trim_step": false,
+              "need_vs_entry": false,
+              "nickname_position": null,
+              "no_selected_music": false,
+              "operator_boost_info": null,
+              "origin_comment_ids": null,
+              "origin_volume": "50.000000",
+              "original_client_text": {
+                "markup_text": "This mini vacuum turns messy cars into clean rides in minutes<h id=\"1\">#CarVacuum</h> <h id=\"3\">#QuickClean</h> <h id=\"5\">#CarCare</h> ",
+                "text_extra": [
+                  {
+                    "hashtag_id": "1667981592215558",
+                    "hashtag_name": "carvacuum",
+                    "is_commerce": false,
+                    "sec_uid": "",
+                    "tag_id": "1",
+                    "type": 1,
+                    "user_id": ""
+                  },
+                  {
+                    "hashtag_id": "7505314",
+                    "hashtag_name": "quickclean",
+                    "is_commerce": false,
+                    "sec_uid": "",
+                    "tag_id": "3",
+                    "type": 1,
+                    "user_id": ""
+                  },
+                  {
+                    "hashtag_id": "8663131",
+                    "hashtag_name": "carcare",
+                    "is_commerce": false,
+                    "sec_uid": "",
+                    "tag_id": "5",
+                    "type": 1,
+                    "user_id": ""
+                  }
+                ]
+              },
+              "paid_content_info": {
+                "paid_collection_id": 0
+              },
+              "picked_users": [],
+              "playlist_blocked": false,
+              "poi_re_tag_signal": 0,
+              "position": null,
+              "prevent_download": false,
+              "products_info": null,
+              "promote": {
+                "extra": "{\"is_self_post\":false,\"page_source\":\"aweme_detail\",\"share_panel_icon_text_key\":\"\",\"store_country_code\":\"US\",\"traffic_level\":0}",
+                "is_show_video_view": false,
+                "promote_traffic_tag": {
+                  "need_track": false,
+                  "traffic_level": 0,
+                  "version": "2025v1"
+                },
+                "video_view_count": 0,
+                "video_view_schema": ""
+              },
+              "promote_capcut_toggle": 0,
+              "promote_icon_text": "Promote",
+              "promote_toast": "",
+              "promote_toast_key": "",
+              "question_list": null,
+              "quick_reply_emojis": [
+                "😍",
+                "😂",
+                "😳"
+              ],
+              "rate": 12,
+              "reference_tts_voice_ids": null,
+              "reference_voice_filter_ids": null,
+              "region": "US",
+              "retry_type": 0,
+              "right_products": null,
+              "risk_infos": {
+                "content": "",
+                "risk_sink": false,
+                "type": 0,
+                "vote": false,
+                "warn": false
+              },
+              "search_highlight": null,
+              "share_info": {
+                "bool_persist": 0,
+                "now_invitation_card_image_urls": null,
+                "share_desc": "Check out itutn_vacuum's video! #TikTok",
+                "share_desc_info": "TikTok: Make Every Second CountCheck out itutn_vacuum’s video! #TikTok > ",
+                "share_link_desc": "",
+                "share_quote": "",
+                "share_signature_desc": "",
+                "share_signature_url": "",
+                "share_title": "Check out itutn_vacuum’s video! #TikTok > ",
+                "share_title_myself": "",
+                "share_title_other": "",
+                "share_url": "https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086?_r=1&u_code=f0ig1hjk9m12g8&preview_pb=0&sharer_language=en&_d=f0j37fg9djmckk&ec_shared_reflux_dynamic_params=%7B%22device_id%22%3A%227578786932613219854%22%2C%22placeholder_material_id%22%3A%227662107246326861086%22%2C%22placeholder_origin_cover%22%3A%22https%253A%252F%252Fp16-common-sign.tiktokcdn-us.com%252Ftos-useast8-p-0068-tx2%252Fo8BQLi8CUIRVfibE2Vuf1L1gL0BUBRAMVqIUAE~tplv-tiktokx-origin.webp%253Fdr%253D9633%2526refresh_token%253D63552361%2526x-expires%253D1818032400%2526x-signature%253DWaBJNzsyKLkk9gfmVEVbNYt%25252F1Z8%25253D%2526t%253D4d5b0474%2526ps%253D13740610%2526shp%253Dd05b14bd%2526shcp%253D34ff8df6%2526idc%253Duseast5%2526s%253DAWEME_DETAIL%22%2C%22placeholder_product_id%22%3A%221730401974943322395%22%2C%22placeholder_video_id%22%3A%227662107246326861086%22%2C%22ttuid%22%3A%227578362029024789518%22%7D&ec_shared_reflux_scene=shop_tab_feed&share_item_id=7662107246326861086&source=h5_m",
+                "whatsapp_desc": "Download TikTok and watch more fun videos:"
+              },
+              "share_url": "https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086?_r=1&u_code=f0ig1hjk9m12g8&preview_pb=0&sharer_language=en&_d=f0j37fg9djmckk&ec_shared_reflux_dynamic_params=%7B%22device_id%22%3A%227578786932613219854%22%2C%22placeholder_material_id%22%3A%227662107246326861086%22%2C%22placeholder_origin_cover%22%3A%22https%253A%252F%252Fp16-common-sign.tiktokcdn-us.com%252Ftos-useast8-p-0068-tx2%252Fo8BQLi8CUIRVfibE2Vuf1L1gL0BUBRAMVqIUAE~tplv-tiktokx-origin.webp%253Fdr%253D9633%2526refresh_token%253D63552361%2526x-expires%253D1818032400%2526x-signature%253DWaBJNzsyKLkk9gfmVEVbNYt%25252F1Z8%25253D%2526t%253D4d5b0474%2526ps%253D13740610%2526shp%253Dd05b14bd%2526shcp%253D34ff8df6%2526idc%253Duseast5%2526s%253DAWEME_DETAIL%22%2C%22placeholder_product_id%22%3A%221730401974943322395%22%2C%22placeholder_video_id%22%3A%227662107246326861086%22%2C%22ttuid%22%3A%227578362029024789518%22%7D&ec_shared_reflux_scene=shop_tab_feed&share_item_id=7662107246326861086&source=h5_m",
+              "shoot_tab_name": "photo",
+              "smart_search_info": {
+                "ai_overview_intent_type": 0,
+                "ask_tako_intent_type": 0,
+                "find_similar_intent_type": 0,
+                "related_videos_intent_type": 0,
+                "title_smart_search_panel_type": 0
+              },
+              "social_interaction_blob": {
+                "auxiliary_model_content": "ChIKBPCfmI0KBPCfmIIKBPCfmLMaBAoAEgA="
+              },
+              "solaria_profile": {
+                "profile": "{\"PACK_VOD:audio_effect_info_ios\":\"{\\\"5\\\": 4.501212529606981, \\\"1\\\": 4.501224816338153, \\\"0\\\": 4.501205187329937}\",\"PACK_VOD:audio_loudness_info_android\":\"{\\\"1\\\": 0.00034955839578010414, \\\"2\\\": 1.3673347998558263e-05, \\\"-1\\\": 9.461812107822693e-05}\",\"PACK_VOD:audio_loudness_info_android_v2\":\"{\\\"1\\\": -0.00014642728417112375, \\\"-1\\\": -0.00017466865920719252}\",\"PACK_VOD:audio_loudness_info_ios\":\"{\\\"1\\\": 0.0003778119651611899, \\\"2\\\": 0.0006627468297919544, \\\"-1\\\": 8.552916873196022e-05}\",\"PACK_VOD:vod_diversity_tier3\":\"10067\",\"play_time_prob_dist\":\"[800,0.5411,4875.5665]\"}"
+              },
+              "sort_label": "",
+              "standard_component_info": {
+                "banner_enabled": true
+              },
+              "statistics": {
+                "aweme_id": "7662107246326861086",
+                "collect_count": 4972,
+                "comment_count": 65,
+                "digg_count": 10268,
+                "download_count": 1,
+                "forward_count": 0,
+                "lose_comment_count": 0,
+                "lose_count": 0,
+                "play_count": 5084570,
+                "repost_count": 0,
+                "share_count": 1685,
+                "whatsapp_share_count": 166
+              },
+              "status": {
+                "allow_comment": true,
+                "allow_share": true,
+                "aweme_id": "7662107246326861086",
+                "download_status": 1,
+                "in_reviewing": false,
+                "is_delete": false,
+                "is_prohibited": false,
+                "private_status": 0,
+                "review_result": {
+                  "review_status": 0
+                },
+                "reviewed": 1,
+                "self_see": false,
+                "violation_display_status": 2
+              },
+              "suggest_words": {
+                "feed_query_enable_videosug": false,
+                "suggest_words": [
+                  {
+                    "hint_text": "Search · ",
+                    "qrec_virtual_enable": "",
+                    "scene": "feed_bar",
+                    "words": [
+                      {
+                        "penetrate_info": "{\"generate_time\":\"0\",\"hot_level\":\"0\",\"lvl1_category_id\":\"\",\"word_type_version_map\":\"\",\"poi_card_id_list\":\"\",\"ecom_trigger_info_map\":\"\",\"lvl3_cate_list\":\"\",\"visualize_sug_product_id\":\"\",\"is_time_sensitive\":\"0\",\"video_id\":\"\",\"sug_user_id\":\"\",\"direct_to_tako\":\"\",\"is_ramandan_promotion\":\"\",\"word_type_list\":\"\",\"words_type_to_dmp_list\":\"\",\"words_type_to_voucher_ids\":\"\",\"recall_reason\":\"search_result_darwin_recall\",\"ecom_trigger_info\":\"\",\"ecom_intent\":\"2\",\"predict_ctr_score\":0.0006878511550552459}",
+                        "rich_sug_info": {
+                          "sug_icon_type": "",
+                          "sug_icon_uri": "",
+                          "sug_reason": "",
+                          "sug_reason_type": ""
+                        },
+                        "word": "mini robot vacuum for car",
+                        "word_id": "2815940396237106870",
+                        "word_record": {
+                          "is_personalized": false,
+                          "qrec_json_info": "{\"is_four_vertical\":1}",
+                          "words_label": "",
+                          "words_lang": "en"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "hint_text": "Search:",
+                    "qrec_virtual_enable": "",
+                    "scene": "comment_top",
+                    "words": [
+                      {
+                        "penetrate_info": "{\"lvl3_cate_list\":\"\",\"ecom_trigger_info_map\":\"\",\"ecom_intent\":\"2\",\"is_ramandan_promotion\":\"\",\"predict_ctr_score\":0.0016166499416422906,\"is_time_sensitive\":\"0\",\"lvl1_category_id\":\"\",\"sug_user_id\":\"\",\"word_type_version_map\":\"\",\"video_id\":\"\",\"word_type_list\":\"\",\"visualize_sug_product_id\":\"\",\"words_type_to_voucher_ids\":\"\",\"generate_time\":\"1717599059\",\"ecom_trigger_info\":\"\",\"hot_level\":\"0\",\"words_type_to_dmp_list\":\"\",\"poi_card_id_list\":\"\",\"recall_reason\":\"video_top_counter_recall,bert_viking_two_hop_recall,global_video_top_counter_recall,search_result_darwin_recall,tako_merge_feedbar_recall,sar_viking_two_tower_recall,video_sar_top_counter_passive_recall,ecom_kg_pid_cq_vip_nosar_recall_v2\",\"direct_to_tako\":\"\"}",
+                        "rich_sug_info": {
+                          "sug_icon_type": "",
+                          "sug_icon_uri": "",
+                          "sug_reason": "",
+                          "sug_reason_type": ""
+                        },
+                        "word": "vacuum cleaner for car",
+                        "word_id": "4415444049903642309",
+                        "word_record": {
+                          "is_personalized": false,
+                          "qrec_json_info": "{\"is_four_vertical\":1}",
+                          "words_label": "",
+                          "words_lang": "en"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              "support_danmaku": false,
+              "survey_info": null,
+              "tako_bubble_info": {
+                "tako_bubble_enable": false
+              },
+              "text_extra": [
+                {
+                  "end": 71,
+                  "hashtag_id": "1667981592215558",
+                  "hashtag_name": "carvacuum",
+                  "is_commerce": false,
+                  "sec_uid": "",
+                  "start": 61,
+                  "tag_id": "1",
+                  "type": 1,
+                  "user_id": ""
+                },
+                {
+                  "end": 83,
+                  "hashtag_id": "7505314",
+                  "hashtag_name": "quickclean",
+                  "is_commerce": false,
+                  "sec_uid": "",
+                  "start": 72,
+                  "tag_id": "3",
+                  "type": 1,
+                  "user_id": ""
+                },
+                {
+                  "end": 92,
+                  "hashtag_id": "8663131",
+                  "hashtag_name": "carcare",
+                  "is_commerce": false,
+                  "sec_uid": "",
+                  "start": 84,
+                  "tag_id": "5",
+                  "type": 1,
+                  "user_id": ""
+                }
+              ],
+              "text_sticker_major_lang": "un",
+              "title_language": "un",
+              "tns_ue_feed_info": {
+                "footnote": {
+                  "can_add_footnote": 0,
+                  "pending_count": 0
+                }
+              },
+              "ttec_suggest_words": {
+                "ttec_suggest_words": null
+              },
+              "tts_voice_ids": null,
+              "ttt_product_recall_type": -1,
+              "uniqid_position": null,
+              "upvote_info": {
+                "friends_recall_info": "{}",
+                "repost_initiate_score": 0,
+                "user_upvoted": false
+              },
+              "upvote_preload": {
+                "need_pull_upvote_info": false
+              },
+              "used_full_song": false,
+              "user_digged": 0,
+              "video": {
+                "CoverTsp": 0,
+                "ai_dynamic_cover": {
+                  "uri": "tos-useast8-p-0068-tx2/ocQRgBOUqZE7s2LVB8iiAUBfEVARSv0IIMf0VU",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null
+                },
+                "ai_dynamic_cover_bak": {
+                  "uri": "tos-useast8-p-0068-tx2/ocQRgBOUqZE7s2LVB8iiAUBfEVARSv0IIMf0VU",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null
+                },
+                "animated_cover": {
+                  "uri": "tos-useast8-p-0068-tx2/ocQRgBOUqZE7s2LVB8iiAUBfEVARSv0IIMf0VU",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null
+                },
+                "big_thumbs": [],
+                "bit_rate": [
+                  {
+                    "HDR_bit": "",
+                    "HDR_type": "",
+                    "bit_rate": 899007,
+                    "dub_infos": null,
+                    "fid_profile_labels": "{\"sr_sharpness_level\":\"8\"}",
+                    "fps": 30,
+                    "gear_name": "adapt_lower_720_1",
+                    "is_bytevc1": 1,
+                    "play_addr": {
+                      "data_size": 5980763,
+                      "file_cs": "c:0-45609-eb9b",
+                      "file_hash": "130fea7c2ddd49b6da56c469b2131769",
+                      "height": 1280,
+                      "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                      "url_key": "v15044gf0000d9akafvog65s641f9ma0_bytevc1_720p_899007",
+                      "url_list": [
+                        "https://v16m.tiktokcdn-us.com/7be346debd232664a61cdab022972a84/6a7c1caf/video/tos/useast8/tos-useast8-pve-0068-tx2/o8ERUVqAUIyMcfUXBEI02ViBYFQBLAf8iZEtQQ/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=877&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=PGhnNGhpZ2k8NzU3OmdlNUBpM3BpN3Y5cmluPDMzaTczNEBeLTYxLV9fXy0xLy40MF8tYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://v19.tiktokcdn-us.com/4e80c661330b73353eab9ac7643cfced/6a7c1caf/video/tos/useast8/tos-useast8-pve-0068-tx2/o8ERUVqAUIyMcfUXBEI02ViBYFQBLAf8iZEtQQ/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=877&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=PGhnNGhpZ2k8NzU3OmdlNUBpM3BpN3Y5cmluPDMzaTczNEBeLTYxLV9fXy0xLy40MF8tYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=02bb3d7714224409bfbdbf0e419d0ea9&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjU1YWRlZDViOGYyODYxMGI0NjUwYjdjZTgyNGY2NDcz&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                      ],
+                      "url_prefix": null,
+                      "width": 720
+                    },
+                    "quality_type": 14,
+                    "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 282265}, {\\\"time\\\": 2, \\\"offset\\\": 383685}, {\\\"time\\\": 3, \\\"offset\\\": 505623}, {\\\"time\\\": 4, \\\"offset\\\": 638822}, {\\\"time\\\": 5, \\\"offset\\\": 784720}, {\\\"time\\\": 10, \\\"offset\\\": 1241147}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 91.544, \\\"v960\\\": 93.848, \\\"v864\\\": 95.191, \\\"v720\\\": 97.035}, \\\"ori\\\": {\\\"v1080\\\": 81.036, \\\"v960\\\": 85.118, \\\"v864\\\": 87.396, \\\"v720\\\": 91.526}}}\",\"ufq\":\"{\\\"enh\\\":88.558,\\\"playback\\\":{\\\"ori\\\":74.585,\\\"srv1\\\":85.093},\\\"src\\\":88.558,\\\"trans\\\":74.585,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"e62275930f29bf2d60b379526e7bd4b8\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 88.759, \\\"sr20\\\": 95.031}}\",\"audio_bit_rate\":96251,\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwB4AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwB4AACgBaIAUBZYgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAwAgAAADA8E=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\"}"
+                  },
+                  {
+                    "HDR_bit": "",
+                    "HDR_type": "",
+                    "bit_rate": 608003,
+                    "dub_infos": null,
+                    "fid_profile_labels": "{\"sr_sharpness_level\":\"8\"}",
+                    "fps": 30,
+                    "gear_name": "adapt_540_1",
+                    "is_bytevc1": 1,
+                    "play_addr": {
+                      "data_size": 4044819,
+                      "file_cs": "c:0-45663-bf9b",
+                      "file_hash": "1f5b9bbc6917f13537ed91c79b19aedc",
+                      "height": 1024,
+                      "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                      "url_key": "v15044gf0000d9akafvog65s641f9ma0_bytevc1_540p_608003",
+                      "url_list": [
+                        "https://v16m.tiktokcdn-us.com/7f22f6077310153caade828e8deb662b/6a7c1caf/video/tos/useast8/tos-useast8-pve-0068-tx2/os24fMUi2QRLQE4IzBiqAq5BAUVjDES4fUVE08/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=593&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=ZDk8aTdoOzZpPGU8NGQ2Z0BpM3BpN3Y5cmluPDMzaTczNEBgMDUtYi80XzQxLjBiNC80YSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://v19.tiktokcdn-us.com/b5eb857d0fdd23cdd959830c2961ad0b/6a7c1caf/video/tos/useast8/tos-useast8-pve-0068-tx2/os24fMUi2QRLQE4IzBiqAq5BAUVjDES4fUVE08/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=593&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=ZDk8aTdoOzZpPGU8NGQ2Z0BpM3BpN3Y5cmluPDMzaTczNEBgMDUtYi80XzQxLjBiNC80YSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=7d237ae1391b497fb3782ee40f8936ca&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmE3YjJmMDU2YmFiODE1YTE4YjI5NTQ0MjhlYzYwMDli&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                      ],
+                      "url_prefix": null,
+                      "width": 576
+                    },
+                    "quality_type": 28,
+                    "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 172941}, {\\\"time\\\": 2, \\\"offset\\\": 225962}, {\\\"time\\\": 3, \\\"offset\\\": 292698}, {\\\"time\\\": 4, \\\"offset\\\": 366982}, {\\\"time\\\": 5, \\\"offset\\\": 448394}, {\\\"time\\\": 10, \\\"offset\\\": 739828}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 86.428, \\\"v960\\\": 89.987, \\\"v864\\\": 92.078, \\\"v720\\\": 94.677}, \\\"ori\\\": {\\\"v1080\\\": 74.165, \\\"v960\\\": 78.74, \\\"v864\\\": 81.873, \\\"v720\\\": 86.832}}}\",\"ufq\":\"{\\\"enh\\\":88.558,\\\"playback\\\":{\\\"ori\\\":69.432,\\\"srv1\\\":81.695},\\\"src\\\":88.558,\\\"trans\\\":69.432,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"c7afa92dfbc992f2d87136ca32d06a32\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 82.29, \\\"sr20\\\": 90.881}}\",\"audio_bit_rate\":64207,\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwB4AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwB4AACgBIIAQBZYgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAwAgAAADA8E=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\"}"
+                  },
+                  {
+                    "HDR_bit": "",
+                    "HDR_type": "",
+                    "bit_rate": 497284,
+                    "dub_infos": null,
+                    "fid_profile_labels": "{\"sr_sharpness_level\":\"8\"}",
+                    "fps": 30,
+                    "gear_name": "lower_540_1",
+                    "is_bytevc1": 1,
+                    "play_addr": {
+                      "data_size": 3308246,
+                      "file_cs": "c:0-45609-3c77",
+                      "file_hash": "d542c2ce45f80d7b165bd0915efb834d",
+                      "height": 1024,
+                      "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                      "url_key": "v15044gf0000d9akafvog65s641f9ma0_bytevc1_540p_497284",
+                      "url_list": [
+                        "https://v16m.tiktokcdn-us.com/adf6e55ab776c6545f64208c402da28b/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c001-tx2/ocMIn32QEB2VLV0WmUi5AUEiRA8sQpffEDBqJU/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=485&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=OWRoZzQ2aWU3NGk5ZDRpNkBpM3BpN3Y5cmluPDMzaTczNEBiMi5hMjIxNl8xXjYuYi5eYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://v19.tiktokcdn-us.com/536d537a1f0576111f5d8e40a35ce198/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c001-tx2/ocMIn32QEB2VLV0WmUi5AUEiRA8sQpffEDBqJU/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=485&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=OWRoZzQ2aWU3NGk5ZDRpNkBpM3BpN3Y5cmluPDMzaTczNEBiMi5hMjIxNl8xXjYuYi5eYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=a31fe11a96af41b49b4f5351dd1e5ae6&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjNlOWU0NTk1YmNmZjI1ODg3Mjc4OGQyNWFiZDg0YWFj&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                      ],
+                      "url_prefix": null,
+                      "width": 576
+                    },
+                    "quality_type": 24,
+                    "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 153585}, {\\\"time\\\": 2, \\\"offset\\\": 199192}, {\\\"time\\\": 3, \\\"offset\\\": 255964}, {\\\"time\\\": 4, \\\"offset\\\": 319087}, {\\\"time\\\": 5, \\\"offset\\\": 388464}, {\\\"time\\\": 10, \\\"offset\\\": 650944}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 83.181, \\\"v960\\\": 87.202, \\\"v864\\\": 89.388, \\\"v720\\\": 92.485}, \\\"ori\\\": {\\\"v1080\\\": 71.258, \\\"v960\\\": 76.043, \\\"v864\\\": 79.174, \\\"v720\\\": 84.3}}}\",\"ufq\":\"{\\\"enh\\\":88.558,\\\"playback\\\":{\\\"ori\\\":67.252,\\\"srv1\\\":79.175},\\\"src\\\":88.558,\\\"trans\\\":67.252,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"c7afa92dfbc992f2d87136ca32d06a32\",\"dec_info\":\"\",\"gearvqm\":\"{\\\"v3.0\\\": {\\\"ori\\\": 79.608, \\\"sr20\\\": 88.199}}\",\"audio_bit_rate\":64207,\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwB4AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwB4AACgBIIAQBZYgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAwAgAAADA8E=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\"}"
+                  },
+                  {
+                    "HDR_bit": "",
+                    "HDR_type": "",
+                    "bit_rate": 319795,
+                    "dub_infos": null,
+                    "fid_profile_labels": "{\"sr_sharpness_level\":\"8\"}",
+                    "fps": 30,
+                    "gear_name": "lowest_540_1",
+                    "is_bytevc1": 1,
+                    "play_addr": {
+                      "data_size": 2127482,
+                      "file_cs": "c:0-45617-cfe0",
+                      "file_hash": "cd179502e51bbfb60e46106c76b85236",
+                      "height": 1024,
+                      "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                      "url_key": "v15044gf0000d9akafvog65s641f9ma0_bytevc1_540p_319795",
+                      "url_list": [
+                        "https://v16m.tiktokcdn-us.com/e7575cacd0b0c78ccc00a272c25cad80/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c002-tx2/o4rBiBLMUE8B21UWIQCoifUfV2VFqEAQBE0RAp/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=312&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=Njk8OGVkNzNnOGgzODloOUBpM3BpN3Y5cmluPDMzaTczNEAyYi4xYV8wNmMxXjUvMDM1YSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://v19.tiktokcdn-us.com/c4364e847d51d7d53229b73b93387c9d/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c002-tx2/o4rBiBLMUE8B21UWIQCoifUfV2VFqEAQBE0RAp/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=312&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=Njk8OGVkNzNnOGgzODloOUBpM3BpN3Y5cmluPDMzaTczNEAyYi4xYV8wNmMxXjUvMDM1YSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                        "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=866e362580ae45fd9034badb4519e653&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmI2YmMxYWZkODRjZGMwMDdiOWNjNDI1YThjMGE3OWI2&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                      ],
+                      "url_prefix": null,
+                      "width": 576
+                    },
+                    "quality_type": 25,
+                    "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\": 1, \\\"offset\\\": 121879}, {\\\"time\\\": 2, \\\"offset\\\": 152484}, {\\\"time\\\": 3, \\\"offset\\\": 190002}, {\\\"time\\\": 4, \\\"offset\\\": 232153}, {\\\"time\\\": 5, \\\"offset\\\": 278544}, {\\\"time\\\": 10, \\\"offset\\\": 447135}]\",\"mvmaf\":\"{\\\"v2.0\\\": {\\\"srv1\\\": {\\\"v1080\\\": 77.068, \\\"v960\\\": 80.925, \\\"v864\\\": 83.151, \\\"v720\\\": 87.077}, \\\"ori\\\": {\\\"v1080\\\": 65.152, \\\"v960\\\": 69.721, \\\"v864\\\": 72.94, \\\"v720\\\": 78.586}}}\",\"ufq\":\"{\\\"enh\\\":88.558,\\\"playback\\\":{\\\"ori\\\":62.672,\\\"srv1\\\":74.588},\\\"src\\\":88.558,\\\"trans\\\":62.672,\\\"version\\\":\\\"v1.2\\\"}\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"1ed613581196a6f5124d0d1fd0054fb0\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":24111,\"ps_info\":\"{\\\"vps\\\": \\\"AQwC//8BYAAAAwAAAwAAAwAAAwB4AACIJElgSA==\\\", \\\"sps\\\": \\\"AQMBYAAAAwAAAwAAAwAAAwB4AACgBIIAQBZYgkSXJJRBM8IRERERERhHzE85f7/6/zZ/L/6/zKH5L/f/X+bP5f/X+M4QCDmoCAgIIAAAAwAgAAADA8E=\\\", \\\"pps\\\": \\\"AcElPAiQ\\\"}\"}"
+                  }
+                ],
+                "bit_rate_audio": [],
+                "cdn_url_expired": 0,
+                "cla_info": {
+                  "caption_infos": [
+                    {
+                      "caption_format": "webvtt",
+                      "caption_length": 510,
+                      "cla_subtitle_id": 7662244828077395000,
+                      "complaint_id": 7662244828077395000,
+                      "expire": 1789089103,
+                      "is_auto_generated": true,
+                      "is_original_caption": true,
+                      "lang": "eng-US",
+                      "language_code": "en",
+                      "language_id": 2,
+                      "source_tag": "vv_counter,",
+                      "sub_id": 1522832943,
+                      "sub_version": "1",
+                      "subtitle_type": 1,
+                      "translation_type": 0,
+                      "translator_id": 0,
+                      "url": "https://v16-cla.tiktokcdn-us.com/e3801101917ae1e1fa6c32b145948420/6aa3554f/video/tos/useast8/tos-useast8-v-0068-tx2/63d3841dc6c54521a067e022aa11328d/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=5981&ft=ge.El8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=M3BpN3Y5cmluPDMzaTczNEBpM3BpN3Y5cmluPDMzaTczNEBeNi4zMmRzXl5hLS1kMTJzYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00048000",
+                      "url_list": [
+                        "https://v16-cla.tiktokcdn-us.com/e3801101917ae1e1fa6c32b145948420/6aa3554f/video/tos/useast8/tos-useast8-v-0068-tx2/63d3841dc6c54521a067e022aa11328d/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=5981&ft=ge.El8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=M3BpN3Y5cmluPDMzaTczNEBpM3BpN3Y5cmluPDMzaTczNEBeNi4zMmRzXl5hLS1kMTJzYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00048000",
+                        "https://v19-cla.tiktokcdn-us.com/c60154a5113c02927c14d24587180445/6aa3554f/video/tos/useast8/tos-useast8-v-0068-tx2/63d3841dc6c54521a067e022aa11328d/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=5981&ft=ge.El8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=M3BpN3Y5cmluPDMzaTczNEBpM3BpN3Y5cmluPDMzaTczNEBeNi4zMmRzXl5hLS1kMTJzYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00048000",
+                        "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&format=webvtt&is_play_url=1&language=eng-US&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmRjZDYwNGYwYjNiZWVkZWQ1ZDhmOGEyNmRmZGUwMDk5&source=SmartPlayerSubtitleRedirect&version=1%3Abig_caption&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                      ],
+                      "variant": "big_caption"
+                    }
+                  ],
+                  "captions_type": 1,
+                  "creator_edited_caption_id": 0,
+                  "duplicate_languages": [
+                    "en"
+                  ],
+                  "enable_auto_caption": 0,
+                  "has_original_audio": 1,
+                  "hide_original_caption": true,
+                  "is_author_dubbing_qualified": false,
+                  "no_caption_reason": 0,
+                  "no_caption_reason_v2": 0,
+                  "original_language_info": {
+                    "can_translate_realtime": false,
+                    "can_translate_realtime_skip_translation_lang_check": true,
+                    "first_subtitle_time": 17220,
+                    "is_burnin_caption": true,
+                    "lang": "eng-US",
+                    "language_code": "en",
+                    "language_id": 2,
+                    "original_caption_type": 5
+                  },
+                  "vertical_positions": null
+                },
+                "cover": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-p-0068-tx2/oojCpFIjDgffR4qYgUmnAoqVheIIQHpXDoRsEA",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "did_profile_labels": "",
+                "duration": 53221,
+                "dynamic_cover": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-p-0068-tx2/o4oLRUuMBIhgUV8UA0iBVaRf2BfgqwEIidAQEV",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "has_watermark": false,
+                "height": 1280,
+                "is_bytevc1": 0,
+                "is_callback": true,
+                "meta": "{\"LoudnessRange\":\"4\",\"LoudnessRangeEnd\":\"-8.7\",\"LoudnessRangeStart\":\"-12.7\",\"MaximumMomentaryLoudness\":\"-5.5\",\"MaximumShortTermLoudness\":\"-8.1\",\"Version\":\"2\",\"VolumeInfoJson\":\"{\\\"Peak\\\":1,\\\"Loudness\\\":-9.9,\\\"LoudnessRange\\\":4,\\\"LoudnessRangeEnd\\\":-8.7,\\\"LoudnessRangeStart\\\":-12.7,\\\"MaximumMomentaryLoudness\\\":-5.5,\\\"MaximumShortTermLoudness\\\":-8.1,\\\"Metrics\\\":{\\\"Phase\\\":{\\\"RMSDownmixDiff\\\":-0.085},\\\"RMSStats\\\":{\\\"LRDiff\\\":-0.003,\\\"LTotal\\\":-12.814,\\\"Peak\\\":0.554,\\\"RTotal\\\":-12.811},\\\"Version\\\":\\\"1.4.2\\\",\\\"AEDInfo\\\":{\\\"MusicRatio\\\":0.91,\\\"SingingRatio\\\":0,\\\"SpeechRatio\\\":0.68},\\\"AnchorLoudness\\\":{\\\"Speech\\\":{\\\"Loud\\\":-8.97,\\\"LoudR\\\":1.6,\\\"LoudRE\\\":-8.5,\\\"LoudRS\\\":-10.1,\\\"MaxMomLoud\\\":-5.52,\\\"MaxSTLoud\\\":-8.1}},\\\"Cutoff\\\":{\\\"FCenL\\\":3537.65,\\\"FCenR\\\":3539.28,\\\"Spkr100G\\\":0.34,\\\"Spkr150G\\\":0.59,\\\"Spkr200G\\\":0.85},\\\"Loudness\\\":{\\\"Integrated\\\":-9.888}},\\\"Version\\\":2}\",\"bright_ratio_mean\":\"0.1103\",\"brightness_mean\":\"125.1165\",\"diff_overexposure_ratio\":\"0.0045\",\"loudness\":\"-9.9\",\"overexposure_ratio_mean\":\"0.01\",\"peak\":\"1\",\"play_time_prob_dist\":\"[800,0.5411,4875.5665]\",\"sp_extra_info\":\"{\\\"origin_width\\\":720,\\\"origin_height\\\":1280,\\\"origin_create_at\\\":1783973388}\",\"sr_score\":\"1.000\",\"std_brightness\":\"19.2591\",\"vq_score\":\"71.51\"}",
+                "need_set_token": false,
+                "origin_cover": {
+                  "data_size": 0,
+                  "height": 720,
+                  "uri": "tos-useast8-p-0068-tx2/o8BQLi8CUIRVfibE2Vuf1L1gL0BUBRAMVqIUAE",
+                  "url_list": [
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>",
+                    "<REDACTED_SIGNED_MEDIA_URL>"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "play_addr": {
+                  "data_size": 13530909,
+                  "file_cs": "c:0-45096-bba6",
+                  "file_hash": "670bbc028222c2e1e7abe7e305dd9824",
+                  "height": 1280,
+                  "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                  "url_key": "v15044gf0000d9akafvog65s641f9ma0_h264_720p_2033920",
+                  "url_list": [
+                    "https://v16m.tiktokcdn-us.com/f07a1cd7125ad0beb12af6b349f82cd4/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c002-tx2/oUPAgsjfAYpIo4qUjfoCIpXDFEIoQgFqzqZqfD/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=1986&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=OTZkZGlkaWk2NDtkMzc2NEBpM3BpN3Y5cmluPDMzaTczNEAwY2IzMzJeNV4xL182LTYwYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                    "https://v19.tiktokcdn-us.com/f088fc8773dd1da4af2a83834aa1f7f4/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c002-tx2/oUPAgsjfAYpIo4qUjfoCIpXDFEIoQgFqzqZqfD/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=1986&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=OTZkZGlkaWk2NDtkMzc2NEBpM3BpN3Y5cmluPDMzaTczNEAwY2IzMzJeNV4xL182LTYwYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                    "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=31930490ba2841a38faf5a6f6aeaf336&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjk5YWY1YjI4NDFjNWNlZTRlNTJjMzM0Yjg5YmFmZTM0&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "play_addr_bytevc1": {
+                  "data_size": 4044819,
+                  "file_cs": "c:0-45663-bf9b",
+                  "file_hash": "1f5b9bbc6917f13537ed91c79b19aedc",
+                  "height": 1024,
+                  "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                  "url_key": "v15044gf0000d9akafvog65s641f9ma0_bytevc1_540p_608003",
+                  "url_list": [
+                    "https://v16m.tiktokcdn-us.com/7f22f6077310153caade828e8deb662b/6a7c1caf/video/tos/useast8/tos-useast8-pve-0068-tx2/os24fMUi2QRLQE4IzBiqAq5BAUVjDES4fUVE08/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=593&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=ZDk8aTdoOzZpPGU8NGQ2Z0BpM3BpN3Y5cmluPDMzaTczNEBgMDUtYi80XzQxLjBiNC80YSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                    "https://v19.tiktokcdn-us.com/b5eb857d0fdd23cdd959830c2961ad0b/6a7c1caf/video/tos/useast8/tos-useast8-pve-0068-tx2/os24fMUi2QRLQE4IzBiqAq5BAUVjDES4fUVE08/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=593&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=ZDk8aTdoOzZpPGU8NGQ2Z0BpM3BpN3Y5cmluPDMzaTczNEBgMDUtYi80XzQxLjBiNC80YSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                    "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=7d237ae1391b497fb3782ee40f8936ca&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLmE3YjJmMDU2YmFiODE1YTE4YjI5NTQ0MjhlYzYwMDli&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                  ],
+                  "url_prefix": null,
+                  "width": 576
+                },
+                "play_addr_h264": {
+                  "data_size": 13530909,
+                  "file_cs": "c:0-45096-bba6",
+                  "file_hash": "670bbc028222c2e1e7abe7e305dd9824",
+                  "height": 1280,
+                  "uri": "v15044gf0000d9akafvog65s641f9ma0",
+                  "url_key": "v15044gf0000d9akafvog65s641f9ma0_h264_720p_2033920",
+                  "url_list": [
+                    "https://v16m.tiktokcdn-us.com/f07a1cd7125ad0beb12af6b349f82cd4/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c002-tx2/oUPAgsjfAYpIo4qUjfoCIpXDFEIoQgFqzqZqfD/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=1986&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=OTZkZGlkaWk2NDtkMzc2NEBpM3BpN3Y5cmluPDMzaTczNEAwY2IzMzJeNV4xL182LTYwYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                    "https://v19.tiktokcdn-us.com/f088fc8773dd1da4af2a83834aa1f7f4/6a7c1caf/video/tos/useast8/tos-useast8-ve-0068c002-tx2/oUPAgsjfAYpIo4qUjfoCIpXDFEIoQgFqzqZqfD/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=1986&ft=gKfIn8QLodzR12NvXGnpzIxRAcyLiq_45SY&mime_type=video_mp4&rc=OTZkZGlkaWk2NDtkMzc2NEBpM3BpN3Y5cmluPDMzaTczNEAwY2IzMzJeNV4xL182LTYwYSNeNi4zMmRzXl5hLS1kMTJzcw%3D%3D&vvpl=1&l=20260812011050A97EF4F32EA2C004F899&btag=e00088000",
+                    "https://api16-normal-useast5.tiktokv.us/aweme/v1/play/?faid=1233&file_id=31930490ba2841a38faf5a6f6aeaf336&is_play_url=1&item_id=7662107246326861086&line=0&pt=dGlrdG9rLnZpZGVvLmNvbnN1bXB0aW9uX2FwaSYvYXdlbWUvdjEvYXdlbWUvZGV0YWlsLyYyMDI2MDgxMjAxMTA1MEE5N0VGNEYzMkVBMkMwMDRGODk5JjE3ODY0OTcwNTAmYjBlODliZTE0ODg2&signaturev3=dmlkZW9faWQ7ZmlsZV9pZDtpdGVtX2lkLjk5YWY1YjI4NDFjNWNlZTRlNTJjMzM0Yjg5YmFmZTM0&source=AWEME_DETAIL&video_id=v15044gf0000d9akafvog65s641f9ma0"
+                  ],
+                  "url_prefix": null,
+                  "width": 720
+                },
+                "ratio": "720p",
+                "source_HDR_type": 0,
+                "tags": null,
+                "vid_profile_labels": "{\"tier3\":\"10067\",\"rec_audio_effect\":\"1\",\"loudness_offset\":\"-100\"}",
+                "width": 720
+              },
+              "video_control": {
+                "allow_download": true,
+                "allow_duet": true,
+                "allow_dynamic_wallpaper": true,
+                "allow_music": true,
+                "allow_react": true,
+                "allow_stitch": true,
+                "draft_progress_bar": 1,
+                "prevent_download_type": 0,
+                "share_type": 1,
+                "show_progress_bar": 1,
+                "timer_status": 1
+              },
+              "video_labels": [],
+              "video_text": [],
+              "visual_search_info": {
+                "fallback_vtag_enable": false,
+                "fallback_vtag_enable_type": 0,
+                "long_press_entrance_enable": false,
+                "long_press_entrance_enable_type": 0,
+                "screenshot_entrance_enable": 0,
+                "visual_search_intent_level": 0,
+                "vtag_enable": false,
+                "vtag_enable_type": 0
+              },
+              "voice_filter_ids": null,
+              "with_promotional_music": false,
+              "without_watermark": false,
+              "is_ad": false,
+              "is_eligible_for_commission": false,
+              "is_paid_partnership": false,
+              "create_time_utc": "2026-07-13T20:09:45.000Z",
+              "url": "https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086",
+              "shop_product_url": "https://www.tiktok.com/shop/pdp/1730401974943322395"
+            }
+          },
+          "url": "https://api.scrapecreators.com/v2/tiktok/video?url=https%3A%2F%2Fwww.tiktok.com%2F%40itutn_vacuum%2Fvideo%2F7662107246326861086&region=US&trim=false",
+          "responseTime": 6355,
+          "duration": 6355,
+          "size": 77595
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 6.388537125,
+        "name": "TT-06 Video Info",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/TikTok/TT-06 Video Info",
+        "path": "TikTok/TT-06 Video Info.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

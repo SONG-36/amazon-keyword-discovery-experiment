@@ -1,0 +1,25 @@
+info:
+  name: YT-08 Transcript
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: "{{base_url}}/v1/youtube/video/transcript?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DvcU0l68cBhw&language=en"
+  params:
+    - name: url
+      value: "https://www.youtube.com/watch?v=vcU0l68cBhw"
+      type: query
+    - name: language
+      value: "en"
+      type: query
+    - name: cache_max_age
+      value: ""
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

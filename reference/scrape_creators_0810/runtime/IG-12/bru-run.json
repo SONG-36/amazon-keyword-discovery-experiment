@@ -1,0 +1,914 @@
+[
+  {
+    "iterationIndex": 0,
+    "results": [
+      {
+        "test": {
+          "filename": "Instagram/IG-12 Search Reels.yml"
+        },
+        "request": {
+          "method": "GET",
+          "url": "https://api.scrapecreators.com/v2/instagram/reels/search?query=car%2520vacuum",
+          "headers": {}
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "headers": {},
+          "data": {
+            "success": true,
+            "credits_remaining": 23987,
+            "credits_charged": 1,
+            "reels": [
+              {
+                "id": "3847994328140590779",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DVm0nQyia67",
+                "url": "https://www.instagram.com/reel/DVm0nQyia67/",
+                "caption": "The Mini Car Vacuum EVERYONE Is Buying! 🚗✨\nAnd after testing it out this year… I can see why.\n\nIf you’re anything like me, your car somehow collects sand, crumbs, dust, dog hair, and all the random bits that appear out of nowhere. 😅 If you’ve got kids or a dog… you’ll know exactly what I mean.\n\nThis little Mini Vac is compact but seriously powerful with 22000PA suction, so it easily cleans all those tight spots in your car; around seats, consoles, cup holders and more.\n\nWhat I love most is that it’s 4-in-1! It can vacuum, blow, inflate and even vacuum seal, so it’s not just for the car. I’ve already used it around the house for quick clean-ups and inflating pool toys!☀️\n\nIt’s cordless, rechargeable, lightweight, and comes with multiple attachments plus a zipper case so everything stays neatly stored together.💪\n\nHonestly, it’s one of those small gadgets that makes life so much easier. ✨\n\nWant the link?\n❤️ Comment “MINI VAC” and I’ll DM it to you!👇\nAnd make sure you’re following @mise_en_place_aus for more awesome cleaning and organising tips and finds!💕✨🥰\n•\n#carcleaning #cleaningtipsandtricks #vacuumcleaner #cleaningroutine #cleanwithme",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 17022,
+                "video_play_count": 38292,
+                "product_type": "clips",
+                "video_duration": 18.017,
+                "clips_music_attribution_info": {
+                  "artist_name": "Alex D´Rosso, Yusuf Alev, Kelly Matejcic",
+                  "song_name": "What a Feeling",
+                  "uses_original_audio": false,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "471978514867271"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "3990260177",
+                  "username": "mise_en_place_aus",
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "🌸 Anita Birges | Home Organising Expert",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 195017,
+                  "post_count": 1600
+                },
+                "taken_at": "2026-03-08T02:33:44.000Z",
+                "is_ad": false,
+                "like_count": 123,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": {
+                  "id": "213011753",
+                  "has_public_page": true,
+                  "name": "Sydney, Australia",
+                  "slug": "sydney-australia",
+                  "address_json": null
+                },
+                "comment_count": 666,
+                "comments": [
+                  {
+                    "id": "17874611520543512",
+                    "text": "Mini vac",
+                    "owner": {
+                      "id": "234310773",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "kanstill39"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-09T04:41:27.000Z"
+                  },
+                  {
+                    "id": "18001302179968675",
+                    "text": "Mini vac",
+                    "owner": {
+                      "id": "46093332823",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "simonetta_melbourne"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-01T03:45:14.000Z"
+                  },
+                  {
+                    "id": "17922921780404639",
+                    "text": "Minivac",
+                    "owner": {
+                      "id": "216193189",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "lisa_genovesi"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-26T13:16:55.000Z"
+                  },
+                  {
+                    "id": "18102348809324153",
+                    "text": "Minivac",
+                    "owner": {
+                      "id": "7939259443",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "cescott72"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-23T01:28:07.000Z"
+                  },
+                  {
+                    "id": "18069570167424060",
+                    "text": "Mini vac",
+                    "owner": {
+                      "id": "223178045",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "eranwsz"
+                    },
+                    "like_count": 1,
+                    "created_at": "2026-07-21T05:37:36.000Z"
+                  },
+                  {
+                    "id": "17898816714520619",
+                    "text": "Mini vac",
+                    "owner": {
+                      "id": "4070206482",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "lucindamaloney"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-21T01:17:40.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "3935335230785189883",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DadHorHB_f7",
+                "url": "https://www.instagram.com/reel/DadHorHB_f7/",
+                "caption": "Small but simple strong 💪 vacuum cleaner for inside the car 🚗.! 진공 차 🚗청소기 ..!",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 8342,
+                "video_play_count": 24952,
+                "product_type": "clips",
+                "video_duration": 40.2,
+                "clips_music_attribution_info": {
+                  "artist_name": "mrrice1976",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "28167541409518218"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "56648153486",
+                  "username": "mrrice1976",
+                  "is_verified": false,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Mr rice",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 495803,
+                  "post_count": 1040
+                },
+                "taken_at": "2026-07-06T14:38:51.000Z",
+                "is_ad": false,
+                "like_count": 506,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 32,
+                "comments": [
+                  {
+                    "id": "18002021945777103",
+                    "text": "OK, but will it last more than 10 years? I’m following your advice. I’m not buying anything unless it will last more than 10 years.",
+                    "owner": {
+                      "id": "315117716",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "antifascistaunties"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-21T02:22:38.000Z"
+                  },
+                  {
+                    "id": "18107518877090783",
+                    "text": "Thank you.  Do you have an Amazon link?",
+                    "owner": {
+                      "id": "922725665",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "leicajude"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-17T21:37:43.000Z"
+                  },
+                  {
+                    "id": "17939665395068248",
+                    "text": "Mr. Rice is best salesman 😂 Thank you my Korean Dad. 💚",
+                    "owner": {
+                      "id": "867965472",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "kaylainspired"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-12T13:36:00.000Z"
+                  },
+                  {
+                    "id": "18218147107334802",
+                    "text": "🔥🔥🔥🔥",
+                    "owner": {
+                      "id": "739543070",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "insta_guy_12"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-11T19:39:22.000Z"
+                  },
+                  {
+                    "id": "18187880353389842",
+                    "text": "Is it good on dog hair?",
+                    "owner": {
+                      "id": "387597593",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "andrew_eisenhart1999"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-11T15:24:10.000Z"
+                  },
+                  {
+                    "id": "18570408187070986",
+                    "text": "Mr Rice….how long would say on average the charge would last?. Thanking you in advance for your answer.",
+                    "owner": {
+                      "id": "333102942",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "3candd"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-10T03:20:05.000Z"
+                  },
+                  {
+                    "id": "17993331963003896",
+                    "text": "Link",
+                    "owner": {
+                      "id": "61810035885",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "_stephaniann"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-09T08:52:25.000Z"
+                  },
+                  {
+                    "id": "18008704601745608",
+                    "text": "Link",
+                    "owner": {
+                      "id": "28641353654",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "antran4606"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-08T04:27:35.000Z"
+                  },
+                  {
+                    "id": "18103560742874842",
+                    "text": "Mr. Rice please share link",
+                    "owner": {
+                      "id": "56516777739",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "debbie.ir"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-07-07T20:15:50.000Z"
+                  },
+                  {
+                    "id": "18021634739881386",
+                    "text": "Mr. Rice. I enjoy all your videos! Keep up the great work 🙌",
+                    "owner": {
+                      "id": "63975855666",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "pamalicious3"
+                    },
+                    "like_count": 1,
+                    "created_at": "2026-07-07T20:13:18.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "3575049629702117139",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DGdILJgyVcT",
+                "url": "https://www.instagram.com/reel/DGdILJgyVcT/",
+                "caption": "Mini vacuum cleaner for cars🤯💁🏻‍♀️Comment for the link😌\n.\n.\n.\n.\n#amazonfinds #vacuumcleaner #minivacuumcleaner #car #caraccessories",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 373376,
+                "video_play_count": 818601,
+                "product_type": "clips",
+                "video_duration": 48.1,
+                "clips_music_attribution_info": {
+                  "artist_name": "YUNG DSA, Year Down",
+                  "song_name": "YEDA YUNG (Instrumental)",
+                  "uses_original_audio": false,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "1023883586229349"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "8062408352",
+                  "username": "righdeshwari",
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Aishwarya Singh Dhargotra",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 175844,
+                  "post_count": 3025
+                },
+                "taken_at": "2025-02-24T12:15:05.000Z",
+                "is_ad": false,
+                "like_count": 5084,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 3739,
+                "comments": [
+                  {
+                    "id": "18116296807598153",
+                    "text": "Link",
+                    "owner": {
+                      "id": "1676477323",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "rohit.tamuli"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-01-23T10:37:34.000Z"
+                  },
+                  {
+                    "id": "18331709656245869",
+                    "text": "Link",
+                    "owner": {
+                      "id": "3995427958",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "kkashh24"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-01-03T18:42:25.000Z"
+                  },
+                  {
+                    "id": "18096050980721973",
+                    "text": "Link",
+                    "owner": {
+                      "id": "58516813146",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "kavyasmita00"
+                    },
+                    "like_count": 0,
+                    "created_at": "2025-12-23T08:30:47.000Z"
+                  },
+                  {
+                    "id": "18368483029080987",
+                    "text": "Link",
+                    "owner": {
+                      "id": "37507449427",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "shweta22_11"
+                    },
+                    "like_count": 0,
+                    "created_at": "2025-12-09T06:33:47.000Z"
+                  },
+                  {
+                    "id": "18137582002399565",
+                    "text": "Link",
+                    "owner": {
+                      "id": "55850408568",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "amita_m1082"
+                    },
+                    "like_count": 0,
+                    "created_at": "2025-10-09T08:43:51.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "3698356120583564612",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DNTM0wERm1E",
+                "url": "https://www.instagram.com/reel/DNTM0wERm1E/",
+                "caption": "Meet the Autofy Storm 1 – 4-in-1 Wireless Vacuum & Air Blower \n\n 12,000 Pa powerful suction \n 25-minute wireless runtime \n Vacuum + blower in one gadget \n Backed by a 24-month warranty \n\nGrab yours now and give your ride the care it deserves.\n\nComment 'storm' and we will send you the link!\n\n@nishant_6125_ndn\n@amazonhomeindia\n\n#autofy #storm1 #wirelessvacuum #carcaremadeeasy #caraccessories #carvacuum #cordlessvacuum #autocare #carmaintenance #carlovers #driveclean #carcleaningkit",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 207,
+                "video_play_count": 651,
+                "product_type": "clips",
+                "video_duration": 64.933,
+                "clips_music_attribution_info": {
+                  "artist_name": "autofystore",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "2228035374317220"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "5634952670",
+                  "username": "autofystore",
+                  "is_verified": false,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Autofy Automotive India",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 26901,
+                  "post_count": 1557
+                },
+                "taken_at": "2025-08-13T15:23:21.000Z",
+                "is_ad": false,
+                "like_count": 12,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 0,
+                "comments": []
+              },
+              {
+                "id": "3696866549161255783",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DNN6Iokx-Nn",
+                "url": "https://www.instagram.com/reel/DNN6Iokx-Nn/",
+                "caption": "Keep your ride spotless with the Autofy Storm 1!\nPowerful suction, wireless convenience, and a blower mode, all in one compact gadget.\nPerfect for cars, bikes, and home cleaning too. \n\nComment 'storm' for the link!\n\n@rjha_vlogs_09\n@amazonhomeindia\n\n#storm1 #carvacuum #amazonfinds #caressentials #portablevacuum",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 313,
+                "video_play_count": 792,
+                "product_type": "clips",
+                "video_duration": 80.366,
+                "clips_music_attribution_info": {
+                  "artist_name": "autofystore",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "2197278570711089"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "5634952670",
+                  "username": "autofystore",
+                  "is_verified": false,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Autofy Automotive India",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 26901,
+                  "post_count": 1557
+                },
+                "taken_at": "2025-08-11T14:09:37.000Z",
+                "is_ad": false,
+                "like_count": 11,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 0,
+                "comments": []
+              },
+              {
+                "id": "3936099292483371501",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "Daf1XPBI0Ht",
+                "url": "https://www.instagram.com/reel/Daf1XPBI0Ht/",
+                "caption": "Keep your car spotless inside out — home & workshop too! 🧹🔥\nMakute Wet & Dry Vacuum Cleaner now available at Asad Autos for just Rs 25,500! Powerful suction, wet & dry cleaning in one machine — this is the cleaning upgrade you need!\n🧹 Wet & Dry — dono modes ek machine mein 🧹 Powerful suction — deep cleaning har jagah 🧹 Perfect for car interior, home & workshop 🧹 Large capacity tank 🧹 Durable build — long lasting performance 🧹 Easy to use & easy to empty 💰 Just Rs 25,500 only!\n🌐 www.asadautos.pk 📲 +92 321 111 7525 📍 Zenth Centre, Nawan Shehr Chowk, Multan 📍 Branch 2: Model Town (Coming Soon) 🕙 Daily 9AM — 9PM\n#AsadAutospk #MakuteVacuum #VacuumCleaner #WetAndDryVacuum #caraccessoriespakistan",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": false,
+                "accessibility_caption": null,
+                "video_view_count": 2330,
+                "video_play_count": 7309,
+                "product_type": "clips",
+                "video_duration": 96.756,
+                "clips_music_attribution_info": {
+                  "artist_name": "asadautos.co.pk",
+                  "song_name": "www.asadautos.pk QuikSlide",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "27374020655574351"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "37536544309",
+                  "username": "asadautos.co.pk",
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "AsadAutos.Pk",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 57977,
+                  "post_count": 4878
+                },
+                "taken_at": "2026-07-07T15:55:01.000Z",
+                "is_ad": false,
+                "like_count": 49,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 0,
+                "comments": []
+              },
+              {
+                "id": "3811035877104416467",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DTjhPBBE_bT",
+                "url": "https://www.instagram.com/reel/DTjhPBBE_bT/",
+                "caption": "We now have two sizes of our “AMAZING” Pro Utility. These cleaning caddy’s are made for real world cleaning. Practical, everything has it’s place, durable, waterproof, easy to clean and and easy to store. BUCKET NOT INCLUDED. \n\n#cleaningcaddy #cleanlikeapro #cleaning #lovetoclean #cleaners",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": false,
+                "accessibility_caption": null,
+                "video_view_count": 5486,
+                "video_play_count": 11421,
+                "product_type": "clips",
+                "video_duration": 98.8,
+                "clips_music_attribution_info": {
+                  "artist_name": "cleanlikeapro_",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "24729658563376838"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "21911548620",
+                  "username": "cleanlikeapro_",
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Kate & Jack | Founders Clean Like a Pro",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 176461,
+                  "post_count": 831
+                },
+                "taken_at": "2026-01-16T02:35:31.000Z",
+                "is_ad": false,
+                "like_count": 139,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 3,
+                "comments": [
+                  {
+                    "id": "18067087352389842",
+                    "text": "You dont ship to the USA 😭😭😭😭😭😭😭😭",
+                    "owner": {
+                      "id": "241146384",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "playbunny17"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-05-30T03:59:32.000Z"
+                  },
+                  {
+                    "id": "18079736804001115",
+                    "text": "The pro utility with the bigger bucket is actually perfect for car cleaning.",
+                    "owner": {
+                      "id": "224297488",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "lpro9206"
+                    },
+                    "like_count": 1,
+                    "created_at": "2026-01-20T13:09:35.000Z"
+                  },
+                  {
+                    "id": "18093077876506688",
+                    "text": "Okay you guys! There is go again having, just having to purchase a mini pro... the way it was described etc was perfect. Well done guys for being so authentic 🙌 👏",
+                    "owner": {
+                      "id": "4074566505",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "nigelwneat"
+                    },
+                    "like_count": 1,
+                    "created_at": "2026-01-16T04:31:28.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "3786678026848482547",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DSM-5pNFLTz",
+                "url": "https://www.instagram.com/reel/DSM-5pNFLTz/",
+                "caption": "Ever wondered which vacuums I actually use at home? 🧹\nWith so many tested over the years, I could pick any model—so let’s go behind the scenes and reveal my real, everyday choices. 👀\n#VacuumWars #NotSponsored",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 1188,
+                "video_play_count": 2480,
+                "product_type": "clips",
+                "video_duration": 133.041,
+                "clips_music_attribution_info": {
+                  "artist_name": "vacuumwars",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "25282441994753286"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "7930557308",
+                  "username": "vacuumwars",
+                  "is_verified": false,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Vacuum Wars",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 6417,
+                  "post_count": 1413
+                },
+                "taken_at": "2025-12-13T12:01:09.000Z",
+                "is_ad": false,
+                "like_count": 52,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 3,
+                "comments": [
+                  {
+                    "id": "18155331322412559",
+                    "text": "Has to be the cleanest house around.",
+                    "owner": {
+                      "id": "398483601",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "j0028746"
+                    },
+                    "like_count": 1,
+                    "created_at": "2025-12-15T13:54:51.000Z"
+                  },
+                  {
+                    "id": "18128494681510142",
+                    "text": "Are we still here in📎 2025?",
+                    "owner": {
+                      "id": "7347726137",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "performancereviews"
+                    },
+                    "like_count": 0,
+                    "created_at": "2025-12-13T15:53:52.000Z"
+                  },
+                  {
+                    "id": "17957579727008016",
+                    "text": "This is so interesting. With all the extremely capable robot vacuums you own, you use the Roomba? I'd think you'd be using a vacuum with better obstacle avoidance and more robust feature",
+                    "owner": {
+                      "id": "8471519701",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "my.smart.home.reviews"
+                    },
+                    "like_count": 0,
+                    "created_at": "2025-12-13T14:25:37.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "3801700740285853197",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DTCWq5XE-4N",
+                "url": "https://www.instagram.com/reel/DTCWq5XE-4N/",
+                "caption": "Something I use quite often to store food and ingredients. Worth the investment.\n\n#temu #vacuumseal #kitchen #gadget",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": true,
+                "accessibility_caption": null,
+                "video_view_count": 951,
+                "video_play_count": 2586,
+                "product_type": "clips",
+                "video_duration": 82.64,
+                "clips_music_attribution_info": {
+                  "artist_name": "notachef.zh",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "34069389942659872"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "61940824823",
+                  "username": "notachef.zh",
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Not a Chef",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 5344,
+                  "post_count": 225
+                },
+                "taken_at": "2026-01-03T05:28:46.000Z",
+                "is_ad": false,
+                "like_count": 74,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 0,
+                "comments": []
+              },
+              {
+                "id": "3956561950506566186",
+                "__typename": "XDTGraphVideo",
+                "shortcode": "DboiCGXxUIq",
+                "url": "https://www.instagram.com/reel/DboiCGXxUIq/",
+                "caption": "10 amazon deals you don’t want to miss out on!! These items are going to go quick! Comment SHOP to get these links sent directly to you #amazon #amazondeals #amazonpromocodes #amazonprime #amazonMusthaves",
+                "thumbnail_src": "<REDACTED_SIGNED_CDN_URL>",
+                "display_url": "<REDACTED_SIGNED_CDN_URL>",
+                "video_url": "<REDACTED_SIGNED_CDN_URL>",
+                "has_audio": false,
+                "accessibility_caption": null,
+                "video_view_count": 3065,
+                "video_play_count": 8224,
+                "product_type": "clips",
+                "video_duration": 53.915,
+                "clips_music_attribution_info": {
+                  "artist_name": "courtneys.deals",
+                  "song_name": "Original audio",
+                  "uses_original_audio": true,
+                  "should_mute_audio": false,
+                  "should_mute_audio_reason": "",
+                  "audio_id": "27363922289957596"
+                },
+                "is_video": true,
+                "owner": {
+                  "id": "51771098724",
+                  "username": "courtneys.deals",
+                  "is_verified": true,
+                  "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                  "full_name": "Courtney Rance | Amazon Associate",
+                  "is_private": false,
+                  "is_unpublished": false,
+                  "follower_count": 166989,
+                  "post_count": 2059
+                },
+                "taken_at": "2026-08-04T21:30:00.000Z",
+                "is_ad": false,
+                "like_count": 63,
+                "is_affiliate": false,
+                "is_paid_partnership": false,
+                "location": null,
+                "comment_count": 13,
+                "comments": [
+                  {
+                    "id": "18221725333329892",
+                    "text": "Annual year planners for 2027",
+                    "owner": {
+                      "id": "7084322",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "linn_fawn"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-05T17:09:16.000Z"
+                  },
+                  {
+                    "id": "18482639215097097",
+                    "text": "Hello any coupon deals for magnetic portable selfie stand please",
+                    "owner": {
+                      "id": "7084322",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "linn_fawn"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-05T17:08:48.000Z"
+                  },
+                  {
+                    "id": "17895774222591916",
+                    "text": "YADIFEN Womens Sports Bras 3/4/6 Pack Wireless Seamless Yoga Sleep Bra | Removable Pads,Light Support,Soft Seamless Stretch，Smooth Under Clothes,Breathable Everyday Support,OEKO-TEX Certified can you please get code for this",
+                    "owner": {
+                      "id": "50380335495",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "muneeraaleem"
+                    },
+                    "like_count": 1,
+                    "created_at": "2026-08-05T03:55:56.000Z"
+                  },
+                  {
+                    "id": "17892137070396341",
+                    "text": "Shop",
+                    "owner": {
+                      "id": "6966115658",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "cardiaccarol"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-05T02:23:00.000Z"
+                  },
+                  {
+                    "id": "17930037513372721",
+                    "text": "Shop",
+                    "owner": {
+                      "id": "5608219116",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "megs_suzanne"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-05T01:11:30.000Z"
+                  },
+                  {
+                    "id": "18080193056308251",
+                    "text": "Shop",
+                    "owner": {
+                      "id": "33444009",
+                      "is_verified": false,
+                      "profile_pic_url": "<REDACTED_SIGNED_CDN_URL>",
+                      "username": "xenamissy"
+                    },
+                    "like_count": 0,
+                    "created_at": "2026-08-05T00:15:35.000Z"
+                  }
+                ]
+              }
+            ],
+            "next_page": 2
+          },
+          "url": "https://api.scrapecreators.com/v2/instagram/reels/search?query=car%2520vacuum",
+          "responseTime": 4752,
+          "duration": 4752,
+          "size": 61809
+        },
+        "error": null,
+        "status": "pass",
+        "assertionResults": [],
+        "testResults": [],
+        "preRequestTestResults": [],
+        "postResponseTestResults": [],
+        "shouldStopRunnerExecution": false,
+        "runDuration": 4.793989792,
+        "name": "IG-12 Search Reels",
+        "suitename": "/Volumes/projects/andy/0810/scrape-creators-provider-lab/bruno/Instagram/IG-12 Search Reels",
+        "path": "Instagram/IG-12 Search Reels.yml",
+        "iterationIndex": 0
+      }
+    ],
+    "summary": {
+      "totalRequests": 1,
+      "passedRequests": 1,
+      "failedRequests": 0,
+      "errorRequests": 0,
+      "skippedRequests": 0,
+      "skippedByBail": 0,
+      "totalAssertions": 0,
+      "passedAssertions": 0,
+      "failedAssertions": 0,
+      "totalTests": 0,
+      "passedTests": 0,
+      "failedTests": 0,
+      "totalPreRequestTests": 0,
+      "passedPreRequestTests": 0,
+      "failedPreRequestTests": 0,
+      "totalPostResponseTests": 0,
+      "passedPostResponseTests": 0,
+      "failedPostResponseTests": 0
+    }
+  }
+]

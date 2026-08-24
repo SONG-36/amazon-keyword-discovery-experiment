@@ -1,0 +1,75 @@
+# TT-10 Sanitization Report
+
+- Endpoint ID: TT-10
+- Source evidence path: `research/runtime/results/TT-10/attempt-001/bru-run.json`
+- Target evidence file: `bru-run.json`
+- Number of replacements: 60
+- Replacement placeholder: `<REDACTED_SIGNED_MEDIA_URL>`
+- Reason: signed/tokenized TikTok media URL; full URL values replaced in target copy only.
+- Source evidence modified: NO
+- Changed non-URL field count: 0
+
+## Replaced JSON Paths
+
+- `$[0].results[0].response.data.comments[0].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[0].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[0].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[1].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[1].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[1].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[2].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[2].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[2].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[3].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[3].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[3].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[4].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[4].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[4].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[5].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[5].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[5].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[6].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[6].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[6].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[7].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[7].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[7].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[8].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[8].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[8].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[9].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[9].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[9].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[10].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[10].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[10].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[11].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[11].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[11].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[12].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[12].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[12].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[13].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[13].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[13].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[14].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[14].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[14].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[15].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[15].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[15].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[16].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[16].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[16].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[17].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[17].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[17].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[18].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[18].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[18].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[19].user.avatar_thumb.url_list[0]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[19].user.avatar_thumb.url_list[1]` → `<REDACTED_SIGNED_MEDIA_URL>`
+- `$[0].results[0].response.data.comments[19].user.avatar_thumb.url_list[2]` → `<REDACTED_SIGNED_MEDIA_URL>`
+
+No original URL, query string, signature, or token value is recorded in this report.

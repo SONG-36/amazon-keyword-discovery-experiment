@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "IG-06",
+  "request_file": "bruno/Instagram/IG-06 Post-Reel Info.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 1834,
+  "response_size_bytes": 56535,
+  "credits_charged": 1,
+  "credits_remaining": 23910,
+  "error": null,
+  "response_saved": true
+}

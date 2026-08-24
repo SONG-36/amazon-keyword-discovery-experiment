@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "IG-15",
+  "request_file": "bruno/Instagram/IG-15 Comments.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 3607,
+  "response_size_bytes": 11929,
+  "credits_charged": 1,
+  "credits_remaining": 23908,
+  "error": null,
+  "response_saved": true
+}

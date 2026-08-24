@@ -1,0 +1,34 @@
+info:
+  name: TT-06 Video Info
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: "{{base_url}}/v2/tiktok/video?url=https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086&region=US&trim=false"
+  params:
+    - name: url
+      value: "https://www.tiktok.com/@itutn_vacuum/video/7662107246326861086"
+      type: query
+    - name: get_transcript
+      value:
+      type: query
+    - name: region
+      value: "US"
+      type: query
+    - name: trim
+      value: "false"
+      type: query
+    - name: download_media
+      value:
+      type: query
+    - name: cache_max_age
+      value:
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,12 @@
+{
+  "endpoint_id": "YT-11",
+  "request_file": "bruno/YouTube/YT-11 Comments.yml",
+  "runtime_status": "SUCCESS",
+  "http_status": 200,
+  "response_time_ms": 4756,
+  "response_size_bytes": 16790,
+  "credits_charged": 1,
+  "credits_remaining": 23900,
+  "error": null,
+  "response_saved": true
+}
