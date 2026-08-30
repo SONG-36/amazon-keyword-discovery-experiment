@@ -1,26 +1,19 @@
 # Amazon Keyword Discovery Experiment
 
-Experimental repository for validating Amazon keyword and market concept discovery.
+Internal market research project for turning multi-source market evidence into traceable, operator-reviewable Market Concepts.
 
-## Current Phase
+## Documentation
 
-Experiment / Business Validation
+Start with `docs/00_PROJECT_CURRENT_STATE.md`.
 
-## Authoritative Documents
+Then read as needed:
 
-- `docs/00_PROJECT_BASELINE.md`
-- `docs/01_SERPAPI_AMAZON_API_ASSETS.md`
-- `docs/02_EXPERIMENT_PLAN.md`
+- `docs/01_BUSINESS_AND_PRODUCT_BASELINE.md` — business and product authority
+- `docs/02_ACQUISITION_AND_DATA_BASELINE.md` — acquisition and data authority
+- `docs/03_PROCESSING_AND_ENGINEERING_BASELINE.md` — processing and runtime authority
+- `docs/04_THEORY_AND_ENGINEERING_GUIDE.md` — teaching/reference guide, not project authority
 
-## Current Strategy
-
-Broad First.
-
-Selective Deep Review is conditional and has not been authorized.
-
-## Current Step
-
-Step 1 — Project Skeleton
+Supporting documentation is organized under `docs/evidence/`, `docs/validation/`, and `docs/archive/`.
 
 ## Development
 

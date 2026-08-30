@@ -4,7 +4,7 @@
 
 **Status:** `FACTUAL PRODUCT-SEEDED P0 RAW RESPONSE ANALYSIS / HUMAN P1 DECISION SUPPORT`
 
-> **Chronology note:** This report records the P0 analysis state before P1 human selection. Human selection was subsequently frozen in `docs/10_STEAM_CLEANER_P1_SELECTION_AND_EXECUTION_PLAN.md`, and P1A was later executed according to that staged plan. References in this document to `AWAITING HUMAN SELECTION` are preserved as historical decision-state facts.
+> **Chronology note:** This report records the P0 analysis state before P1 human selection. Human selection was subsequently frozen in `docs/validation/steam_cleaner/10_STEAM_CLEANER_P1_SELECTION_AND_EXECUTION_PLAN.md`, and P1A was later executed according to that staged plan. References in this document to `AWAITING HUMAN SELECTION` are preserved as historical decision-state facts.
 
 ## 1. Scope and Evidence Boundary
 

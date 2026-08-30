@@ -5,7 +5,7 @@
 **Execution status:** NOT AUTHORIZED  
 **Planned initial requests:** 4
 
-> **Chronology note:** This document is the pre-execution P0 sampling plan. P0 execution was later authorized and completed, and the resulting four product-seeded Raw responses were analyzed in `docs/09_SOCIAL_P0_RAW_RESPONSE_ANALYSIS.md`. Therefore the execution status recorded below is historical and should not be read as the current project state.
+> **Chronology note:** This document is the pre-execution P0 sampling plan. P0 execution was later authorized and completed, and the resulting four product-seeded Raw responses were analyzed in `docs/evidence/social/09_SOCIAL_P0_RAW_RESPONSE_ANALYSIS.md`. Therefore the execution status recorded below is historical and should not be read as the current project state.
 
 This document freezes a controlled first-pass Social sampling plan. It does not authorize API execution and does not create Raw data.
 
@@ -30,7 +30,7 @@ The plan freezes:
 
 The plan is based only on current target-side evidence:
 
-- `docs/06_SOCIAL_PLATFORM_RUNTIME_EVIDENCE_REAUDIT.md`
+- `docs/evidence/social/06_SOCIAL_PLATFORM_RUNTIME_EVIDENCE_REAUDIT.md`
 - `reference/scrape_creators_0810/docs/01_97_API_资产总表.md`
 - `reference/scrape_creators_0810/docs/05_97 API L0 Candidate Classification.md`
 - `reference/scrape_creators_0810/runtime/TT-15/`
@@ -370,7 +370,7 @@ Deferred trend/exploratory endpoints:
 - IG-14 Trending Reels
 - YT-14 Trending Shorts
 
-Their current trend/rank/window semantics are insufficient for the minimum product-seeded flow documented in `docs/06_SOCIAL_PLATFORM_RUNTIME_EVIDENCE_REAUDIT.md`.
+Their current trend/rank/window semantics are insufficient for the minimum product-seeded flow documented in `docs/evidence/social/06_SOCIAL_PLATFORM_RUNTIME_EVIDENCE_REAUDIT.md`.
 
 Also deferred:
 

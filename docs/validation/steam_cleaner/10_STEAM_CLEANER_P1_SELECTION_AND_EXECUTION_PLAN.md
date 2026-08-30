@@ -16,9 +16,9 @@ No API request or P1 Raw acquisition is performed by this document.
 
 Selection and current gaps come from:
 
-- `docs/09_SOCIAL_P0_RAW_RESPONSE_ANALYSIS.md`
-- `docs/06_SOCIAL_PLATFORM_RUNTIME_EVIDENCE_REAUDIT.md`
-- `docs/07_STEAM_CLEANER_SOCIAL_SAMPLING_PLAN.md`
+- `docs/evidence/social/09_SOCIAL_P0_RAW_RESPONSE_ANALYSIS.md`
+- `docs/evidence/social/06_SOCIAL_PLATFORM_RUNTIME_EVIDENCE_REAUDIT.md`
+- `docs/validation/steam_cleaner/07_STEAM_CLEANER_SOCIAL_SAMPLING_PLAN.md`
 
 Request contracts are resolved only from the migrated evidence under these current-project paths:
 
