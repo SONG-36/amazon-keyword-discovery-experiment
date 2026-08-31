@@ -2,10 +2,10 @@
 
 > **Role:** Living Execution Plan / Living Execution Ledger
 > **Authority:** Execution route, current step, progress, results, deviations, and next action only
-> **Status:** ACTIVE — Current NEXT: Phase 1 design/implementation entry — Research Run + Raw Asset Foundation
+> **Status:** ACTIVE — Phase 1A DONE；Current NEXT requires explicit authorization for Phase 1B
 > **Last updated:** 2026-08-31
 > **Documentation Re-baseline checkpoint:** `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`
-> **Current code checkpoint:** `fa72c96`
+> **Current code checkpoint:** Phase 1A foundation — this execution update
 
 ## 1. Purpose / Authority Boundary
 
@@ -129,7 +129,7 @@ Phase 0 是已完成的重新基线与代码现实起点；Phase 1–4 是四个
 | Phase | Scope | Status | Exit / Primary Validation |
 | --- | --- | --- | --- |
 | Phase 0 | Re-baseline & Code Reality | **DONE** | Authority 重新基线完成；真实代码起点、Raw Reader 和第一个 Source Adapter 已核验 |
-| Phase 1 | Data Acquisition & Raw Asset Foundation | **NEXT** | Product Seed + Market 可创建 Run；至少一个真实 Broad capability 的 live response 可持久化为 Run-owned、不可覆盖、可定位、可重读的 Raw snapshot；failure 与 empty 可区分 |
+| Phase 1 | Data Acquisition & Raw Asset Foundation | **CURRENT — PHASE 1A DONE / PHASE 1B NEXT** | Product Seed + Market 可创建 Run；至少一个真实 Broad capability 的 live response 可持久化为 Run-owned、不可覆盖、可定位、可重读的 Raw snapshot；failure 与 empty 可区分 |
 | Phase 2 | Multi-source Evidence Engineering | **PLANNED / SEED MODULE DONE** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
 | Phase 3 | Evidence → Business Knowledge | **PLANNED** | Common Evidence 经 Eligibility 到 Concept Table / Human Review 的共享链路可执行、可追溯、可验证 |
 | Phase 4 | Productization | **PLANNED** | 已验证的 Acquisition + Processing + Concept pipeline 包装为 Internal Operator Web App，并支持历史重开 |
@@ -150,7 +150,7 @@ Phase 0 证明了 Raw Reader 与 capability-specific Source Adapter 的职责边
 
 ### 5.2 Phase 1 — Data Acquisition & Raw Asset Foundation
 
-**Status: NEXT**
+**Status: CURRENT — PHASE 1A DONE / PHASE 1B NEXT**
 
 目标是建立可重复的数据入口：
 
@@ -234,16 +234,18 @@ Web 技术栈尚未冻结。FastAPI、HTMX、SQLite 等仍只是 candidate，不
 
 - Deterministic Raw Reader 已实现并提交。
 - Amazon Autocomplete Source Adapter 已实现并提交。
+- Phase 1A Research Run / Acquisition Unit / immutable Raw Snapshot provisional filesystem foundation 已实现并验证。
 - Common Evidence 尚未实现。
-- Research Run / Raw asset persistence 尚未实现。
 - Live API acquisition 尚未接入正式 runtime。
-- 当前 `src/` 中已实现的 ingestion 边界仅包括 Raw Reader 与 Amazon Autocomplete Adapter；其他 Broad adapters 不得虚构为已实现。
+- 当前 `src/` 中已实现的 ingestion 边界包括 Raw Reader、Amazon Autocomplete Adapter 与 Phase 1A filesystem foundation；其他 Broad adapters 和 live acquisition 不得虚构为已实现。
 
 ### Current Position
 
 ```text
 Phase 0                         DONE
-Phase 1 Run + Raw Foundation   NEXT
+Phase 1A Run + Raw Foundation  DONE
+Phase 1B Live Broad capability NEXT — AWAITING EXPLICIT AUTHORIZATION
+Phase 1C Runtime hardening     PLANNED
 Phase 2 Amazon seed module     DONE
 Phase 2 remaining coverage     PLANNED
 Phase 3 Evidence → Concept     PLANNED
@@ -252,17 +254,17 @@ Phase 4 Productization         PLANNED
 
 ### Current NEXT
 
-> **Phase 1 design/implementation entry — Research Run + Raw Asset Foundation**
+> **Phase 1B — One Real Live Broad Capability Integration；awaiting explicit authorization**
 
 Amazon Autocomplete Reader / Adapter 作为 Phase 2 已实现的 seed module 保留，后续在 Phase 2 多源 adapter coverage 中继续扩展和交叉验证；不再单独沿 Amazon 做到 Concept。
 
-当前没有必须先 commit Amazon Adapter 的 blocker：该 Adapter 已在 `fa72c96` 提交。本轮不执行任何 commit。
+Phase 1A 已完成；不得自动开始 Phase 1B。Amazon Autocomplete Reader / Adapter 继续作为 Phase 1B 的已验证 downstream boundary。
 
 ## 7. Phase 1 — Data Acquisition & Raw Asset Foundation
 
 ### Status
 
-**NEXT — DESIGN / IMPLEMENTATION ENTRY**
+**CURRENT — PHASE 1A DONE / PHASE 1B NEXT**
 
 ### Goal
 
@@ -342,6 +344,44 @@ Phase 1 内部采用轻量施工顺序，不升级为新的 architecture authori
 
 Phase 1 开始后，应在本文补充：采用的最小 physical strategy、实际产物、测试结果、暴露的语义问题、偏差、未冻结项和 Phase 2 handoff；不得只把状态改成 DONE。
 
+### Phase 1A Execution Result
+
+**Status: DONE — 2026-08-31**
+
+**Files / executable contracts**
+
+- `src/amazon_keyword_discovery/ingestion/research_run_store.py`：Research Run、Acquisition Unit、Raw Snapshot 与最小 filesystem store；
+- `tests/test_research_run_store.py`：ownership、secret sanitization、immutability、multiple snapshots、reopen/lookup application flow；
+- `.gitignore`：`data/runs/` runtime root 不进入 Git。
+
+**PROVISIONAL FILESYSTEM IMPLEMENTATION**
+
+当前 physical strategy 为 `<runtime_root>/<run_id>/run.json`，Acquisition Unit 与 Raw Snapshot 位于该 Run 的 `acquisitions/` 子树。Metadata 使用 JSON；Raw body 以 `response.body` 原始 bytes exclusive-create 保存。该布局仅用于 Phase 1 evidence，不是 final production storage architecture。
+
+**Validation**
+
+- targeted pytest：6 passed；full pytest：27 passed；Ruff：PASS；
+- Golden Raw smoke：5,849 bytes 保存前后完全一致，SHA-256 均为 `cf891ed583769242c71f6ddb5097f7e767230b5618144acd2dce920eef02f9f6`；
+- 新 Store instance 可 load Run / Acquisition Unit / Snapshot 并定位 Raw；已有 Reader + Amazon Adapter 可从保存的 snapshot 重读 10 个 occurrences；
+- request context 中已知 secret keys 被递归移除，测试 metadata 不含 secret sentinel。
+
+**Raw Integrity / Cleaning Check**
+
+- Raw modified: NO；Reserialized: NO；Normalized: NO；Cleaned: NO；Fields dropped: NO；
+- Store 当前接收 `bytes`，不理解 provider 或 JSON schema；Golden Raw 未修改，runtime smoke 使用自动清理的临时目录。
+
+**Findings / Deviations**
+
+- Findings：filesystem-visible bytes store 足以验证 Phase 1A 资产语义；无 `docs/00–03` baseline conflict；
+- Deviations：NONE。
+
+**Open items / Next**
+
+- Live API integration、真实 HTTP status/response metadata、provider-specific request construction 属于 Phase 1B；
+- SUCCESS / EMPTY / FAILED / PARTIAL hardening、list/reopen breadth、failure isolation 与 retry decision 属于 Phase 1C；
+- final filesystem layout、DB、orchestration、provider router、background job 与 Web 继续 OPEN；
+- Next：等待用户明确授权 **Phase 1B — One Real Live Broad Capability Integration**。
+
 ## 8. Phase 2 Capability Coverage
 
 `Current Status` 表示 `docs/02` 中 acquisition capability 的当前验证状态；`Adapter Status` 表示当前 production code reality。两者不能互相替代：API capability 已 VERIFIED，不代表 Adapter 已实现。
@@ -394,6 +434,7 @@ Golden Raw 不是正式工具的固定输入，不是完整市场或 schema 永�
 | 2026-08-31 | Phase 0 / Phase 2 seed | Amazon Autocomplete Source Adapter implemented | Commit `fa72c96`；本轮复验：16 targeted pytest PASS、21 full pytest PASS、Ruff PASS；Golden Raw 解析对象为 10 suggestion occurrences | Source Adapter boundary 已验证；Common Evidence mapping 仍未实现 | Preserve as Phase 2 seed module |
 | 2026-08-31 | Roadmap | Execution route changed | 从 “Amazon walking skeleton first” 调整为 “Data foundation → Multi-source Evidence → Evidence → Concept → Productization” | 主要 Broad API/capability 已基本确认；工程目标是可重复、多源、可换 Product Seed/Market 的研究系统，不是单源教学 Demo | Enter Phase 1 |
 | 2026-08-31 | Phase 1 | Phase 1 execution entry established | Current NEXT 已改为 Research Run + Raw Asset Foundation；尚未实现 | Research Run persistence 和 Live acquisition 均保持 NOT IMPLEMENTED | Design and implement Phase 1 foundation |
+| 2026-08-31 | Phase 1A | Research Run + Raw Snapshot Foundation implemented | Provisional filesystem store；6 targeted / 27 full tests PASS；Golden Raw bytes/hash preserved；reopen + Adapter reprocessing verified | NONE；final storage architecture remains OPEN | STOP；await explicit Phase 1B authorization |
 
 ## 11. Deviation / Roadmap Change Record
 
@@ -466,8 +507,8 @@ NEXT / CURRENT / DONE / PARTIAL / BLOCKED
 
 ## 14. Current Next Action
 
-> **Phase 1 design/implementation entry — Research Run + Raw Asset Foundation**
+> **Phase 1B — One Real Live Broad Capability Integration；awaiting explicit authorization**
 
-下一执行入口应先形成最小、可验证的 Research Run 资产根与 Raw snapshot persistence contract，随后在 Phase 1 内接入至少一个真实 Broad capability，并加固 acquisition status、failure isolation、lookup 与 reopen；再进入剩余 V0.1 Broad adapters 和 Common Evidence coverage。
+Phase 1A 已完成并停止。只有用户明确说“继续 Phase 1B”后，才接入第一个真实 Broad capability；不得自动执行 live API。
 
-本次文档整理不授权实现 Phase 1、不调用 API、不修改 Raw、不新增代码，也不 commit / push。
+Phase 1B / Phase 1C 当前未授权；Common Evidence、Semantic、Concept、Web、DB 均未进入实现。

@@ -13,6 +13,7 @@ __pycache__/
 data/raw/**
 data/interim/*
 data/outputs/*
+data/runs/
 
 # Keep directory structure while ignoring downloaded data payloads
 !data/raw/
