@@ -100,6 +100,12 @@ def test_acquisition_persists_original_response_and_sanitized_context(
 
     assert raw_path.read_bytes() == body
     assert result.http_status_code == 200
+    assert result.status == "SUCCESS"
+    assert result.occurrence_count == 1
+    assert acquisition.status == "SUCCESS"
+    assert acquisition.http_status_code == 200
+    assert acquisition.record_count == 1
+    assert acquisition.completed_at
     assert acquisition.request_context == {
         "endpoint": "https://serpapi.com/search.json",
         "engine": "amazon_autocomplete",
@@ -139,6 +145,12 @@ def test_acquisition_propagates_provider_error_without_creating_snapshot(
     )
     assert len(acquisition_directories) == 1
     assert list((acquisition_directories[0] / "snapshots").iterdir()) == []
+    failed = store.list_acquisition_units(run.run_id)[0]
+    assert failed.status == "FAILED"
+    assert failed.record_count is None
+    assert failed.failure_context == {
+        "error_type": "AmazonAutocompleteRequestError"
+    }
 
 
 def test_http_error_does_not_expose_credential(monkeypatch: pytest.MonkeyPatch) -> None:

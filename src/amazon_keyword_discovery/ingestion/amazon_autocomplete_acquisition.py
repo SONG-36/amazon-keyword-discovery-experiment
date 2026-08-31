@@ -6,6 +6,10 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+from amazon_keyword_discovery.ingestion.amazon_autocomplete_adapter import (
+    adapt_amazon_autocomplete,
+)
+from amazon_keyword_discovery.ingestion.raw_json_reader import read_json
 from amazon_keyword_discovery.ingestion.research_run_store import (
     FilesystemResearchRunStore,
 )
@@ -41,10 +45,16 @@ class AmazonAutocompleteAcquisitionResult:
     http_status_code: int
     content_size_bytes: int
     content_sha256: str
+    status: str
+    occurrence_count: int
 
 
 class AmazonAutocompleteRequestError(RuntimeError):
     """Report a provider transport failure without exposing credential-bearing URLs."""
+
+    def __init__(self, message: str, *, status_code: int | None = None) -> None:
+        super().__init__(message)
+        self.status_code = status_code
 
 
 AmazonAutocompleteFetcher = Callable[
@@ -99,7 +109,8 @@ def fetch_amazon_autocomplete(
             )
     except HTTPError as error:
         raise AmazonAutocompleteRequestError(
-            f"Amazon Autocomplete provider returned HTTP {error.code}"
+            f"Amazon Autocomplete provider returned HTTP {error.code}",
+            status_code=error.code,
         ) from None
     except (URLError, TimeoutError):
         raise AmazonAutocompleteRequestError(
@@ -135,12 +146,50 @@ def acquire_amazon_autocomplete(
         },
     )
 
-    response = fetcher(request, api_key, timeout_seconds)
-    snapshot = store.save_raw_snapshot(
-        run_id=run.run_id,
-        acquisition_unit_id=acquisition.acquisition_unit_id,
-        body=response.body,
-    )
+    try:
+        response = fetcher(request, api_key, timeout_seconds)
+        if not 200 <= response.status_code < 300:
+            raise AmazonAutocompleteRequestError(
+                f"Amazon Autocomplete provider returned HTTP {response.status_code}",
+                status_code=response.status_code,
+            )
+        snapshot = store.save_raw_snapshot(
+            run_id=run.run_id,
+            acquisition_unit_id=acquisition.acquisition_unit_id,
+            body=response.body,
+        )
+        raw_path = store.locate_raw_snapshot(snapshot.raw_reference)
+        occurrences = adapt_amazon_autocomplete(
+            read_json(raw_path),
+            raw_reference=snapshot.raw_reference,
+        )
+        outcome_status = "EMPTY" if not occurrences else "SUCCESS"
+        store.record_acquisition_outcome(
+            run_id=run.run_id,
+            acquisition_unit_id=acquisition.acquisition_unit_id,
+            status=outcome_status,
+            http_status_code=response.status_code,
+            record_count=len(occurrences),
+        )
+    except Exception as error:
+        current = store.load_acquisition_unit(
+            run.run_id,
+            acquisition.acquisition_unit_id,
+        )
+        if current.status == "CREATED":
+            store.record_acquisition_outcome(
+                run_id=run.run_id,
+                acquisition_unit_id=acquisition.acquisition_unit_id,
+                status="FAILED",
+                http_status_code=(
+                    error.status_code
+                    if isinstance(error, AmazonAutocompleteRequestError)
+                    else None
+                ),
+                failure_context={"error_type": type(error).__name__},
+            )
+        raise
+
     return AmazonAutocompleteAcquisitionResult(
         run_id=run.run_id,
         acquisition_unit_id=acquisition.acquisition_unit_id,
@@ -149,4 +198,6 @@ def acquire_amazon_autocomplete(
         http_status_code=response.status_code,
         content_size_bytes=snapshot.content_size_bytes,
         content_sha256=snapshot.content_sha256,
+        status=outcome_status,
+        occurrence_count=len(occurrences),
     )
