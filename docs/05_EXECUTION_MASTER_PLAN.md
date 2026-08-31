@@ -1,38 +1,30 @@
 # Execution Master Plan
 
-> **Role:** Living Execution Plan / 执行总账
-> **Authority:** Execution planning and execution record only
-> **Status:** ACTIVE — Current execution step: P2 / Q6.4-B
+> **Role:** Living Execution Plan / Living Execution Ledger
+> **Authority:** Execution route, current step, progress, results, deviations, and next action only
+> **Status:** ACTIVE — Current NEXT: Phase 1 design/implementation entry — Research Run + Raw Asset Foundation
 > **Last updated:** 2026-08-31
-> **Checkpoint:** `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`
+> **Documentation Re-baseline checkpoint:** `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`
+> **Current code checkpoint:** `fa72c96`
 
 ## 1. Purpose / Authority Boundary
 
-本文是项目的 Living Execution Plan，统一记录重新整理后的开发方式、实施路线、当前执行步骤、进度、验证结果、偏差、学习与下一步。后续每完成或调整一个步骤，都应持续更新本文，使“计划、执行事实和下一动作”保持在同一份执行总账中。
+本文是项目的 Execution Master Plan / Living Execution Ledger。它只负责记录执行路线、当前步骤、进度、实际结果、偏差、路线变更和下一步，使计划与代码现实保持同步。
 
-本文只负责：
+本文不重新定义 Business、Product、Acquisition、Data、Processing 或 Runtime baseline，也不能因为施工方便而替代尚未冻结的架构决策。若本文与 `docs/00–03` 冲突，以 `docs/00–03` 为准。
 
-- roadmap；
-- current execution step；
-- progress；
-- validation result；
-- deviation；
-- next action。
-
-本文不是新的 Business / Product / System / Processing authority，不重新定义 `docs/01–03` 的基线，也不以施工便利替代尚未冻结的架构决策。若本文与 `docs/00–03` 发生冲突，以 `docs/00–03` 为准。
-
-| 文档 | 回答的问题 | 当前角色 |
+| 文档 | 回答的问题 | Authority / Role |
 | --- | --- | --- |
-| `docs/00_PROJECT_CURRENT_STATE.md` | Where are we? / 项目当前处于什么状态 | Current state authority / 项目状态入口 |
-| `docs/01_BUSINESS_AND_PRODUCT_BASELINE.md` | What product? / 为什么做、产品要交付什么 | Business and Product authority |
-| `docs/02_ACQUISITION_AND_DATA_BASELINE.md` | What data and how acquired? / 获取什么、能力与数据边界是什么 | Acquisition and Data authority |
-| `docs/03_PROCESSING_AND_ENGINEERING_BASELINE.md` | How should processing/runtime behave? / 处理职责和运行语义是什么 | Processing and Engineering authority |
-| `docs/04_THEORY_AND_ENGINEERING_GUIDE.md` | Why are these boundaries useful? / 理论和工程概念如何理解 | Teaching / Reference Guide；不拥有当前基线 authority |
-| `docs/05_EXECUTION_MASTER_PLAN.md` | What do we do next, what happened, and what changed? | Execution plan and execution record |
+| `docs/00_PROJECT_CURRENT_STATE.md` | Where are we? / 当前在哪里 | Current state authority / 项目状态入口 |
+| `docs/01_BUSINESS_AND_PRODUCT_BASELINE.md` | What product? / 做什么产品 | Business and Product authority |
+| `docs/02_ACQUISITION_AND_DATA_BASELINE.md` | What data / acquisition capability? / 获取什么数据、具备什么采集能力 | Acquisition and Data authority |
+| `docs/03_PROCESSING_AND_ENGINEERING_BASELINE.md` | How should processing/runtime behave? / 处理职责与运行语义 | Processing and Engineering authority |
+| `docs/04_THEORY_AND_ENGINEERING_GUIDE.md` | Why / how to understand? / 理论与工程认知 | Theory / teaching guide，不拥有当前 baseline authority |
+| `docs/05_EXECUTION_MASTER_PLAN.md` | What next, what happened, what changed? / 如何执行 | Execution plan / progress / results / deviations |
 
-`docs/evidence/**` 与 `docs/validation/**` 提供事实证据或验证资产；`docs/archive/**` 与 `docs/archive/future/**` 不拥有当前 authority。
+`docs/05` 可以随真实执行频繁调整。`docs/01–03` 只有在对应 baseline 真正变化、经过单独 review 时才更新；不得为了配合当前实现而漂移。`docs/evidence/**` 与 `docs/validation/**` 是事实证据或验证资产；`docs/archive/**` 与旧版 `05` 只作为历史材料，不拥有当前 authority。
 
-## 2. Master Flow / 项目主航线
+## 2. Master Flow / 系统主航线
 
 ```mermaid
 flowchart TB
@@ -77,16 +69,11 @@ flowchart TB
     D3 --> E1 --> E2 --> E3 --> E4 --> E5
 ```
 
-这张图是系统主航线和工程地图，用于说明从运营输入到 Human Review 的完整责任链；它不是严格的施工甘特图，也不表示每个节点必须对应一个服务、目录、数据库表、部署单元或独立模型调用。
+这是系统主航线和职责地图，不是严格甘特图。逻辑链顺序与施工顺序可以不同，也不表示每个节点必须成为独立服务、目录、数据库表、部署单元或模型调用。
 
-实际施工允许：
+当前把 Research Run / Raw Asset Foundation 提前，是为了让每次真实搜索从一开始就成为可保存、可追溯、可重开、可重处理的研究资产，而不是先把结果临时放在脚本内存中，最后再补资产语义。
 
-- 为修正已暴露的合同问题而局部回退；
-- 用第二个或更多 source 做 cross-source validation；
-- 在相邻层之间波浪式推进，以真实结果稳定边界；
-- 在不改变 `docs/00–03` 基线的前提下调整实施顺序。
-
-图中的 Bronze / Silver / Gold 是工程地图上的教学类比，不冻结物理存储分层。Broad 是 V0.1 API-first 主链；Deep 是同一 Research Run 下后续可选的 enrichment role，不因出现在全局地图中就自动进入当前实现范围。
+Bronze / Silver / Gold 只是工程地图上的教学类比，不冻结物理存储分层。Broad 是 V0.1 API-first 主链；Deep 是同一 Research Run 下未来可选的 enrichment role，不因出现在总图中就自动进入当前实现范围。
 
 ## 3. Development Method
 
@@ -94,189 +81,350 @@ flowchart TB
 
 > **Minimum Upfront Design + Evidence-driven Evolution**
 
-这既不是 Big Design Up Front，也不是 No Design。先建立足以保护核心语义和避免明显返工的最小设计，再用真实 Raw、确定性测试和跨 source 结果推动合同演化。
+新的执行方法：
 
-每个步骤采用统一闭环：
+1. 先建立稳定的数据获取、保存和追溯底座。
+2. 批量覆盖已确认的 V0.1 Broad capabilities。
+3. 将不同 source 的稳定 schema 映射到 system-owned Common Evidence。
+4. 再集中进入 Evidence → Concept 主链。
+5. 最后完成 Live productization / Internal Operator Web App。
 
-~~~text
+统一闭环：
+
+```text
 解释够用的 20%
--> 写最小真实代码
--> 看真实结果 / tests
--> 补足被真实问题触发的理论与设计
--> 冻结已验证的边界
--> 进入下一步
-~~~
+→ 写最小真实代码
+→ 看真实 Raw / tests / execution result
+→ 补足被证据触发的理论与设计
+→ 阶段性稳定已验证边界
+→ 进入下一步
+```
 
 执行原则：
 
-1. 每一步都尽量产出以后保留的正式代码、合同、测试或验证资产，不做一次性玩具 Demo。
-2. 一次只扩大一个可验证边界，避免在合同尚未被第二个 source 验证前批量复制 source-specific assumption。
-3. 先保留事实、provenance、missingness 和 occurrence，再做语义或业务层判断。
-4. 只有被真实结果验证的边界才可视为阶段性稳定；尚未验证的内容继续标记为 assumption、TBD 或 planned。
-5. 新发现若推翻计划，先记录 Finding / Deviation / Reason，再调整路线或发起 baseline review。
+1. 每一步边做边学；用真实代码和真实 Raw 驱动抽象。
+2. 不做 Big Design Up Front，也不做无设计乱写；只做足以保护核心语义、降低明显返工的 minimum upfront design。
+3. 已验证模块保留为正式代码、合同和测试，不做一次性教学 Demo。
+4. 一类稳定 provider/capability schema 对应一个 capability-specific adapter；不是一份 Raw 对应一个 parser，也不是一个 Product Seed 对应一个 adapter。
+5. 先保留事实、provenance、identity、missingness 和 occurrence，再做语义归纳或业务判断。
+6. Amazon Autocomplete 已完成 Reader boundary 与 Source Adapter boundary 的学习和验证任务；不再要求它单源一路走到 Concept Table。
+7. 新发现若推翻计划，先记录 Finding / Deviation / Reason，再调整路线；若触及 `docs/00–03`，另行发起 baseline review。
 
-## 4. Current Project State / Milestones
-
-| Milestone | Status | Result / Evidence |
-| --- | --- | --- |
-| Documentation Re-baseline | **DONE** | `docs/00–04` 已形成当前状态、业务产品、数据获取、处理运行和教学 Guide 的重新基线 |
-| Documentation checkpoint | **DONE** | Commit: `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f` |
-| Q6.4-A — Current Code Reality Audit | **DONE** | 已核对当前实现现实，为第一个 executable processing boundary 确定起点 |
-| Q6.4-B — First Executable Processing Boundary | **CURRENT / NEXT TO EXECUTE** | P2：Amazon Autocomplete Raw → Source Adapter → minimum Common Evidence |
-
-### 4.1 Current Code Reality
-
-当前代码几乎是空白 scaffold：没有真实 Raw reader、Source Adapter、Common Evidence 实现或 semantic pipeline。现阶段不能把旧设计、文档示意、Raw 目录存在或未来架构候选误认为已经可执行的系统能力。
-
-因此当前不是从完整系统中补一个 parser，而是从真实 Golden Raw 开始建立第一条可执行、可测试、以后继续保留的 processing boundary。
-
-### 4.2 Current Position
-
-~~~text
-Current = Q6.4-B / P2
-Boundary Proof #1:
-Amazon Autocomplete Raw
--> Source Adapter
--> minimum Common Evidence
-~~~
-
-## 5. Execution Roadmap
-
-状态语言：
+## 4. Status Language
 
 | Status | 含义 |
 | --- | --- |
-| **DONE** | 已执行并记录结果，当前接受条件已满足 |
-| **CURRENT** | 正在执行 |
-| **NEXT** | 已明确为下一个执行步骤，但尚未执行 |
-| **PLANNED** | 已进入路线图，具体执行合同可在到达该步骤时细化 |
+| **DONE** | 已实现并有可核验产物或结果，当前 acceptance 已满足 |
+| **CURRENT** | 正在执行，已有实际工作进入该边界 |
+| **NEXT** | 已明确为下一执行入口，但尚未开始实现 |
+| **PLANNED** | 已进入路线图，具体执行合同可在接近该阶段时细化 |
+| **PARTIAL** | 只完成该范围中的一部分，必须明确已完成与缺失边界 |
 | **BLOCKED** | 存在明确 blocker，必须同时记录原因和解除条件 |
+| **NOT IMPLEMENTED** | 当前代码中不存在该实现；不能由 Raw 存在或 capability 已验证推断为已实现 |
+
+## 5. Execution Roadmap
+
+Phase 0 是已完成的重新基线与代码现实起点；Phase 1–4 是四个向前交付阶段。施工允许在相邻阶段之间用真实结果迭代，但不得丢失阶段目标、实际结果和变更原因。
 
 | Phase | Scope | Status | Exit / Primary Validation |
 | --- | --- | --- | --- |
-| P0 | Documentation Re-baseline | **DONE** | `docs/00–04` 重新基线完成并形成 checkpoint |
-| P1 | Current Code Reality Audit | **DONE** | 真实代码起点与缺失能力已确认 |
-| P2 | Boundary Proof #1: Amazon Autocomplete Raw → Source Adapter → minimum Common Evidence | **NEXT** | 真实 suggestions 可确定性转换并通过测试 |
-| P3 | Boundary Proof #2: Google Autocomplete → same Common Evidence | **PLANNED** | 第二个 source 验证 shared contract，暴露并修正 Amazon-specific assumption |
-| P4 | Broad Capability Coverage | **PLANNED** | 系统性覆盖 V0.1 Broad Required capabilities |
-| P5 | Cross-source Quality / Missingness / Identity Hardening | **PLANNED** | 横向语义在多 source 真实样本中统一、加固、可表达、可测试 |
-| P6 | Eligibility | **PLANNED** | Evidence eligibility 边界和结果可审查 |
-| P7 | Atomic Expression Extraction | **PLANNED** | Evidence 可产生 0/1/多个可追溯最小业务表达 |
-| P8 | Normalization | **PLANNED** | 原文不覆盖，规范化结果可追溯、可审查 |
-| P9 | Semantic Relation | **PLANNED** | 关系判断与字符串相似、identity、统计事实分开 |
-| P10 | Concept Formation / Concept Typing | **PLANNED** | evidence-backed candidates 进入五类顶层 taxonomy |
-| P11 | Evidence Support | **PLANNED** | 支持事实保持 measurement semantics，不混加不同尺度 |
-| P12 | Concept Table + Human Review | **PLANNED** | 运营主表、证据详情和独立 Review 闭环成立 |
-| P13 | Research Run + Live Acquisition Integration | **PLANNED** | Broad API-first acquisition 与 Run-owned assets 可重复执行 |
-| P14 | Web Integration | **PLANNED** | 接入 V0.1 Internal Operator Web Application 闭环 |
+| Phase 0 | Re-baseline & Code Reality | **DONE** | Authority 重新基线完成；真实代码起点、Raw Reader 和第一个 Source Adapter 已核验 |
+| Phase 1 | Data Acquisition & Raw Asset Foundation | **NEXT** | Product Seed + Market 可创建 Run；至少一个真实 Broad capability 的 live response 可持久化为 Run-owned、不可覆盖、可定位、可重读的 Raw snapshot；failure 与 empty 可区分 |
+| Phase 2 | Multi-source Evidence Engineering | **PLANNED / SEED MODULE DONE** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
+| Phase 3 | Evidence → Business Knowledge | **PLANNED** | Common Evidence 经 Eligibility 到 Concept Table / Human Review 的共享链路可执行、可追溯、可验证 |
+| Phase 4 | Productization | **PLANNED** | 已验证的 Acquisition + Processing + Concept pipeline 包装为 Internal Operator Web App，并支持历史重开 |
 
-这张路线表不是永久冻结的排期。真实工程发现可以触发阶段拆分、合并、局部回退或顺序调整；每次变更必须记录 date、reason、affected phases、deviation、decision 和 next action，不允许只改状态而丢失原因。
+### 5.1 Phase 0 — Re-baseline & Code Reality
 
-## 6. Current Immediate Step — P2
+**Status: DONE**
+
+完成内容：
+
+- Documentation Re-baseline 完成，checkpoint：`cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`。
+- Current Code Reality Audit 完成。
+- Deterministic Raw Reader 已实现并提交：`0bb1770`。
+- Amazon Autocomplete Source Adapter 已实现并提交：`fa72c96`。
+- 当前工作树在本轮编辑前为 clean；不存在“Adapter 已实现但未提交”的 blocker。
+
+Phase 0 证明了 Raw Reader 与 capability-specific Source Adapter 的职责边界。它不等于 Common Evidence、Research Run persistence 或完整 processing pipeline 已实现。
+
+### 5.2 Phase 1 — Data Acquisition & Raw Asset Foundation
+
+**Status: NEXT**
+
+目标是建立可重复的数据入口：
+
+```text
+Product Seed + Market
+→ Research Run
+→ 至少一个真实 Live Broad API capability
+→ Acquisition Unit
+→ Run-owned Raw snapshots + acquisition status/context
+→ 可供 Adapter 重开与重处理
+```
+
+本阶段不只建立空的 Run / persistence framework，还必须用至少一个真实 Broad capability 验证从 Product Seed + Market 到 Run-owned Raw snapshot 的 live path。本阶段不要求一次完成 Web，可以先建立 Python-first / internal executable flow。初始实现可以 filesystem-visible，但物理持久化设计保持开放；Raw / artifacts 可以文件化，状态与关系未来可以数据库化。不得在此时冻结 final directory schema、SQL schema 或数据库技术。
+
+详细执行合同见第 7 节。
+
+### 5.3 Phase 2 — Multi-source Evidence Engineering
+
+**Status: PLANNED / AMAZON AUTOCOMPLETE SEED MODULE DONE**
+
+目标是针对 V0.1 Broad Required capabilities 建立 capability-specific adapters，并将 provider/capability schema 统一翻译为 Common Evidence。
+
+范围包括：
+
+- Amazon Search / Amazon Autocomplete；
+- Google Search / Google Autocomplete；
+- Google Trends Related Queries / Timeseries；
+- TikTok TT-15 / TT-17；
+- YouTube YT-10；
+- Instagram IG-12，按当前 baseline 保留 PARTIAL 与 market/region caveat。
+
+关键边界：
+
+- 一类稳定 schema / capability 一个 adapter，不按 28 份 Raw 机械计算 parser 数。
+- 更换 Product Seed 或 Market 时复用同一个 capability adapter。
+- Source Adapter 负责 provider/capability schema translation；Common Evidence 负责 system-owned shared semantics。
+- provenance / identity / missingness / quality 在多源真实样本中系统性收敛。
+- Amazon Autocomplete Adapter 是第一个已实现样本，是后续多源覆盖的 seed module；它不代表最终 Common Evidence schema，也不要求沿 Amazon 单源继续做到 Concept。
+
+Capability coverage 见第 8 节。
+
+### 5.4 Phase 3 — Evidence → Business Knowledge
+
+**Status: PLANNED**
+
+目标是统一处理 Common Evidence，形成运营可使用、可追溯、可人工 Review 的 Concept Table：
+
+```text
+Common Evidence
+→ Eligibility
+→ Atomic Expression Extraction
+→ Normalization
+→ Semantic Relation
+→ Concept Formation
+→ Concept Typing
+→ Evidence Support
+→ Concept Table
+→ Human Review
+```
+
+这是后续重点学习区，可能涉及 NLP、LLM、embedding、clustering、semantic resolution 和 statistics。本文只安排职责与验证顺序，不提前选择具体模型、算法、供应商或阈值。
+
+### 5.5 Phase 4 — Productization
+
+**Status: PLANNED**
+
+目标是把已验证的 Acquisition + Processing + Concept pipeline 包装为 V0.1 Internal Operator Web App：
+
+- New Research；
+- Run Progress；
+- Result & Review；
+- History / Reopen；
+- 通过 Web 暴露已在 Phase 1–3 跑通的 live acquisition workflow；
+- 后续可选 Deep Enrichment UI / operator flow。
+
+Web 技术栈尚未冻结。FastAPI、HTMX、SQLite 等仍只是 candidate，不得在本计划中写成已定架构。
+
+## 6. Current Immediate Position
+
+### Verified Current Facts
+
+- Deterministic Raw Reader 已实现并提交。
+- Amazon Autocomplete Source Adapter 已实现并提交。
+- Common Evidence 尚未实现。
+- Research Run / Raw asset persistence 尚未实现。
+- Live API acquisition 尚未接入正式 runtime。
+- 当前 `src/` 中已实现的 ingestion 边界仅包括 Raw Reader 与 Amazon Autocomplete Adapter；其他 Broad adapters 不得虚构为已实现。
+
+### Current Position
+
+```text
+Phase 0                         DONE
+Phase 1 Run + Raw Foundation   NEXT
+Phase 2 Amazon seed module     DONE
+Phase 2 remaining coverage     PLANNED
+Phase 3 Evidence → Concept     PLANNED
+Phase 4 Productization         PLANNED
+```
+
+### Current NEXT
+
+> **Phase 1 design/implementation entry — Research Run + Raw Asset Foundation**
+
+Amazon Autocomplete Reader / Adapter 作为 Phase 2 已实现的 seed module 保留，后续在 Phase 2 多源 adapter coverage 中继续扩展和交叉验证；不再单独沿 Amazon 做到 Concept。
+
+当前没有必须先 commit Amazon Adapter 的 blocker：该 Adapter 已在 `fa72c96` 提交。本轮不执行任何 commit。
+
+## 7. Phase 1 — Data Acquisition & Raw Asset Foundation
 
 ### Status
 
-**NEXT — NOT YET EXECUTED**
+**NEXT — DESIGN / IMPLEMENTATION ENTRY**
 
 ### Goal
 
-用真实 Amazon Autocomplete capability 首次建立 executable Raw → Source Adapter → Common Evidence boundary。
+建立可重复的 Research Run 资产根和 Raw snapshot 持久化机制，并接入至少一个真实 Broad API capability，使 Product Seed + Market 的 live response 能被保存、追溯、重开、审计和重新处理。
 
-### Input
+### Must Establish
 
-- Golden Raw：`data/raw/autocomplete/steam_cleaner.json`
-- 路径已于 2026-08-31 只读确认。
-- Raw 只作为不可变输入读取；P2 不修改、清洗或重写该文件。
+- run identity；
+- `product_seed`；
+- `market`；
+- `created_at` 与 basic lifecycle context；
+- acquisition unit semantics；
+- source / platform / capability；
+- request context；
+- acquisition status；
+- 至少一个真实 Broad capability 的 live integration；
+- raw snapshot reference；
+- immutable Raw principle；
+- source failure isolation；
+- source coverage `PARTIAL` semantics；
+- failure、empty、partial 与 success 的可区分表达。
 
-### Planned Work
+Acquisition unit 应是可独立记录状态和 Raw 的逻辑执行单元。单一 source/capability 失败不能迫使其他可用 source 停止，也不能自动把整个 Run 伪装为失败；合法结果可以是 `RESULT_READY + PARTIAL`。同样，failure 不能伪造成 empty data，empty response 也不能无痕当作 success-with-content。
 
-- deterministic Raw read；
-- Amazon Autocomplete capability-specific parsing；
-- 逐项读取真实 `suggestions` occurrence；
-- preserve original text；
-- preserve provenance，包括 Raw 文件与 occurrence / field path；
-- preserve occurrence semantics，不因文本相同或便利性去重而丢失出现事实；
-- 建立 minimum Common Evidence representation；
-- 添加 deterministic tests，覆盖正常解析、路径追溯与关键缺失语义。
+### Not Yet Freeze
 
-### Not In Scope
+- final SQL schema；
+- ORM；
+- SQLite / Postgres；
+- final filesystem layout；
+- background job framework；
+- Web framework；
+- final API orchestration framework；
+- final provider router；
+- deployment topology；
+- production storage architecture。
 
-- LLM；
-- Concept；
-- semantic merge；
-- Web；
-- DB architecture；
-- Deep Enrichment；
-- 一次性解析全部 28 Raw；
-- 调用外部 API 或重新采集 Raw。
+### Initial Implementation Strategy
 
-### Acceptance Criteria
+可以先采用 Python-first、filesystem-visible 的内部可执行流程，让 Run、attempt/context 与 Raw snapshot 能被直接观察和测试。该选择只是最小实现策略，不是最终物理架构决定。
 
-1. 当前样本中的 `suggestions` 可稳定、确定性解析。
-2. 每条 Evidence 都可追到具体 Raw occurrence / path，而不只追到文件级别。
-3. Original text 被保留，不被 normalization、trim、改写或派生值覆盖。
-4. 不做 semantic dedup 或 business dedup；重复出现不被无痕删除。
-5. 字段不存在、显式 `null`、空字符串、空数组等状态不被 convenience defaults 静默抹平。
-6. 相同输入产生稳定结果，deterministic tests PASS。
+Phase 1 内部采用轻量施工顺序，不升级为新的 architecture authority：
 
-### Execution Result
+1. **Phase 1A — Research Run + Raw Snapshot Foundation**；
+2. **Phase 1B — One Real Live Broad Capability Integration**；
+3. **Phase 1C — Acquisition status / failure isolation / lookup / reopen hardening**。
 
-**NOT YET EXECUTED**
+在足够多真实 acquisition 与 reprocessing 证据出现之前，保持以下开放性：
 
-### Findings
+- Raw snapshot 和大体积 artifact 适合文件化保存；
+- lifecycle status、identity、关系与索引未来可能数据库化；
+- shared semantics 先通过行为和 acceptance 稳定，再决定最终 schema 与 storage boundary。
 
-TBD
+### Not In Scope for the Foundation Step
 
-### Deviations
+- 一次完成 Internal Operator Web App；
+- 实现 Common Evidence 或 Evidence → Concept；
+- 批量实现所有 adapters；
+- 接入 Deep Enrichment；
+- 冻结 production database / filesystem schema；
+- 以临时脚本调用外部 API 后只保留内存结果。
 
-**NONE**
+### Foundation Acceptance Criteria
 
-### Learning / Decision
+1. 能以 Product Seed + Market 创建一个独立 Research Run，并获得稳定、可引用的 run identity。
+2. 能把一次 capability response 归属到该 Run 和明确的 acquisition unit / attempt。
+3. 每个 snapshot 保留 source/platform/capability、request context、created context 与 status 的可追溯关系。
+4. Raw snapshot 不覆盖历史；同产品再次研究或同 capability 再次执行不会无痕替换旧 Raw。
+5. 能从 Run 或 snapshot reference 重新定位某个 Raw snapshot。
+6. acquisition failure 不需要伪造成 empty data；failure、empty、partial、success 可区分。
+7. 单一 source failure 可隔离，其他可用 acquisition units 能继续形成可用资产。
+8. 后续 capability-specific Adapter 能读取已保存 snapshot，而不依赖原 API 调用仍在内存中。
+9. 至少一个真实 Broad capability 已验证完整 live path：Product Seed + Market → Research Run → Live Broad API → Acquisition Unit → Run-owned Raw snapshot。
+10. 行为有确定性测试，并以真实或 fixture-equivalent provider response 验证 ownership、immutability、lookup 与 failure semantics。
 
-TBD
+### Expected Execution Record
 
-### Next
+Phase 1 开始后，应在本文补充：采用的最小 physical strategy、实际产物、测试结果、暴露的语义问题、偏差、未冻结项和 Phase 2 handoff；不得只把状态改成 DONE。
 
-P3 — Google Autocomplete → same Common Evidence。
+## 8. Phase 2 Capability Coverage
 
-## 7. P3 Purpose — Cross-source Boundary Validation
+`Current Status` 表示 `docs/02` 中 acquisition capability 的当前验证状态；`Adapter Status` 表示当前 production code reality。两者不能互相替代：API capability 已 VERIFIED，不代表 Adapter 已实现。
 
-P3 将 Google Autocomplete 接入 P2 建立的同一个 Common Evidence contract，目的不是复制 Amazon parser，而是验证 Common Evidence 是否真的 common。
+| Capability | Role | Current Status | Adapter Status | Known Caveat |
+| --- | --- | --- | --- | --- |
+| Amazon Search | Product Seed-driven 商品与相关表达发现 | VERIFIED | NOT IMPLEMENTED | 不证明结果全集、稳定排名或绝对需求量 |
+| Amazon Autocomplete | Product Seed-driven 搜索建议 | VERIFIED | **RAW READER + SOURCE ADAPTER IMPLEMENTED / COMMITTED**；Common Evidence mapping NOT IMPLEMENTED | 当前实现是第一个 seed module，不代表最终 shared schema；Golden Raw 有 10 个 suggestion occurrences |
+| Google Search | 搜索、questions、商品卡与跨 Web 表达 | VERIFIED | NOT IMPLEMENTED | questions 必须避免在 Adapter / extraction 中遗漏；不证明完整市场覆盖 |
+| Google Autocomplete | 搜索建议表达 | VERIFIED | NOT IMPLEMENTED | 不证明结果全集、稳定排序或绝对需求量 |
+| Google Trends Related Queries | Product Seed 相关 Top / Rising queries | VERIFIED | NOT IMPLEMENTED | 提供相对趋势上下文，不等于绝对市场需求 |
+| Google Trends Timeseries | Product Seed 相对趋势时间序列 | VERIFIED | NOT IMPLEMENTED | 时间序列是相对趋势语义，不能被当作不同尺度 metric 直接混加 |
+| TikTok TT-15 | Search Suggestions / 平台搜索建议 | VERIFIED | NOT IMPLEMENTED | 不证明完整建议全集或稳定排序 |
+| TikTok TT-17 | Search by Keyword / 内容发现 | VERIFIED | NOT IMPLEMENTED | Discovery continuation / page 2 仍是 backlog；不证明完整平台覆盖 |
+| YouTube YT-10 | Product Seed-driven 视频 / Shorts 发现 | VERIFIED | NOT IMPLEMENTED | Discovery continuation / page 2 仍是 backlog；不证明完整平台覆盖 |
+| Instagram IG-12 | Search Reels / captions / embedded comments | **PARTIAL** | NOT IMPLEMENTED | US market/region 控制未确认；Google-indexed，不代表完整 native search；views 字段差异仍待处理 |
 
-P3 必须重点检查：
+Phase 2 完成度按 capability coverage、shared Evidence contract 和 cross-source validation 衡量，不按 Raw 文件数量或 parser 文件数量衡量。
 
-- shared representation 是否依赖 Amazon 字段名、层级或 suggestion 形状；
-- source relationship、request context、occurrence path 与 missingness 能否表达 Google 的真实语义；
-- downstream 是否只依赖 Common Evidence，而不需要认识 Amazon / Google payload；
-- 为兼容第二个 source 所做的扩展是否保留两个 source 的事实差异。
+## 9. Golden Dataset Role
 
-如果 Google 暴露 Amazon-specific assumption，则回到 P2/P3 的合同与测试共同修正，记录 deviation、reason、affected contract 和 decision。此类回退属于预期的 evidence-driven evolution，不视为路线失败。
+> **28 Raw = Golden Validation Universe，不是 28 个 production parser tasks。**
 
-## 8. Broad Coverage Principle
+| Golden role | Count | Execution meaning |
+| --- | ---: | --- |
+| `BROAD_REQUIRED` | 10 | 当前 V0.1 Broad 主链优先验证资产 |
+| `ENRICHMENT_OR_HISTORICAL` | 17 | 后续按业务增益接入，不因 Raw 已存在就强制进入当前主链 |
+| `OUT_OF_CURRENT_PROFILE` | 1 | 验证或上下文资产；不强制进入主链 |
+| **Total** | **28** | Steam Cleaner Golden Validation Universe |
 
-当前路线不是只为了跑一个 Demo。P2/P3 的 Boundary Proof 只负责以两个真实 capability 建立并交叉验证正确的工程合同；边界验证后，必须在 P4 系统性覆盖 V0.1 Broad Required capabilities。
+Golden Dataset 用于：
 
-当前原则：
+- adapter regression；
+- provenance / lineage；
+- missingness / data quality；
+- identity / occurrence / dedup 边界；
+- cross-source contract validation；
+- downstream expression / concept validation；
+- 后续 analysis revision 回归比较。
 
-1. 现有 28 Raw 是 Golden Validation Dataset，用于人工验证、回归、data quality、lineage、identity 和 missingness 检查。
-2. Golden Raw 文件数量不等于当前必须实现的 parser 数量；实现范围由当前产品 profile 与 capability role 决定。
-3. 必须明确区分 `BROAD_REQUIRED`、`ENRICHMENT_OR_HISTORICAL` 和 `OUT_OF_CURRENT_PROFILE`。
-4. P4 以 V0.1 Broad Required capability coverage 为完成目标，不以“解析 28 个文件”作为表面完成度。
-5. Deep Enrichment 后续按可验证的业务增益接入，例如是否显著增强 PAIN_POINT、USER_QUESTION 或其他 Concept support；不能仅因某份 Raw 已存在就强制当前实现。
-6. 新 capability 应复用已验证的 Common Evidence boundary，并用真实差异推动 shared contract 演化，而不是把 provider schema 提升为业务模型。
+Golden Raw 不是正式工具的固定输入，不是完整市场或 schema 永久保证，也不冻结 production persistence architecture。实现单位由 capability/schema 决定，而不是由 28 份文件逐一决定。
 
-## 9. Progress / Execution Record Template
+## 10. Execution Ledger
 
-后续每个 Pn 使用以下模板。开始执行前补全 Input、Planned Work、Not In Scope 和 Acceptance Criteria；执行后不得只把状态改成 DONE，必须同时记录结果、发现、偏差、决策和下一步。
+| Date | Phase | Event | Validation / Result | Deviation / Learning | Next |
+| --- | --- | --- | --- | --- | --- |
+| 2026-08-30 | Phase 0 | Documentation Re-baseline completed | Checkpoint `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`；`docs/00–04` 形成当前 authority / guide 基线 | NONE | Current Code Reality Audit |
+| 2026-08-31 | Phase 0 | Current Code Reality Audit completed | 确认真实 executable 起点，未把旧设计或 Raw 文件存在误认为实现 | NONE | Establish first ingestion boundaries |
+| 2026-08-31 | Phase 0 | Deterministic Raw Reader implemented | Commit `0bb1770`；4 reader tests included；本轮 full suite 复验包含这些 tests | Reader boundary 成为正式代码，不是一次性 Demo | Implement first capability adapter |
+| 2026-08-31 | Phase 0 / Phase 2 seed | Amazon Autocomplete Source Adapter implemented | Commit `fa72c96`；本轮复验：16 targeted pytest PASS、21 full pytest PASS、Ruff PASS；Golden Raw 解析对象为 10 suggestion occurrences | Source Adapter boundary 已验证；Common Evidence mapping 仍未实现 | Preserve as Phase 2 seed module |
+| 2026-08-31 | Roadmap | Execution route changed | 从 “Amazon walking skeleton first” 调整为 “Data foundation → Multi-source Evidence → Evidence → Concept → Productization” | 主要 Broad API/capability 已基本确认；工程目标是可重复、多源、可换 Product Seed/Market 的研究系统，不是单源教学 Demo | Enter Phase 1 |
+| 2026-08-31 | Phase 1 | Phase 1 execution entry established | Current NEXT 已改为 Research Run + Raw Asset Foundation；尚未实现 | Research Run persistence 和 Live acquisition 均保持 NOT IMPLEMENTED | Design and implement Phase 1 foundation |
 
-~~~markdown
-## Pn — <Step Name>
+## 11. Deviation / Roadmap Change Record
+
+### RC-001 — Replace Amazon-first Walking Skeleton with Data-foundation-first Route
+
+| Field | Record |
+| --- | --- |
+| Date | 2026-08-31 |
+| Trigger | Q3 已基本确认 V0.1 主要 Broad API/capability；Raw Reader 和 Amazon Autocomplete Source Adapter 已完成边界学习与验证 |
+| Planned | 先沿 Amazon Autocomplete 单源完成 Raw → Common Evidence → Concept Table，再用 Google 与其他 source 扩展和攻击 shared contract |
+| Actual | 当前更需要先形成可重复 Research Run、Raw asset persistence、多源 adapter coverage 与 Common Evidence，再统一进入 Evidence → Concept |
+| Reason | 正式工具必须能更换 Product Seed / Market，重复采集、保存、解析和分析；继续把 Amazon 单源作为端到端教学 Demo 会推迟真正的数据资产底座与多源现实验证 |
+| Impact | 旧 P2/P3/P4 线性顺序被替换；Research Run / Raw Asset Foundation 提前为 Phase 1；Amazon Adapter 保留为 Phase 2 seed module；Common Evidence 延后到多源 Evidence Engineering 中系统性建立 |
+| Decision | 采用 Phase 0–4 路线：Re-baseline & Code Reality → Data Acquisition & Raw Asset Foundation → Multi-source Evidence Engineering → Evidence → Business Knowledge → Productization |
+| Authority impact | Execution route only；不修改、不重新解释 `docs/00–03` authority |
+| Next | Phase 1 design/implementation entry — Research Run + Raw Asset Foundation |
+
+该变化是显式 Roadmap Change，不是对旧表的静默改写。旧 `05` 只保留历史价值，不继续约束当前 P2/P3/P4 顺序。
+
+## 12. Execution Record Contract
+
+后续每个执行单元开始前应写清 Input、Planned Work、Not In Scope 和 Acceptance Criteria；执行后必须补充实际结果、发现、偏差、决策和下一步。
+
+```markdown
+## <Execution Unit>
 
 ### Status
-NEXT / CURRENT / DONE / BLOCKED
+NEXT / CURRENT / DONE / PARTIAL / BLOCKED
 
 ### Goal
-<本步骤要建立或验证的边界>
+<要建立或验证的边界>
 
 ### Input
 <真实输入、版本、路径或前置合同>
@@ -291,67 +439,35 @@ NEXT / CURRENT / DONE / BLOCKED
 1. <deterministic, inspectable criterion>
 
 ### Execution Result
-<NOT YET EXECUTED，或实际命令/产物/测试结果的摘要>
+<NOT YET EXECUTED，或真实产物、命令和测试结果摘要>
 
 ### Findings
-- <真实观察到的事实，包括 unexpected data shape>
+- <真实观察，包括 unexpected data shape>
 
 ### Deviations
 - <NONE，或 planned vs actual、reason、impact>
 
 ### Decisions / Learning
-- <由 evidence 支持的阶段性决策；注明是否需要 baseline review>
+- <evidence-backed decision；注明是否需要 baseline review>
 
 ### Next
-<下一执行动作、owner/blocker（如适用）>
-~~~
+<明确下一动作、owner/blocker（如适用）>
+```
 
-## 10. Execution Ledger
+## 13. Change Discipline
 
-| Date | Phase | Event | Validation / Result | Deviation | Next |
-| --- | --- | --- | --- | --- | --- |
-| 2026-08-30 | P0 | Documentation Re-baseline checkpoint | Commit `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f` | NONE | P1 |
-| 2026-08-31 | P1 | Current Code Reality Audit completed | 几乎空白 scaffold；无真实 Raw reader / Source Adapter / Common Evidence / semantic pipeline | NONE | P2 |
-| 2026-08-31 | P2 | Execution step opened | Golden Raw 路径已只读确认；尚未实现或执行测试 | NONE | Execute P2 |
+1. 本文是 living execution ledger，可以频繁更新路线、进度、结果、偏差与 next action。
+2. `docs/00–03` 冲突时以 `docs/00–03` 为准；如果执行结果可能推翻 baseline，先在本文记录 Finding / Deviation，再单独 review baseline change。
+3. `docs/04` 继续承担理论和教学职责，不替代 authority，也不以示意冻结实现。
+4. PLANNED 不等于 implemented；Raw 存在不等于 capability 已接入；API capability VERIFIED 不等于 Adapter DONE；未运行的测试不得写 PASS。
+5. 所有 DONE 必须指向可核验产物或结果；所有 BLOCKED 必须写明 blocker 和解除条件。
+6. 物理文件系统、数据库、ORM、Web、job framework 与算法选型，在证据不足时保持 candidate / open，不在 `05` 中偷冻结。
+7. 新路线不得静默覆盖历史；必须进入 Execution Ledger 和 Deviation / Roadmap Change Record。
 
-## 11. Deviation / Roadmap Change Record
+## 14. Current Next Action
 
-当前记录：**NONE**。
+> **Phase 1 design/implementation entry — Research Run + Raw Asset Foundation**
 
-未来每项变更至少记录：
+下一执行入口应先形成最小、可验证的 Research Run 资产根与 Raw snapshot persistence contract，随后在 Phase 1 内接入至少一个真实 Broad capability，并加固 acquisition status、failure isolation、lookup 与 reopen；再进入剩余 V0.1 Broad adapters 和 Common Evidence coverage。
 
-| Field | Required content |
-| --- | --- |
-| Date | 发现或批准变更的日期 |
-| Trigger | 触发变更的真实结果、测试或限制 |
-| Planned | 原计划或原 acceptance contract |
-| Actual | 实际观察或执行结果 |
-| Reason | 为什么需要偏离或调整 |
-| Impact | 影响的 phase、contract、asset、test 或 baseline |
-| Decision | 接受、修正、回退、拆分、延期或发起 baseline review |
-| Next | 明确下一动作 |
-
-## 12. Change Discipline
-
-1. `docs/05_EXECUTION_MASTER_PLAN.md` 是 living document，可以随每次执行频繁更新。
-2. `docs/01–03` 只在真正的 Business / Product / Acquisition / Data / Processing / Runtime baseline 变化时更新，不能为了匹配当前实现而频繁漂移。
-3. 如果执行结果可能推翻 baseline，不得静默修改 `docs/01–03`；先在本文记录 Finding 与 Deviation，再单独 review、批准并记录 baseline change。
-4. `docs/00_PROJECT_CURRENT_STATE.md` 继续作为项目当前状态入口；重大 phase 或 next-action 变化需要另行判断是否同步更新，但不得在没有授权时顺手修改。
-5. `docs/04_THEORY_AND_ENGINEERING_GUIDE.md` 继续承担教学和解释职责，不替代 authority 文档，也不以理论示意冻结实现。
-6. `docs/archive/**`、`docs/archive/future/**`、旧方案和 future blueprint 不拥有当前 authority；可验证事实只能在明确 provenance 下作为输入。
-7. 计划状态、执行结果和验证证据必须分开：PLANNED 不等于 implemented，文件存在不等于 capability 可执行，测试未运行不得写 PASS。
-8. 所有 DONE 必须能指向实际产物或验证结果；所有 BLOCKED 必须写明 blocker 和解除条件。
-
-## 13. Current Next Action
-
-在不调用 API、不修改 Raw、不提前实现 LLM / Concept / Web / DB 的前提下，执行 P2：
-
-~~~text
-data/raw/autocomplete/steam_cleaner.json
--> deterministic Raw reader
--> Amazon Autocomplete Source Adapter
--> minimum Common Evidence
--> deterministic tests
-~~~
-
-P2 完成并记录实际结果后，再进入 P3，用 Google Autocomplete 对同一 Common Evidence boundary 做 cross-source validation。
+本次文档整理不授权实现 Phase 1、不调用 API、不修改 Raw、不新增代码，也不 commit / push。
