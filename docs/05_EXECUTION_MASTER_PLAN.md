@@ -2,10 +2,10 @@
 
 > **Role:** Living Execution Plan / Living Execution Ledger
 > **Authority:** Execution route, current step, progress, results, deviations, and next action only
-> **Status:** ACTIVE — Phase 1 PASS；Current NEXT is Phase 2 and has not started
+> **Status:** ACTIVE — Phase 2A DONE；Current NEXT is Phase 2B and has not started
 > **Last updated:** 2026-08-31
 > **Documentation Re-baseline checkpoint:** `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`
-> **Current code checkpoint:** Phase 1 acquisition runtime foundation — this execution update
+> **Current code checkpoint:** Phase 2A Common Evidence V0 — this execution update
 
 ## 1. Purpose / Authority Boundary
 
@@ -130,7 +130,7 @@ Phase 0 是已完成的重新基线与代码现实起点；Phase 1–4 是四个
 | --- | --- | --- | --- |
 | Phase 0 | Re-baseline & Code Reality | **DONE** | Authority 重新基线完成；真实代码起点、Raw Reader 和第一个 Source Adapter 已核验 |
 | Phase 1 | Data Acquisition & Raw Asset Foundation | **DONE — PASS** | Product Seed + Market 可创建 Run；真实 Amazon Autocomplete live response 可持久化为 Run-owned、不可覆盖、可定位、可重读的 Raw snapshot；SUCCESS / EMPTY / FAILED / PARTIAL 与 failure isolation 已验证 |
-| Phase 2 | Multi-source Evidence Engineering | **NEXT / SEED MODULE DONE — NOT STARTED** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
+| Phase 2 | Multi-source Evidence Engineering | **CURRENT — PHASE 2A DONE / PHASE 2B NEXT** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
 | Phase 3 | Evidence → Business Knowledge | **PLANNED** | Common Evidence 经 Eligibility 到 Concept Table / Human Review 的共享链路可执行、可追溯、可验证 |
 | Phase 4 | Productization | **PLANNED** | 已验证的 Acquisition + Processing + Concept pipeline 包装为 Internal Operator Web App，并支持历史重开 |
 
@@ -169,7 +169,7 @@ Product Seed + Market
 
 ### 5.3 Phase 2 — Multi-source Evidence Engineering
 
-**Status: PLANNED / AMAZON AUTOCOMPLETE SEED MODULE DONE**
+**Status: CURRENT — PHASE 2A DONE / PHASE 2B NEXT**
 
 目标是针对 V0.1 Broad Required capabilities 建立 capability-specific adapters，并将 provider/capability schema 统一翻译为 Common Evidence。
 
@@ -237,7 +237,7 @@ Web 技术栈尚未冻结。FastAPI、HTMX、SQLite 等仍只是 candidate，不
 - Phase 1A Research Run / Acquisition Unit / immutable Raw Snapshot provisional filesystem foundation 已实现并验证。
 - Phase 1B Amazon Autocomplete live acquisition 已接入并以 `Portable Carpet Cleaner` / `US` 完成真实运行验证。
 - Phase 1C 已持久化 SUCCESS / EMPTY / FAILED / PARTIAL terminal outcomes，并验证 failure isolation、list/reopen、coverage 与无 API reprocessing。
-- Common Evidence 尚未实现。
+- Phase 2A Common Evidence V0、Amazon Autocomplete mapper 与 immutable derived Evidence batch persistence 已实现并验证。
 - 当前 `src/` 中已实现的 ingestion 边界包括 Raw Reader、Amazon Autocomplete Adapter、Phase 1 filesystem runtime 与 Amazon Autocomplete live acquisition；其他 Broad live capabilities 不得虚构为已实现。
 
 ### Current Position
@@ -249,18 +249,19 @@ Phase 1B Live Broad capability DONE
 Phase 1C Runtime hardening     DONE
 Phase 1 overall               PASS
 Phase 2 Amazon seed module     DONE
-Phase 2 remaining coverage     NEXT — NOT STARTED
+Phase 2A Common Evidence V0    DONE
+Phase 2B cross-source coverage NEXT — NOT STARTED
 Phase 3 Evidence → Concept     PLANNED
 Phase 4 Productization         PLANNED
 ```
 
 ### Current NEXT
 
-> **Phase 2 — Multi-source Evidence Engineering；NOT STARTED**
+> **Phase 2B — remaining Broad capability adapters + cross-source Common Evidence validation；NOT STARTED**
 
 Amazon Autocomplete Reader / Adapter 作为 Phase 2 已实现的 seed module 保留，后续在 Phase 2 多源 adapter coverage 中继续扩展和交叉验证；不再单独沿 Amazon 做到 Concept。
 
-Phase 1 已完成并通过 acceptance。Amazon Autocomplete seed module 继续作为 Phase 2 的已验证起点；本轮在 Phase 1C 后停止，不进入 Phase 2。
+Phase 2A 已完成并停止。Common Evidence V0 是待多 source 真实样本攻击和修正的 provisional shared contract；不得自动进入 Phase 2B。
 
 ## 7. Phase 1 — Data Acquisition & Raw Asset Foundation
 
@@ -474,12 +475,84 @@ Phase 1A / 1B / 1C 已共同证明：Run 可由 Product Seed + Market 创建；�
 
 ## 8. Phase 2 Capability Coverage
 
+### Phase 2A Execution Result
+
+**Status: DONE — 2026-08-31**
+
+**Goal / executable contracts**
+
+Amazon Autocomplete source occurrences 已首次确定性映射为 system-owned Common Evidence，并以 run-owned immutable Evidence batch 保存：
+
+```text
+Research Run
+→ Acquisition Unit
+→ Raw Snapshot
+→ AmazonAutocompleteSuggestionOccurrence
+→ CommonEvidence
+→ persisted Evidence batch
+```
+
+**Common Evidence V0 — PROVISIONAL SHARED CONTRACT**
+
+| Field | V0 semantics |
+| --- | --- |
+| `run_id` | Research Run lineage |
+| `acquisition_unit_id` | acquisition logical unit lineage |
+| `snapshot_id` | immutable Raw Snapshot lineage |
+| `platform` | shared platform name；当前 mapper 为 `AMAZON` |
+| `capability` | acquisition capability；当前 mapper 为 `AMAZON_AUTOCOMPLETE` |
+| `evidence_type` | shared evidence fact type；当前为 `SEARCH_SUGGESTION` |
+| `original_text` | Provider 原始业务表达，不 normalization |
+| `query_context` | 可选触发 query；Amazon mapping 提供真实 query，未来无直接 query 的 source 可为 `None` |
+| `raw_reference` | 可定位 Raw snapshot reference |
+| `source_path` | Raw 内具体 occurrence locator |
+
+Common Evidence V0 没有独立 `evidence_id`；当前 occurrence locator 为 `snapshot_id + source_path`。Persistence 只生成 provisional `batch_id`，不把 text 当 identity，也不宣称 semantic identity。
+
+**Amazon mapping / source-specific boundary**
+
+- `original_text → original_text`；`query → query_context`；`value_path → source_path`；run/acquisition/snapshot IDs 来自 Phase 1 persisted facts；
+- fixed shared semantics：`AMAZON` / `AMAZON_AUTOCOMPLETE` / `SEARCH_SUGGESTION`；
+- `amazon_domain`、`suggestion_type`、provider engine、thumbnail 与 Amazon/SerpApi links 不进入 Common Evidence；它们继续保留在 Raw 和 source occurrence；
+- duplicate text 不 dedup；不同 `source_path` 继续形成不同 Evidence occurrences；
+- 未进入 Eligibility、Atomic Expression、Normalization、Semantic Relation 或五类 Concept。
+
+**PROVISIONAL FILESYSTEM EVIDENCE PERSISTENCE**
+
+- physical strategy：`<runtime_root>/<run_id>/evidence/batches/<batch_id>/batch.json`；与 `<run_id>/acquisitions/.../response.body` Raw subtree 分离；
+- Common Evidence 是允许由系统序列化的 derived asset；每次 save 产生新 batch identity，existing batch 不覆盖；close/reopen 后可读取；
+- 该布局不是 final DB / Object Storage / analysis revision design；`data/runs/` 已被 Git ignore，无需修改 `.gitignore`。
+
+**Offline real snapshot evidence**
+
+- 使用本机 Phase 1B Run `5241c5db-dd76-49ee-9baa-bb6ebbe539be`，Acquisition Unit `e2f6324a-da35-4578-a8e7-a0e162ef8210`，Snapshot `d58a0afd-3638-475a-8ced-29a077c754fd`；
+- Reader / Adapter 得到 11 个 occurrences；mapper 得到 11 个 Common Evidence；persist/reopen 后仍为 11；
+- Evidence batch：`5241c5db-dd76-49ee-9baa-bb6ebbe539be/evidence/batches/044b2768-7d42-4909-9749-72cf8f228372/batch.json`；
+- 前三条为 `Portable carpet cleaner by price`、`portable carpet cleaner`、`portable carpet cleaner machine`，分别定位 `$.suggestions[0].value`、`$.suggestions[1].value`、`$.suggestions[2].value`；
+- lineage 可从 Evidence 回到 Run、Acquisition Unit、Snapshot、Raw reference 和具体 source path。
+
+**Validation / Raw Integrity**
+
+- targeted pytest：12 passed；full pytest：48 passed；Ruff：PASS；`git diff --check`：PASS；
+- Raw modified: NO；Raw reserialized: NO；Normalized: NO；Cleaned: NO；Raw fields dropped: NO；
+- Phase 2A 未调用 API；tests 全部离线 deterministic，Evidence tests 使用 `tmp_path`。
+
+**Findings / Deviations / Open items**
+
+- Findings：`query_context` 不能成为所有 Evidence 永远 required 的假设，因此 V0 明确允许 `None`；
+- Findings：`snapshot_id + source_path` 足以保留当前 Raw occurrence identity，无需现在增加 record-level evidence ID；
+- Findings：Common Evidence V0 未包含 Amazon-only 字段，但其可用性仍只被一个 capability 验证；Phase 2B 必须用更多真实 capability 修正 shared contract；
+- Deviations：NONE；未修改 Phase 1 code、`docs/00–03` 或 Raw，无 baseline conflict；
+- Open：final shared schema、evidence identity、batch revision/index、DB/Object Storage、cross-source missingness/quality 均未冻结。
+
+**Next：Phase 2B — remaining Broad capability adapters + cross-source Common Evidence validation；NOT STARTED。**
+
 `Current Status` 表示 `docs/02` 中 acquisition capability 的当前验证状态；`Adapter Status` 表示当前 production code reality。两者不能互相替代：API capability 已 VERIFIED，不代表 Adapter 已实现。
 
 | Capability | Role | Current Status | Adapter Status | Known Caveat |
 | --- | --- | --- | --- | --- |
 | Amazon Search | Product Seed-driven 商品与相关表达发现 | VERIFIED | NOT IMPLEMENTED | 不证明结果全集、稳定排名或绝对需求量 |
-| Amazon Autocomplete | Product Seed-driven 搜索建议 | VERIFIED | **RAW READER + SOURCE ADAPTER IMPLEMENTED / COMMITTED**；Common Evidence mapping NOT IMPLEMENTED | 当前实现是第一个 seed module，不代表最终 shared schema；Golden Raw 有 10 个 suggestion occurrences |
+| Amazon Autocomplete | Product Seed-driven 搜索建议 | VERIFIED | **RAW READER + SOURCE ADAPTER + COMMON EVIDENCE V0 MAPPER IMPLEMENTED** | Common Evidence V0 仅由当前 capability 验证，必须在 Phase 2B 接受 cross-source 修正；Golden Raw 有 10 个 suggestion occurrences |
 | Google Search | 搜索、questions、商品卡与跨 Web 表达 | VERIFIED | NOT IMPLEMENTED | questions 必须避免在 Adapter / extraction 中遗漏；不证明完整市场覆盖 |
 | Google Autocomplete | 搜索建议表达 | VERIFIED | NOT IMPLEMENTED | 不证明结果全集、稳定排序或绝对需求量 |
 | Google Trends Related Queries | Product Seed 相关 Top / Rising queries | VERIFIED | NOT IMPLEMENTED | 提供相对趋势上下文，不等于绝对市场需求 |
@@ -527,6 +600,7 @@ Golden Raw 不是正式工具的固定输入，不是完整市场或 schema 永�
 | 2026-08-31 | Phase 1A | Research Run + Raw Snapshot Foundation implemented | Provisional filesystem store；6 targeted / 27 full tests PASS；Golden Raw bytes/hash preserved；reopen + Adapter reprocessing verified | NONE；final storage architecture remains OPEN | STOP；await explicit Phase 1B authorization |
 | 2026-08-31 | Phase 1B | Amazon Autocomplete live acquisition integrated | `Portable Carpet Cleaner` / `US` live HTTP 200；8,188-byte Raw persisted；reopen + Reader / Adapter produced 11 occurrences；5 targeted / 32 full tests PASS；Ruff PASS | Live count differs from Golden；market mapping only verified for `US → amazon.com`；durable status hardening remains Phase 1C | STOP；await explicit Phase 1C authorization |
 | 2026-08-31 | Phase 1C | Acquisition runtime semantics hardened；Phase 1 PASS | SUCCESS / EMPTY / FAILED / PARTIAL、failure isolation、list/reopen、coverage、offline Phase 1B Raw reprocessing；15 targeted / 36 full tests PASS；Ruff PASS | Historical Phase 1B unit remains `CREATED`；retry policy NOT YET DESIGNED；no baseline conflict | STOP；Phase 2 is NEXT but not started |
+| 2026-08-31 | Phase 2A | Common Evidence V0 + Amazon Autocomplete mapping implemented | 10-field provisional shared contract；immutable run-owned Evidence batch；Phase 1B snapshot produced and reopened 11 Evidence records；12 targeted / 48 full tests PASS；Ruff PASS | `query_context` optional；no record-level evidence ID；contract validated by one capability only | STOP；Phase 2B is NEXT but not started |
 
 ## 11. Deviation / Roadmap Change Record
 
@@ -599,8 +673,8 @@ NEXT / CURRENT / DONE / PARTIAL / BLOCKED
 
 ## 14. Current Next Action
 
-> **Phase 2 — Multi-source Evidence Engineering；NOT STARTED**
+> **Phase 2B — remaining Broad capability adapters + cross-source Common Evidence validation；NOT STARTED**
 
-Phase 1 已完成并评定为 PASS。Current NEXT 是 Phase 2，但本轮严格在 Phase 1C commit 和总结后停止。
+Phase 2A 已完成。Current NEXT 是 Phase 2B，但本轮严格在 Phase 2A commit 和报告后停止。
 
-Phase 2 尚未开始；Common Evidence、Semantic、Concept、Web、DB 均未进入本轮实现。
+Phase 2B 尚未开始；其他 capability adapters、cross-source contract 修正、Semantic、Concept、Web、DB 均未进入本轮实现。
