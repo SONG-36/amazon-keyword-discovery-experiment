@@ -2,10 +2,10 @@
 
 > **Role:** Living Execution Plan / Living Execution Ledger
 > **Authority:** Execution route, current step, progress, results, deviations, and next action only
-> **Status:** ACTIVE — Phase 2A DONE；Current NEXT is Phase 2B and has not started
+> **Status:** ACTIVE — Phase 2B-1 DONE；Current NEXT is Review Gate A
 > **Last updated:** 2026-08-31
 > **Documentation Re-baseline checkpoint:** `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`
-> **Current code checkpoint:** Phase 2A Common Evidence V0 — this execution update
+> **Current code checkpoint:** Phase 2B-1 cross-source Search Suggestion ingestion — this execution update
 
 ## 1. Purpose / Authority Boundary
 
@@ -130,7 +130,7 @@ Phase 0 是已完成的重新基线与代码现实起点；Phase 1–4 是四个
 | --- | --- | --- | --- |
 | Phase 0 | Re-baseline & Code Reality | **DONE** | Authority 重新基线完成；真实代码起点、Raw Reader 和第一个 Source Adapter 已核验 |
 | Phase 1 | Data Acquisition & Raw Asset Foundation | **DONE — PASS** | Product Seed + Market 可创建 Run；真实 Amazon Autocomplete live response 可持久化为 Run-owned、不可覆盖、可定位、可重读的 Raw snapshot；SUCCESS / EMPTY / FAILED / PARTIAL 与 failure isolation 已验证 |
-| Phase 2 | Multi-source Evidence Engineering | **CURRENT — PHASE 2A DONE / PHASE 2B NEXT** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
+| Phase 2 | Multi-source Evidence Engineering | **CURRENT — PHASE 2A / 2B-0 / 2B-1 DONE；REVIEW GATE A NEXT** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
 | Phase 3 | Evidence → Business Knowledge | **PLANNED** | Common Evidence 经 Eligibility 到 Concept Table / Human Review 的共享链路可执行、可追溯、可验证 |
 | Phase 4 | Productization | **PLANNED** | 已验证的 Acquisition + Processing + Concept pipeline 包装为 Internal Operator Web App，并支持历史重开 |
 
@@ -169,7 +169,7 @@ Product Seed + Market
 
 ### 5.3 Phase 2 — Multi-source Evidence Engineering
 
-**Status: CURRENT — PHASE 2A DONE / PHASE 2B NEXT**
+**Status: CURRENT — PHASE 2A / 2B-0 / 2B-1 DONE；REVIEW GATE A NEXT**
 
 目标是针对 V0.1 Broad Required capabilities 建立 capability-specific adapters，并将 provider/capability schema 统一翻译为 Common Evidence。
 
@@ -238,7 +238,9 @@ Web 技术栈尚未冻结。FastAPI、HTMX、SQLite 等仍只是 candidate，不
 - Phase 1B Amazon Autocomplete live acquisition 已接入并以 `Portable Carpet Cleaner` / `US` 完成真实运行验证。
 - Phase 1C 已持久化 SUCCESS / EMPTY / FAILED / PARTIAL terminal outcomes，并验证 failure isolation、list/reopen、coverage 与无 API reprocessing。
 - Phase 2A Common Evidence V0、Amazon Autocomplete mapper 与 immutable derived Evidence batch persistence 已实现并验证。
-- 当前 `src/` 中已实现的 ingestion 边界包括 Raw Reader、Amazon Autocomplete Adapter、Phase 1 filesystem runtime 与 Amazon Autocomplete live acquisition；其他 Broad live capabilities 不得虚构为已实现。
+- Phase 2B-0 已只读审计 10 个 Broad Golden Raw；Reality Matrix 为 PASS_WITH_GAPS。
+- Phase 2B-1 已实现 Google Autocomplete 与 TikTok TT-15 source adapter、Common Evidence mapper、Raw-first live acquisition 和 Evidence persistence；三平台 `SEARCH_SUGGESTION` shared semantics 已验证。
+- 当前 `src/` 中已实现的 live ingestion 包括 Amazon Autocomplete、Google Autocomplete 与 TikTok TT-15；其他 Broad live capabilities 不得虚构为已实现。
 
 ### Current Position
 
@@ -250,18 +252,20 @@ Phase 1C Runtime hardening     DONE
 Phase 1 overall               PASS
 Phase 2 Amazon seed module     DONE
 Phase 2A Common Evidence V0    DONE
-Phase 2B cross-source coverage NEXT — NOT STARTED
+Phase 2B-0 Raw Reality Matrix  DONE — PASS_WITH_GAPS
+Phase 2B-1 Suggestion Family   DONE — PASS
+Review Gate A                 NEXT — NOT STARTED
 Phase 3 Evidence → Concept     PLANNED
 Phase 4 Productization         PLANNED
 ```
 
 ### Current NEXT
 
-> **Phase 2B — remaining Broad capability adapters + cross-source Common Evidence validation；NOT STARTED**
+> **Review Gate A — source_entity_id / resource_type / native entity vs occurrence identity；NOT STARTED**
 
-Amazon Autocomplete Reader / Adapter 作为 Phase 2 已实现的 seed module 保留，后续在 Phase 2 多源 adapter coverage 中继续扩展和交叉验证；不再单独沿 Amazon 做到 Concept。
+Phase 2B-1 已证明 Amazon、Google、TikTok 三种 source-specific suggestion occurrence 可以共同映射为 `SEARCH_SUGGESTION`，且不把 provider relevance / score / position 提升为 shared demand metric。
 
-Phase 2A 已完成并停止。Common Evidence V0 是待多 source 真实样本攻击和修正的 provisional shared contract；不得自动进入 Phase 2B。
+进入 Phase 2B-2 前必须先 review `source_entity_id`、`resource_type` 与 native entity / snapshot occurrence identity；不得从 Phase 2B-1 自动进入 Phase 2B-2 implementation。
 
 ## 7. Phase 1 — Data Acquisition & Raw Asset Foundation
 
@@ -547,17 +551,95 @@ Common Evidence V0 没有独立 `evidence_id`；当前 occurrence locator 为 `s
 
 **Next：Phase 2B — remaining Broad capability adapters + cross-source Common Evidence validation；NOT STARTED。**
 
+### Phase 2B-0 Broad Raw Reality Matrix
+
+**Status: DONE — PASS_WITH_GAPS — 2026-08-31**
+
+- 严格只读审计 10 个 V0.1 Broad Golden Raw；全部文件存在、JSON 有效且顶层为 object；未修改 Raw、代码或文档内容；
+- Amazon / Google SerpApi Raw 直接携带 query/request context；TT-15、TT-17、YT-10、IG-12 当前 Raw 不直接携带触发 query/market，必须依靠 Acquisition provenance；
+- Google Search、Amazon Search、YouTube、Instagram 证明一份 Raw 可以产生多种 source occurrence / Evidence Type；
+- ASIN、TikTok `aweme_id`、YouTube content ID、Instagram Reel/comment ID 逼出 shared native identity review；
+- Google Trends Timeseries 是 numeric temporal observation，不自然适配 text-centric `original_text`；
+- 只有 Google Autocomplete 与 TikTok TT-15 可高置信度作为 Search Suggestion Family 先行施工；其余能力保留对应 review gate；
+- 本轮没有实现 adapter，没有调用 API，没有修改 Common Evidence。
+
+### Phase 2B-1 Search Suggestion Family Execution Result
+
+**Status: DONE — PASS — 2026-08-31**
+
+**Goal / executable contracts**
+
+```text
+Google / TikTok Product Seed
+→ capability-specific live acquisition
+→ immutable Raw Snapshot
+→ close / reopen
+→ source-specific suggestion occurrence
+→ CommonEvidence / SEARCH_SUGGESTION
+→ immutable Evidence batch
+```
+
+- `google_autocomplete_adapter.py` 保留 suggestion text、type、relevance、query、`gl`、`hl`、occurrence index、value path 与 Raw reference；不 normalization / strip / dedup；
+- `tiktok_search_suggestions_adapter.py` 只从 TT-15 Raw 保留 text、language、position、score、occurrence index、text path 与 Raw reference；不从 suggestion、文件名或返回内容反推 query/market；
+- Google mapper 固定 `GOOGLE / GOOGLE_AUTOCOMPLETE / SEARCH_SUGGESTION`；TikTok mapper 固定 `TIKTOK / TIKTOK_SEARCH_SUGGESTIONS / SEARCH_SUGGESTION`；
+- TT-15 `query_context` 只读取 persisted Acquisition Unit `request_context.query`；缺少或为空时 mapper 明确失败；
+- 两个 live acquisition 均先保存原始 HTTP bytes，再以新 Store instance reopen Raw，执行 Reader / Adapter / mapper / Evidence persistence；没有 generic provider router。
+
+**Capability result**
+
+| Capability | Adapter | Common Evidence | Offline Golden | Live |
+| --- | --- | --- | --- | --- |
+| Amazon Autocomplete | DONE | `SEARCH_SUGGESTION` | PASS — 10 Golden occurrences；Phase 2A persisted snapshot validation 11 records | PASS — Phase 1B |
+| Google Autocomplete | DONE | `SEARCH_SUGGESTION` | PASS — 15 occurrences / 15 Evidence / persist-reopen | PASS — HTTP 200 / 15 Evidence |
+| TikTok TT-15 | DONE | `SEARCH_SUGGESTION` | PASS — 10 occurrences / 10 Evidence / persist-reopen | PASS — HTTP 200 / 10 Evidence |
+
+**Offline Golden validation**
+
+- Google Golden：15 occurrences / 15 Evidence；前三条为 `steam cleaner rental`、`steam cleaner handheld`、`steam cleaner for cars`；source paths 为 `$.suggestions[0..2].value`；
+- TT-15 Golden：10 occurrences / 10 Evidence；前三条为 `steam cleaner for car`、`steam cleaner`、`steam cleaners for everything`；source paths 为 `$.suggestions[0..2].text`；
+- 两类 Evidence batch 均可 close/reopen，platform、capability、lineage、original text 与 duplicate occurrence semantics 保持不变；Golden Raw bytes 未改写或重序列化。
+
+**Live validation**
+
+- Product Seed / Research Market：`Portable Carpet Cleaner` / `US`；Run `822e318c-5f07-46bf-a6cc-583505f58910`；
+- Google：Acquisition Unit `7091ff49-ca39-4c93-8075-efd6540fd2f7`，Snapshot `57dd6b97-5b9f-4398-bc10-3f056f8beacb`，HTTP 200，4,783 bytes，SHA-256 `06eeed70faf1d52f0cbac228c788ebba67559ca8ad7f4d9239f02516abc688a7`，15 occurrences / Evidence；前三条为 `portable carpet cleaner for cars`、`portable carpet cleaner rental`、`portable carpet cleaner machine`；
+- TikTok：Acquisition Unit `4afd4418-75ab-4981-a2a3-089b5457b5c4`，Snapshot `9edc01f7-8f4f-4870-ada0-891e2fccddd0`，HTTP 200，1,005 bytes，SHA-256 `29f7154fb9e5befae37e9060966ca747144808e3f43258edfb8b2137fa599d34`，10 occurrences / Evidence；前三条为 `Portable Carpet Cleaner`、`portable carpet cleaner simplus`、`portable carpet cleaner temu`；
+- Google request 使用已验证的 `gl=us` / `hl=en` localization；TT-15 没有发送 `region`，Run `US` 只保存为 `research_market`，不宣称 Provider 保证 US market。
+
+**Cross-source Common Evidence / V0 stress result**
+
+- Amazon + Google + TikTok 均可自然使用 system-owned `SEARCH_SUGGESTION`；shared downstream 只依赖 Common Evidence，不访问 Amazon domain、Google relevance 或 TikTok score/position；
+- Common Evidence V0 change：**NONE**；本轮没有加入 `source_entity_id`、`resource_type`、metric payload 或 parent relation；
+- `query_context` optional 设计被 TT-15 现实进一步支持：query 不是 TT-15 Raw occurrence 的固有字段；在本轮 product-seeded acquisition 中，它由 request provenance 补齐，而不是从 Raw 编造；
+- Google relevance、TikTok score/position/language 均保持 source-specific，没有错误提升为 shared demand semantics。
+
+**Validation / Raw integrity**
+
+- targeted pytest：35 passed；full pytest：83 passed；Ruff：PASS；`git diff --check`：PASS；ordinary pytest 完全离线；
+- live 每个 capability 仅调用一次；runtime Raw / Evidence 写入 Git-ignored `data/runs/`；credential 未进入 request context、Raw metadata、Evidence、日志或文档；
+- Raw modified: NO；Reserialized: NO；Normalized: NO；Cleaned: NO；Fields dropped: NO。
+
+**Findings / Deviations / Open items**
+
+- Findings：TT-15 live 首条 suggestion 保留 Provider 原始大小写，证明 no-normalization boundary 实际生效；
+- Findings：Research Market 与 Provider market control 必须独立表达；TT-15 当前没有可靠 provider region control；
+- Findings：相同 `SEARCH_SUGGESTION` shared semantics 不要求 provider-specific rank/score 字段进入 Common Evidence；
+- Deviations：NONE；Common Evidence V0、Phase 1 runtime、`docs/00–04`、README 与 Golden Raw 均未修改；
+- Open：`source_entity_id`、`resource_type`、native entity vs occurrence identity 进入 Review Gate A；本轮不进入 Phase 2B-2。
+
+**Next：Review Gate A；NOT STARTED。**
+
 `Current Status` 表示 `docs/02` 中 acquisition capability 的当前验证状态；`Adapter Status` 表示当前 production code reality。两者不能互相替代：API capability 已 VERIFIED，不代表 Adapter 已实现。
 
 | Capability | Role | Current Status | Adapter Status | Known Caveat |
 | --- | --- | --- | --- | --- |
 | Amazon Search | Product Seed-driven 商品与相关表达发现 | VERIFIED | NOT IMPLEMENTED | 不证明结果全集、稳定排名或绝对需求量 |
-| Amazon Autocomplete | Product Seed-driven 搜索建议 | VERIFIED | **RAW READER + SOURCE ADAPTER + COMMON EVIDENCE V0 MAPPER IMPLEMENTED** | Common Evidence V0 仅由当前 capability 验证，必须在 Phase 2B 接受 cross-source 修正；Golden Raw 有 10 个 suggestion occurrences |
+| Amazon Autocomplete | Product Seed-driven 搜索建议 | VERIFIED | **ADAPTER + COMMON EVIDENCE + LIVE IMPLEMENTED** | Golden Raw 有 10 个 suggestion occurrences；Phase 1B live 已验证 |
 | Google Search | 搜索、questions、商品卡与跨 Web 表达 | VERIFIED | NOT IMPLEMENTED | questions 必须避免在 Adapter / extraction 中遗漏；不证明完整市场覆盖 |
-| Google Autocomplete | 搜索建议表达 | VERIFIED | NOT IMPLEMENTED | 不证明结果全集、稳定排序或绝对需求量 |
+| Google Autocomplete | 搜索建议表达 | VERIFIED | **ADAPTER + COMMON EVIDENCE + LIVE IMPLEMENTED** | relevance 保持 source-specific；不证明结果全集、稳定排序或绝对需求量 |
 | Google Trends Related Queries | Product Seed 相关 Top / Rising queries | VERIFIED | NOT IMPLEMENTED | 提供相对趋势上下文，不等于绝对市场需求 |
 | Google Trends Timeseries | Product Seed 相对趋势时间序列 | VERIFIED | NOT IMPLEMENTED | 时间序列是相对趋势语义，不能被当作不同尺度 metric 直接混加 |
-| TikTok TT-15 | Search Suggestions / 平台搜索建议 | VERIFIED | NOT IMPLEMENTED | 不证明完整建议全集或稳定排序 |
+| TikTok TT-15 | Search Suggestions / 平台搜索建议 | VERIFIED | **ADAPTER + COMMON EVIDENCE + LIVE IMPLEMENTED** | Raw 不含 query；query 来自 acquisition provenance；无可靠 provider market control；score/position 不进入 Common demand semantics |
 | TikTok TT-17 | Search by Keyword / 内容发现 | VERIFIED | NOT IMPLEMENTED | Discovery continuation / page 2 仍是 backlog；不证明完整平台覆盖 |
 | YouTube YT-10 | Product Seed-driven 视频 / Shorts 发现 | VERIFIED | NOT IMPLEMENTED | Discovery continuation / page 2 仍是 backlog；不证明完整平台覆盖 |
 | Instagram IG-12 | Search Reels / captions / embedded comments | **PARTIAL** | NOT IMPLEMENTED | US market/region 控制未确认；Google-indexed，不代表完整 native search；views 字段差异仍待处理 |
@@ -601,6 +683,8 @@ Golden Raw 不是正式工具的固定输入，不是完整市场或 schema 永�
 | 2026-08-31 | Phase 1B | Amazon Autocomplete live acquisition integrated | `Portable Carpet Cleaner` / `US` live HTTP 200；8,188-byte Raw persisted；reopen + Reader / Adapter produced 11 occurrences；5 targeted / 32 full tests PASS；Ruff PASS | Live count differs from Golden；market mapping only verified for `US → amazon.com`；durable status hardening remains Phase 1C | STOP；await explicit Phase 1C authorization |
 | 2026-08-31 | Phase 1C | Acquisition runtime semantics hardened；Phase 1 PASS | SUCCESS / EMPTY / FAILED / PARTIAL、failure isolation、list/reopen、coverage、offline Phase 1B Raw reprocessing；15 targeted / 36 full tests PASS；Ruff PASS | Historical Phase 1B unit remains `CREATED`；retry policy NOT YET DESIGNED；no baseline conflict | STOP；Phase 2 is NEXT but not started |
 | 2026-08-31 | Phase 2A | Common Evidence V0 + Amazon Autocomplete mapping implemented | 10-field provisional shared contract；immutable run-owned Evidence batch；Phase 1B snapshot produced and reopened 11 Evidence records；12 targeted / 48 full tests PASS；Ruff PASS | `query_context` optional；no record-level evidence ID；contract validated by one capability only | STOP；Phase 2B is NEXT but not started |
+| 2026-08-31 | Phase 2B-0 | Broad Raw Reality Matrix completed | 10 Broad Golden Raw valid；record unit、identity、metrics、pagination、missingness、multi-resource behavior 与 Common V0 fit 已逐项审计；PASS_WITH_GAPS | Timeseries 不适配 text-only contract；native identity / multi-resource / metric semantics 需要后续 gates | Phase 2B-1 Search Suggestion Family |
+| 2026-08-31 | Phase 2B-1 | Cross-source Search Suggestion ingestion implemented | Google Autocomplete + TT-15 Adapter / Mapper / Raw-first live / Evidence persistence；35 targeted / 83 full tests PASS；Ruff PASS；两次 live HTTP 200 | Common Evidence V0 无需修改；TT-15 query 来自 acquisition provenance；Research Market 不等于 Provider market control | STOP；Review Gate A is NEXT |
 
 ## 11. Deviation / Roadmap Change Record
 
@@ -673,8 +757,8 @@ NEXT / CURRENT / DONE / PARTIAL / BLOCKED
 
 ## 14. Current Next Action
 
-> **Phase 2B — remaining Broad capability adapters + cross-source Common Evidence validation；NOT STARTED**
+> **Review Gate A — source_entity_id / resource_type / native entity vs occurrence identity；NOT STARTED**
 
-Phase 2A 已完成。Current NEXT 是 Phase 2B，但本轮严格在 Phase 2A commit 和报告后停止。
+Phase 2B-0 与 Phase 2B-1 已完成。Amazon、Google、TikTok Search Suggestion Family 已共同验证 `SEARCH_SUGGESTION`，Common Evidence V0 本轮无需修改。
 
-Phase 2B 尚未开始；其他 capability adapters、cross-source contract 修正、Semantic、Concept、Web、DB 均未进入本轮实现。
+进入 Phase 2B-2 implementation 前必须先完成人工 Review Gate A。本轮到 Phase 2B-1 commit 和报告后停止；Amazon Search、Google Search、TT-17、YT-10、IG-12、Google Trends、Semantic、Concept、Web、DB 均未进入实现。
