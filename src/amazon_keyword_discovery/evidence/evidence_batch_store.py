@@ -12,6 +12,9 @@ from amazon_keyword_discovery.ingestion.research_run_store import (
     FilesystemResearchRunStore,
 )
 
+COMMON_EVIDENCE_VERSION = "0.1"
+LEGACY_COMMON_EVIDENCE_VERSION = "0-legacy-compatible"
+
 
 @dataclass(frozen=True)
 class EvidenceBatch:
@@ -24,6 +27,7 @@ class EvidenceBatch:
     raw_reference: str
     evidence_reference: str
     created_at: str
+    common_evidence_version: str
     records: tuple[CommonEvidence, ...]
 
     @property
@@ -85,6 +89,7 @@ class FilesystemEvidenceBatchStore:
             raw_reference=snapshot.raw_reference,
             evidence_reference=evidence_reference,
             created_at=datetime.now(UTC).isoformat(),
+            common_evidence_version=COMMON_EVIDENCE_VERSION,
             records=evidence_records,
         )
         _write_batch_exclusive(artifact_path, batch)
@@ -99,7 +104,18 @@ class FilesystemEvidenceBatchStore:
         raw_records = payload.pop("records", None)
         if not isinstance(raw_records, list):
             raise TypeError("evidence batch records must be a list")
-        records = tuple(CommonEvidence(**record) for record in raw_records)
+        version = payload.get("common_evidence_version")
+        if version is None:
+            legacy = True
+            payload["common_evidence_version"] = LEGACY_COMMON_EVIDENCE_VERSION
+        elif version == COMMON_EVIDENCE_VERSION:
+            legacy = False
+        else:
+            raise ValueError(f"unsupported Common Evidence version: {version!r}")
+        records = tuple(
+            _load_common_evidence_record(record, legacy=legacy)
+            for record in raw_records
+        )
         return EvidenceBatch(records=records, **payload)
 
     def _locate_evidence_artifact(self, evidence_reference: str) -> Path:
@@ -131,6 +147,26 @@ def _validate_records(
             raise ValueError("evidence record snapshot_id must match batch snapshot_id")
         if record.raw_reference != raw_reference:
             raise ValueError("evidence record raw_reference must match snapshot")
+
+
+def _load_common_evidence_record(
+    record: object,
+    *,
+    legacy: bool,
+) -> CommonEvidence:
+    if not isinstance(record, dict):
+        raise TypeError("evidence batch record must be a JSON object")
+    values = dict(record)
+    if legacy:
+        if "source_resource_type" in values or "source_entity_id" in values:
+            raise ValueError("legacy Common Evidence record has partial V0.1 fields")
+        if values.get("evidence_type") != "SEARCH_SUGGESTION":
+            raise ValueError("unsupported legacy Common Evidence type")
+        values["source_resource_type"] = "SUGGESTION"
+        values["source_entity_id"] = None
+    elif "source_resource_type" not in values or "source_entity_id" not in values:
+        raise ValueError("Common Evidence V0.1 identity fields are required")
+    return CommonEvidence(**values)
 
 
 def _write_batch_exclusive(path: Path, batch: EvidenceBatch) -> None:

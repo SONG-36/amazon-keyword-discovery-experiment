@@ -156,6 +156,14 @@ def test_amazon_google_and_tiktok_share_search_suggestion_semantics() -> None:
         "GOOGLE_AUTOCOMPLETE",
         "TIKTOK_SEARCH_SUGGESTIONS",
     ]
+    assert {record.source_resource_type for record in combined} == {"SUGGESTION"}
+    assert all(record.source_entity_id is None for record in combined)
+    assert {record.query_context for record in combined} == {"Steam Cleaner"}
+    assert [record.source_path for record in combined] == [
+        "$.suggestions[0].value",
+        "$.suggestions[0].value",
+        "$.suggestions[0].text",
+    ]
     assert len({record.run_id for record in combined}) == 3
     assert len({record.snapshot_id for record in combined}) == 3
 

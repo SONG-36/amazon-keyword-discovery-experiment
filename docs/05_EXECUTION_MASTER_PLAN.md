@@ -2,10 +2,10 @@
 
 > **Role:** Living Execution Plan / Living Execution Ledger
 > **Authority:** Execution route, current step, progress, results, deviations, and next action only
-> **Status:** ACTIVE — Phase 2B-1 DONE；Current NEXT is Review Gate A
+> **Status:** ACTIVE — Review Gate A DONE；Current NEXT is Phase 2B-2
 > **Last updated:** 2026-08-31
 > **Documentation Re-baseline checkpoint:** `cfaab8b206aaf9bdae5437d5b3bedd1b3a12400f`
-> **Current code checkpoint:** Phase 2B-1 cross-source Search Suggestion ingestion — this execution update
+> **Current code checkpoint:** Common Evidence V0.1 identity contract — this execution update
 
 ## 1. Purpose / Authority Boundary
 
@@ -130,7 +130,7 @@ Phase 0 是已完成的重新基线与代码现实起点；Phase 1–4 是四个
 | --- | --- | --- | --- |
 | Phase 0 | Re-baseline & Code Reality | **DONE** | Authority 重新基线完成；真实代码起点、Raw Reader 和第一个 Source Adapter 已核验 |
 | Phase 1 | Data Acquisition & Raw Asset Foundation | **DONE — PASS** | Product Seed + Market 可创建 Run；真实 Amazon Autocomplete live response 可持久化为 Run-owned、不可覆盖、可定位、可重读的 Raw snapshot；SUCCESS / EMPTY / FAILED / PARTIAL 与 failure isolation 已验证 |
-| Phase 2 | Multi-source Evidence Engineering | **CURRENT — PHASE 2A / 2B-0 / 2B-1 DONE；REVIEW GATE A NEXT** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
+| Phase 2 | Multi-source Evidence Engineering | **CURRENT — REVIEW GATE A DONE；PHASE 2B-2 NEXT** | V0.1 Broad capability-specific adapters 覆盖完成，并统一进入 Common Evidence；provenance / identity / missingness / quality 系统性收敛 |
 | Phase 3 | Evidence → Business Knowledge | **PLANNED** | Common Evidence 经 Eligibility 到 Concept Table / Human Review 的共享链路可执行、可追溯、可验证 |
 | Phase 4 | Productization | **PLANNED** | 已验证的 Acquisition + Processing + Concept pipeline 包装为 Internal Operator Web App，并支持历史重开 |
 
@@ -169,7 +169,7 @@ Product Seed + Market
 
 ### 5.3 Phase 2 — Multi-source Evidence Engineering
 
-**Status: CURRENT — PHASE 2A / 2B-0 / 2B-1 DONE；REVIEW GATE A NEXT**
+**Status: CURRENT — REVIEW GATE A DONE；PHASE 2B-2 NEXT**
 
 目标是针对 V0.1 Broad Required capabilities 建立 capability-specific adapters，并将 provider/capability schema 统一翻译为 Common Evidence。
 
@@ -240,6 +240,7 @@ Web 技术栈尚未冻结。FastAPI、HTMX、SQLite 等仍只是 candidate，不
 - Phase 2A Common Evidence V0、Amazon Autocomplete mapper 与 immutable derived Evidence batch persistence 已实现并验证。
 - Phase 2B-0 已只读审计 10 个 Broad Golden Raw；Reality Matrix 为 PASS_WITH_GAPS。
 - Phase 2B-1 已实现 Google Autocomplete 与 TikTok TT-15 source adapter、Common Evidence mapper、Raw-first live acquisition 和 Evidence persistence；三平台 `SEARCH_SUGGESTION` shared semantics 已验证。
+- Review Gate A 已将 Common Evidence 演进为 V0.1，加入 optional `source_entity_id` 与 required `source_resource_type`，并正式分离 native entity identity 与 snapshot occurrence identity。
 - 当前 `src/` 中已实现的 live ingestion 包括 Amazon Autocomplete、Google Autocomplete 与 TikTok TT-15；其他 Broad live capabilities 不得虚构为已实现。
 
 ### Current Position
@@ -254,18 +255,19 @@ Phase 2 Amazon seed module     DONE
 Phase 2A Common Evidence V0    DONE
 Phase 2B-0 Raw Reality Matrix  DONE — PASS_WITH_GAPS
 Phase 2B-1 Suggestion Family   DONE — PASS
-Review Gate A                 NEXT — NOT STARTED
+Review Gate A                 DONE — PASS
+Phase 2B-2 Discovery/Content  NEXT — NOT STARTED
 Phase 3 Evidence → Concept     PLANNED
 Phase 4 Productization         PLANNED
 ```
 
 ### Current NEXT
 
-> **Review Gate A — source_entity_id / resource_type / native entity vs occurrence identity；NOT STARTED**
+> **Phase 2B-2 — Discovery / Content Family；NOT STARTED**
 
-Phase 2B-1 已证明 Amazon、Google、TikTok 三种 source-specific suggestion occurrence 可以共同映射为 `SEARCH_SUGGESTION`，且不把 provider relevance / score / position 提升为 shared demand metric。
+Review Gate A 已接受 `source_entity_id`、`source_resource_type` 与 two identity layers；Amazon、Google、TikTok Search Suggestion Family 全部兼容 Common Evidence V0.1。
 
-进入 Phase 2B-2 前必须先 review `source_entity_id`、`resource_type` 与 native entity / snapshot occurrence identity；不得从 Phase 2B-1 自动进入 Phase 2B-2 implementation。
+Current NEXT 是 Phase 2B-2，但尚未开始 implementation；不得把本次 contract update 解释为 Amazon Search、Google Search、TT-17、YouTube 或 Instagram 已接入。
 
 ## 7. Phase 1 — Data Acquisition & Raw Asset Foundation
 
@@ -496,7 +498,9 @@ Research Run
 → persisted Evidence batch
 ```
 
-**Common Evidence V0 — PROVISIONAL SHARED CONTRACT**
+**Common Evidence V0 — PHASE 2A HISTORICAL CONTRACT**
+
+该 10-field 合同记录 Phase 2A 当时的真实执行状态；Current contract 已在后续 Review Gate A 演进为 V0.1，见本节后文。
 
 | Field | V0 semantics |
 | --- | --- |
@@ -629,6 +633,67 @@ Google / TikTok Product Seed
 
 **Next：Review Gate A；NOT STARTED。**
 
+### Review Gate A — Common Evidence V0.1 Contract Update
+
+**Status: DONE — PASS — 2026-08-31**
+
+**Accepted decisions**
+
+| Decision | V0.1 contract |
+| --- | --- |
+| `source_entity_id` | Optional external platform/source native entity ID；没有 native ID 的 suggestion 明确为 `None` / serialized `null` |
+| `source_resource_type` | Required non-empty string describing the source object；当前 Search Suggestion Family 统一为 `SUGGESTION` |
+| Native Entity Identity | `platform + source_entity_id` |
+| Snapshot Occurrence Identity | `snapshot_id + source_path` |
+
+`source_resource_type` 与 `evidence_type` 保持分离：当前 suggestion 为 `source_resource_type=SUGGESTION`、`evidence_type=SEARCH_SUGGESTION`。平台差异继续由 `platform` 与 `capability` 表达，不建立 Amazon/Google/TikTok-specific suggestion type。
+
+**Common Evidence V0.1 fields**
+
+```text
+run_id
+acquisition_unit_id
+snapshot_id
+platform
+capability
+source_resource_type
+source_entity_id
+evidence_type
+original_text
+query_context
+raw_reference
+source_path
+```
+
+**Two identity layers**
+
+- 同一 `platform + source_entity_id` 可以在不同 `snapshot_id + source_path` 中出现；模型保留为多个 Evidence occurrences，不自动合并；
+- `original_text`、hash、source path 与 snapshot ID 均不会伪装成 native entity ID；
+- 本轮没有 semantic dedup、cross-run merge、global entity ID 或 entity registry。
+
+**Search Suggestion Family compatibility**
+
+- Amazon Autocomplete、Google Autocomplete、TikTok TT-15 mapper 均输出 `source_resource_type=SUGGESTION`、`source_entity_id=None`、`evidence_type=SEARCH_SUGGESTION`；
+- 原 platform、capability、original text、query context、Raw lineage 与 duplicate occurrence 行为保持；
+- Evidence persistence / reopen 与 Phase 1 lineage 未被破坏。
+
+**Persistence compatibility**
+
+- 新 Evidence batch 写入轻量 `common_evidence_version=0.1`；suggestion 的 `source_entity_id` 明确序列化为 JSON `null`；
+- loader 遇到没有 version 且同时缺少两个 V0.1 identity fields 的历史 `SEARCH_SUGGESTION` batch 时，只在内存中补为 `SUGGESTION + None`，并把 batch 标识为 `0-legacy-compatible`；
+- legacy compatibility 明确限制在当前已知 V0 `SEARCH_SUGGESTION` artifact；未知 legacy evidence type 或 partial V0.1 fields 明确失败，不猜测；
+- 没有迁移、重写或偷写历史 artifact。实际 Phase 2A 11-record batch 与 Phase 2B-1 Google/TikTok 15/10-record batches 均成功读取，读取前后 SHA-256 不变。
+
+**Validation / Findings / Deviations**
+
+- targeted pytest：30 passed；full pytest：87 passed；Ruff：PASS；`git diff --check`：PASS；ordinary pytest 完全离线；
+- Findings：现有 V0 runtime batch 没有 schema/version 字段，因此为满足“legacy missing”与“new explicit None”可区分，只增加一个 batch-level lightweight version marker，没有建立 migration/version framework；
+- Findings：`source_resource_type` 在 model boundary 验证为 required non-empty string；optional `source_entity_id` 只接受 `None` 或 non-empty string；
+- Deviations：NONE；未修改 `docs/00–04`、Phase 1 runtime、Raw 或历史 Evidence artifact；未调用 API；
+- 未引入 global entity ID、semantic dedup、metric model、parent relation、published time、creator identity、DB 或 Web。
+
+**Next：Phase 2B-2 — Discovery / Content Family；NOT STARTED。**
+
 `Current Status` 表示 `docs/02` 中 acquisition capability 的当前验证状态；`Adapter Status` 表示当前 production code reality。两者不能互相替代：API capability 已 VERIFIED，不代表 Adapter 已实现。
 
 | Capability | Role | Current Status | Adapter Status | Known Caveat |
@@ -685,6 +750,7 @@ Golden Raw 不是正式工具的固定输入，不是完整市场或 schema 永�
 | 2026-08-31 | Phase 2A | Common Evidence V0 + Amazon Autocomplete mapping implemented | 10-field provisional shared contract；immutable run-owned Evidence batch；Phase 1B snapshot produced and reopened 11 Evidence records；12 targeted / 48 full tests PASS；Ruff PASS | `query_context` optional；no record-level evidence ID；contract validated by one capability only | STOP；Phase 2B is NEXT but not started |
 | 2026-08-31 | Phase 2B-0 | Broad Raw Reality Matrix completed | 10 Broad Golden Raw valid；record unit、identity、metrics、pagination、missingness、multi-resource behavior 与 Common V0 fit 已逐项审计；PASS_WITH_GAPS | Timeseries 不适配 text-only contract；native identity / multi-resource / metric semantics 需要后续 gates | Phase 2B-1 Search Suggestion Family |
 | 2026-08-31 | Phase 2B-1 | Cross-source Search Suggestion ingestion implemented | Google Autocomplete + TT-15 Adapter / Mapper / Raw-first live / Evidence persistence；35 targeted / 83 full tests PASS；Ruff PASS；两次 live HTTP 200 | Common Evidence V0 无需修改；TT-15 query 来自 acquisition provenance；Research Market 不等于 Provider market control | STOP；Review Gate A is NEXT |
+| 2026-08-31 | Review Gate A | Common Evidence V0 evolved to V0.1 | Optional `source_entity_id` + required `source_resource_type`；native entity vs snapshot occurrence identity separated；30 targeted / 87 full tests PASS；Ruff PASS | Lightweight batch version distinguishes V0.1 from legacy-compatible V0；three historical batches read without rewrite | STOP；Phase 2B-2 is NEXT |
 
 ## 11. Deviation / Roadmap Change Record
 
@@ -757,8 +823,8 @@ NEXT / CURRENT / DONE / PARTIAL / BLOCKED
 
 ## 14. Current Next Action
 
-> **Review Gate A — source_entity_id / resource_type / native entity vs occurrence identity；NOT STARTED**
+> **Phase 2B-2 — Discovery / Content Family；NOT STARTED**
 
-Phase 2B-0 与 Phase 2B-1 已完成。Amazon、Google、TikTok Search Suggestion Family 已共同验证 `SEARCH_SUGGESTION`，Common Evidence V0 本轮无需修改。
+Review Gate A 已完成。Common Evidence V0.1 可以同时表达 native entity identity 与 snapshot occurrence identity；Amazon、Google、TikTok Search Suggestion Family 已全部回归通过。
 
-进入 Phase 2B-2 implementation 前必须先完成人工 Review Gate A。本轮到 Phase 2B-1 commit 和报告后停止；Amazon Search、Google Search、TT-17、YT-10、IG-12、Google Trends、Semantic、Concept、Web、DB 均未进入实现。
+本轮到 Review Gate A commit 和报告后停止。Phase 2B-2 尚未开始；Google Trends、Semantic、Concept、Web、DB 均未进入实现。

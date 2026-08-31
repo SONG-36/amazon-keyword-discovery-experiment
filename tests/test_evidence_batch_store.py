@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from unittest.mock import patch
 from uuid import UUID
@@ -6,6 +7,8 @@ import pytest
 
 from amazon_keyword_discovery.evidence.common_evidence import CommonEvidence
 from amazon_keyword_discovery.evidence.evidence_batch_store import (
+    COMMON_EVIDENCE_VERSION,
+    LEGACY_COMMON_EVIDENCE_VERSION,
     FilesystemEvidenceBatchStore,
 )
 from amazon_keyword_discovery.ingestion.research_run_store import (
@@ -56,6 +59,8 @@ def _evidence(
         snapshot_id=snapshot_id,
         platform="AMAZON",
         capability="AMAZON_AUTOCOMPLETE",
+        source_resource_type="SUGGESTION",
+        source_entity_id=None,
         evidence_type="SEARCH_SUGGESTION",
         original_text=text,
         query_context="Steam Cleaner",
@@ -114,6 +119,14 @@ def test_save_close_reopen_and_load_preserves_text_lineage_and_duplicates(
     assert reopened.acquisition_unit_id == acquisition_id
     assert reopened.snapshot_id == snapshot_id
     assert reopened.raw_reference == raw_reference
+    assert reopened.common_evidence_version == COMMON_EVIDENCE_VERSION
+    assert all(record.source_resource_type == "SUGGESTION" for record in reopened.records)
+    assert all(record.source_entity_id is None for record in reopened.records)
+
+    artifact = (runtime_root / saved.evidence_reference).read_text(encoding="utf-8")
+    assert '"common_evidence_version": "0.1"' in artifact
+    assert '"source_resource_type": "SUGGESTION"' in artifact
+    assert '"source_entity_id": null' in artifact
 
 
 def test_existing_evidence_batch_cannot_be_overwritten(tmp_path: Path) -> None:
@@ -232,3 +245,48 @@ def test_batch_rejects_evidence_from_another_snapshot(tmp_path: Path) -> None:
             snapshot_id=snapshot_id,
             records=(wrong,),
         )
+
+
+def test_legacy_v0_batch_loads_as_identifiable_compatible_representation(
+    tmp_path: Path,
+) -> None:
+    runtime_root = tmp_path / "runtime"
+    artifact_path = runtime_root / "legacy/batch.json"
+    artifact_path.parent.mkdir(parents=True)
+    legacy_payload = {
+        "batch_id": "legacy-batch",
+        "run_id": "run-legacy",
+        "acquisition_unit_id": "acquisition-legacy",
+        "snapshot_id": "snapshot-legacy",
+        "raw_reference": "run-legacy/raw.body",
+        "evidence_reference": "legacy/batch.json",
+        "created_at": "2026-08-31T00:00:00+00:00",
+        "records": [
+            {
+                "run_id": "run-legacy",
+                "acquisition_unit_id": "acquisition-legacy",
+                "snapshot_id": "snapshot-legacy",
+                "platform": "AMAZON",
+                "capability": "AMAZON_AUTOCOMPLETE",
+                "evidence_type": "SEARCH_SUGGESTION",
+                "original_text": "steam cleaner",
+                "query_context": "Steam Cleaner",
+                "raw_reference": "run-legacy/raw.body",
+                "source_path": "$.suggestions[0].value",
+            }
+        ],
+    }
+    artifact_path.write_text(
+        json.dumps(legacy_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    before = artifact_path.read_bytes()
+    store = FilesystemEvidenceBatchStore(FilesystemResearchRunStore(runtime_root))
+
+    loaded = store.load_batch("legacy/batch.json")
+
+    assert loaded.common_evidence_version == LEGACY_COMMON_EVIDENCE_VERSION
+    assert loaded.records[0].source_resource_type == "SUGGESTION"
+    assert loaded.records[0].source_entity_id is None
+    assert loaded.records[0].original_text == "steam cleaner"
+    assert artifact_path.read_bytes() == before

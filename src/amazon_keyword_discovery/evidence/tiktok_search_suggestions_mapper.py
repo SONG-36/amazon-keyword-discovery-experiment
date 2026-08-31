@@ -35,6 +35,8 @@ def map_tiktok_search_suggestions_evidence(
                 snapshot_id=snapshot.snapshot_id,
                 platform="TIKTOK",
                 capability="TIKTOK_SEARCH_SUGGESTIONS",
+                source_resource_type="SUGGESTION",
+                source_entity_id=None,
                 evidence_type="SEARCH_SUGGESTION",
                 original_text=occurrence.original_text,
                 query_context=query_context,

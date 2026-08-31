@@ -36,6 +36,8 @@ def map_google_autocomplete_evidence(
                 snapshot_id=snapshot.snapshot_id,
                 platform="GOOGLE",
                 capability="GOOGLE_AUTOCOMPLETE",
+                source_resource_type="SUGGESTION",
+                source_entity_id=None,
                 evidence_type="SEARCH_SUGGESTION",
                 original_text=occurrence.original_text,
                 query_context=occurrence.query,

@@ -79,6 +79,8 @@ def test_basic_amazon_autocomplete_mapping_preserves_shared_semantics() -> None:
             snapshot_id="snapshot-1",
             platform="AMAZON",
             capability="AMAZON_AUTOCOMPLETE",
+            source_resource_type="SUGGESTION",
+            source_entity_id=None,
             evidence_type="SEARCH_SUGGESTION",
             original_text="steam cleaner for car",
             query_context="Steam Cleaner",
@@ -135,6 +137,8 @@ def test_common_evidence_does_not_promote_amazon_specific_fields() -> None:
         "snapshot_id",
         "platform",
         "capability",
+        "source_resource_type",
+        "source_entity_id",
         "evidence_type",
         "original_text",
         "query_context",
@@ -154,6 +158,8 @@ def test_common_evidence_query_context_can_be_absent_for_future_sources() -> Non
         snapshot_id="snapshot-2",
         platform="FUTURE_PLATFORM",
         capability="FUTURE_CAPABILITY",
+        source_resource_type="DOCUMENT",
+        source_entity_id=None,
         evidence_type="FUTURE_EVIDENCE",
         original_text="Original provider text",
         query_context=None,
@@ -162,6 +168,60 @@ def test_common_evidence_query_context_can_be_absent_for_future_sources() -> Non
     )
 
     assert evidence.query_context is None
+
+
+@pytest.mark.parametrize("invalid", [None, ""])
+def test_source_resource_type_is_a_required_non_empty_string(invalid: object) -> None:
+    with pytest.raises((TypeError, ValueError), match="source_resource_type"):
+        CommonEvidence(
+            run_id="run-2",
+            acquisition_unit_id="acquisition-2",
+            snapshot_id="snapshot-2",
+            platform="TIKTOK",
+            capability="FUTURE_VIDEO",
+            source_resource_type=invalid,  # type: ignore[arg-type]
+            source_entity_id="888",
+            evidence_type="SOCIAL_CONTENT",
+            original_text="Original provider text",
+            query_context="Steam Cleaner",
+            raw_reference="run-2/raw.body",
+            source_path="$.items[0].text",
+        )
+
+
+def test_two_occurrences_can_share_one_native_entity_without_merging() -> None:
+    shared = {
+        "run_id": "run-identity",
+        "acquisition_unit_id": "acquisition-identity",
+        "platform": "TIKTOK",
+        "capability": "FUTURE_TIKTOK_VIDEO",
+        "source_resource_type": "VIDEO",
+        "source_entity_id": "888",
+        "evidence_type": "SOCIAL_CONTENT",
+        "original_text": "same native video",
+        "query_context": "Steam Cleaner",
+        "raw_reference": "run-identity/raw.body",
+    }
+    first = CommonEvidence(
+        **shared,
+        snapshot_id="snapshot-1",
+        source_path="$.items[3].text",
+    )
+    second = CommonEvidence(
+        **shared,
+        snapshot_id="snapshot-2",
+        source_path="$.items[7].text",
+    )
+
+    records = (first, second)
+    assert len(records) == 2
+    assert {(record.platform, record.source_entity_id) for record in records} == {
+        ("TIKTOK", "888")
+    }
+    assert {(record.snapshot_id, record.source_path) for record in records} == {
+        ("snapshot-1", "$.items[3].text"),
+        ("snapshot-2", "$.items[7].text"),
+    }
 
 
 def test_common_evidence_is_immutable() -> None:
